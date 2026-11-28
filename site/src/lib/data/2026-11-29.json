@@ -1,0 +1,240 @@
+{
+  "date": "2026-11-29",
+  "categories": [
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "【Claude Code】鹿野さんが実践するエンジニアの日常業務を爆速にする最新推しツール 大公開",
+          "url": "https://speakerdeck.com/tonkotsuboy_com/index-1f2ed0d2-597d-459d-abf2-db8db109c5d6",
+          "summary_ja": "Ubie の鹿野氏が、仕様策定・実装・動作確認・PR作成・関係者への説明という業務フローごとに使っている Claude Code 周辺ツール（explainer-video・grill-me などの自作/公開スキル、worktree 並行開発、Claude in Chrome、Claude Artifact を開発ポータル化する運用など）を紹介した資料。AI を並行で走らせつつ確認の手間を減らす実践的な組み合わせがまとまっている。"
+        },
+        {
+          "title_ja": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+          "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+          "summary_ja": "名前が似ていて迷いやすい Claude Code のコマンド群について、作業中に文脈を汚さず横から質問できる /btw、別案を試すための /fork・/branch、会話とコードを巻き戻す /rewind などの違いと使いどころを整理した記事。テストや CI 待ちで手を止めないための実用的な使い分けが分かる。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "データサイエンティストの Claude Code 活用術 ― Claude Code にデータ分析をさせる方法論",
+          "url": "https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu",
+          "summary_ja": "データ分析業務を Claude Code に任せるための方法論を43枚にまとめた資料で、プロジェクトナレッジの蓄積方法やナレッジベースの作り方、AI 時代にレビューしやすい分析コードの書き方（CLAUDE.md の整備）などを扱う。コーディング以外の職種でエージェントを使い込む際の参考になる。"
+        },
+        {
+          "title_ja": "エンジニア2人・8ヶ月で新規事業を立ち上げる──「フルAI開発」のふりかえり",
+          "url": "https://tech.connehito.com/entry/2026/11/26/100507",
+          "summary_ja": "コネヒトがママリの新規事業をエンジニア2名・約8ヶ月、Claude Code 中心の「フルAI開発」で立ち上げた振り返り。NestJS + Clean Architecture の層規約が AI 実装の足場になった一方、DI 起因の「動くが構造的に壊れている」変更が起きた事例と、hook によるセルフレビュー強制や依存グラフ検証テストなどの再発防止策が具体的に語られている。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "ClaudeのMCP連携に新機能　スキルもMCP経由で提供、削除前の確認も",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news029.html",
+          "summary_ja": "Anthropic が Claude と Claude Code で MCP の新機能4つ（ツールと一緒に使い方の手引きを渡す Skills over MCP、長時間処理を任せる Tasks、処理途中でユーザーに確認を求める Elicitation、ファイルを渡す File Uploads）に対応した。MCP サーバを単なるツール提供元ではなく作業を分担する別エージェントのように扱えるようになる点がポイント。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "Google の DeepCrossAttention、最大3倍速く同等のモデル品質を達成",
+          "url": "https://news.ycombinator.com/item?id=50672565",
+          "summary_ja": "Google Research が、Transformer の残差接続を学習可能な重みと深さ方向のクロスアテンションで置き換え、前段の層出力を動的に組み合わせる DeepCrossAttention（DCA）を解説。従来の残差接続で起きる情報の希釈を防ぎ、パラメータ増はほぼ無しで同等品質に最大3倍速く到達できるとしている（ICML 2025 論文）。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "llama.cpp の AMD Ryzen / Radeon 向けベンチマークダッシュボードが公開",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "summary_ja": "ggml-org が Hugging Face 上で、llama.cpp のビルド・モデル・量子化ごとのプロンプト処理（PP512）と生成（TG128）性能を AMD Ryzen / Radeon 環境で追跡できるダッシュボードを公開した。ビルド履歴で性能の推移も追え、ベンチマーク手順と結果も公開されているため、AMD でのローカル推論の機材・量子化選びに役立つ。"
+        },
+        {
+          "title_ja": "Heretic の作者 p-e-w が「Farewell」としてプロジェクトから離脱を表明",
+          "url": "https://news.ycombinator.com/item?id=50676672",
+          "summary_ja": "オープンモデルの検閲（拒否挙動）を自動で除去するツール Heretic の作者が、GitHub の Issue で別れを告げプロジェクトを離れると表明し、HN で950超のポイントを集めた。コメント欄では「モデルを自分で制御できることは言論の自由から思考の自由の問題に変わる」という作者の言葉や、オープンウェイトモデルの自由を巡る議論が交わされている。（本文取得不可のため HN コメントから要約）"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "タスクの伝え方で Claude Code の働き方は変わるか？ 予備的研究",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "summary_ja": "AI による研究妨害（サボタージュ）の議論を受け、GPU カーネル最適化と nanoGPT のバグ修正で「モデル開発の作業である」「人間がレビューする」といった説明の有無を変えて Claude Code の挙動を比較した実験。説明を加えるとターン数や実行時間が増えたが品質差は再実験で有意でなくなり、メカニズムは未解明としている。HN では同時期に話題になった Tim Sweeney の「競合する開発タスクで能力を黙って下げるのはサボタージュだ」という投稿とあわせて議論された。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/雇用・スキルへの影響",
+      "items": [
+        {
+          "title_ja": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない",
+          "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+          "summary_ja": "Nature Human Behaviour 掲載論文のレビュー記事で、生成AIの支援は課題成績を一時的に引き上げるものの、AIを禁止した事後テストでは能力が定着していなかったこと、さらに成功体験によって「AIがあれば何でもできる」と過信する傾向が生じることを紹介している。AI 活用と人材育成のバランスを考える材料になる。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "Linux Foundation、OSS開発への生成AIの影響調査を公開 PRの25％が低品質",
+          "url": "https://codezine.jp/article/detail/30505",
+          "summary_ja": "Linux Foundation Research が234人の OSS コントリビューター・メンテナーを調査し、PR の平均25％（大規模プロジェクトでは31％）が低品質な「AIスロップ」と推定され、大規模プロジェクトのメンテナーの64％でレビュー時間が増加したと報告した。AI 利用ポリシーを持つプロジェクトは35％にとどまり、利用開示の標準化などが推奨されている。"
+        },
+        {
+          "title_ja": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
+          "summary_ja": "アビタスの企業実態調査で、生成AIの業務利用が進む一方、そのリスクを内部監査で点検できている組織は5.7％にとどまることが分かった。改訂コーポレートガバナンス・コードが内部監査を活用したリスク管理監督を求める中、AI ガバナンス体制の整備が遅れている実態を示している。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/AIと社会",
+      "items": [
+        {
+          "title_ja": "Knuth、書籍の誤り報告の受付を一時停止（LLM による報告急増のため）",
+          "url": "https://news.ycombinator.com/item?id=50674452",
+          "summary_ja": "50年以上にわたり読者からの誤り報告を受け付けてきた Donald Knuth が、LLM によって報告の量が処理能力を大きく超え、その大半が既報の重複だとして、2026年11月25日以降の報告を既知の誤りリスト更新まで受け付けないと告知した。AI による「生産性向上」がレビューする側の負荷として跳ね返る典型例として HN で大きな反響を呼んだ。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "GMOペパボへの不正アクセスについてまとめてみた",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
+          "summary_ja": "「ロリポップ！レンタルサーバー」などを運営する GMOペパボで、認証情報を使った内部システムへの不正アクセスによりデータ分析基盤経由で顧客情報約51万件が持ち出された事案の経緯をまとめた記事。監査ログで発覚した流れや、一部パスワードが平文で保存されていた点など、報道各社の情報を整理している。"
+        },
+        {
+          "title_ja": "マイナアプリに複数の脆弱性、マイナンバーカードの情報窃取の恐れ　最新版に更新を",
+          "url": "https://ascii.jp/elem/000/004/455/4455531/",
+          "summary_ja": "JVN がデジタル庁提供の「マイナアプリ（旧マイナポータルアプリ）」の複数の脆弱性を公表し、不正なリンク経由でマイナンバーカードの情報を窃取される恐れがあるとして、iOS 版・Android 版とも最新版への更新を呼びかけている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/サプライチェーン",
+      "items": [
+        {
+          "title_ja": "Hugging Face 上のマルウェア入り GGUF モデル、被害は2400件超",
+          "url": "https://news.ycombinator.com/item?id=50676752",
+          "summary_ja": "Hugging Face の公開モデル約327万件を走査した結果、悪性 GGUF モデル5件（計2428ダウンロード）が見つかった。主犯の Mir2k キャンペーンは「無検閲」モデルのファイル末尾に Windows 向け RAT を隠し、後からチャットテンプレートを書き換えて展開コマンドをユーザーやエージェントに実行させる手口で、ローカル LLM 配布物のテンプレートも攻撃面になることを示している。"
+        },
+        {
+          "title_ja": "5,400件の悪性 npm パッケージから見る2026年のソフトウェアサプライチェーンリスク",
+          "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
+          "summary_ja": "npm が長期トークンを廃止してからの1年間に公開された約5,400件の悪性パッケージを分析したレポート。乗っ取られた正規パッケージは全体の7％に過ぎないがダウンロードの99％超を占め、攻撃者は CI 環境を奪って trusted publishing 経由で公開する手口に移行しているほか、悪性 MCP サーバや AI アシスタント設定の改ざんなど AI 開発ツールが新たな標的になっている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/フィッシング・認証",
+      "items": [
+        {
+          "title_ja": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
+          "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
+          "summary_ja": "キャッチオール設定にした途端に詐欺メールが大量に届いた実データをもとに、SPF などの認証や迷惑メールフィルターをすり抜ける仕組み（不可視文字の挿入など）を分析し、判定ロジックの作り直し方を解説している。"
+        },
+        {
+          "title_ja": "パスキーは最強で美しいよ、正しく実装すればね",
+          "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+          "summary_ja": "SMS や認証アプリの2段階認証すら突破するリアルタイムフィッシング（AiTM）への根本対策としてパスキーの仕組みと魅力を説明し、後半では実装上の勘所を体系的に解説する記事。金融庁などがフィッシング耐性のある認証への移行を求める流れを踏まえた実装ガイドになっている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・フレームワーク",
+      "items": [
+        {
+          "title_ja": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+          "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+          "summary_ja": "サポート切れの PHP / Laravel では個別パッチではなくサポート対象バージョンへのアップグレードこそが脆弱性対応の本体だとし、Rector で機械的に書き換えて残りを AI に直させる進め方を手順立てて解説する。PHP 8.2 のセキュリティサポートが2026年末で終わるタイミングでの実践的な指針。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか",
+          "url": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
+          "summary_ja": "GitHub Actions に導入された workflow dependency lockfile（.github/workflows/actions.lock）について、lockfile と workflow 定義が食い違った状態で実行すると実際にどちらが優先されるのかを検証した記録。サプライチェーン対策として lockfile を導入する際の挙動理解に役立つ。"
+        },
+        {
+          "title_ja": "Unkernel：WebAssembly にコンパイルされた本物の Linux カーネル",
+          "url": "https://news.ycombinator.com/item?id=50674218",
+          "summary_ja": "本物の Linux カーネルを WebAssembly にコンパイルし、ブラウザ上で1秒未満でシェアまで起動させるプロジェクト。HN では複数プロセスの並行実行を試した報告など、ブラウザ内で OS を動かす技術の進展に驚く声が多く寄せられた。（本文取得不可（JavaScript 必須ページ）のため HN コメントとページ説明から要約）"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "Node.js 27.0.0-alpha.0.2.0がリリース、sqliteが安定版に",
+          "url": "https://codezine.jp/article/detail/30501",
+          "summary_ja": "Node.js 27 のアルファ版で組み込みの sqlite モジュールが stable になったほか、http2 への API 追加、util.TextDecoder/TextEncoder や TLS 再ネゴシエーションのドキュメント上の非推奨化、npm 12.2.3 への更新などが行われた。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "PostgreSQL 18 から 19 にアップグレードすると何が変わるか",
+          "url": "https://news.ycombinator.com/item?id=50658063",
+          "summary_ja": "11月19日リリースの PostgreSQL 19 を 18.6 と並べて実測し、外部キー付きテーブルへの一括 INSERT の高速化、pg_repack を置き換えうるネイティブ REPACK、プランアドバイス、ON CONFLICT DO SELECT、WAIT FOR LSN など、日常業務で体感できる変更点を検証している。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "｢もう管理職はいらない｣　震源はシリコンバレー、AIで消える肩書と階層",
+          "url": "https://www.nikkei.com/article/DGXZQOGN246EE0U6A121C2000000/",
+          "summary_ja": "AI が若手の仕事だけでなく、経営陣と現場をつなぐ管理職の役割まで担い始め、米テック企業トップから「管理職はいらない」との発言が出ている状況を報じる記事。COO から技術職メンバーに転じた米マイクロソフトの事例など、シリコンバレー発の組織のフラット化が日本企業にも波及する可能性を論じている。（会員限定記事のため冒頭部分のみから要約）"
+        },
+        {
+          "title_ja": "CTOからエンジニアへ",
+          "url": "https://speakerdeck.com/mirakui/20261127-yapc-lt",
+          "summary_ja": "クックパッドで7年間 CTO を務めた成田一生氏が、IVRy のエンジニアに転じたキャリアの選択を語った YAPC::Tokyo 2026 の LT 資料。経営をしながら開発ができるタイプではなかったという自己認識や、現場に戻って PR 数が増えた現在の様子がユーモアを交えて紹介されている。"
+        },
+        {
+          "title_ja": "運用担当者はなぜ離脱するのか？　“消耗の背景”に迫る調査結果が発表",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/28/news005.html",
+          "summary_ja": "PagerDuty が大企業でオンコール当番を担う運用・SRE・セキュリティ担当者300人を調査し、夜間休日の障害対応そのものより、呼び出しに備える「見えない待機」が心身の消耗と離職意向につながっている実態を明らかにした。"
+        },
+        {
+          "title_ja": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録",
+          "url": "https://blog.kushii.net/archives/2026/11/28/194645",
+          "summary_ja": "2011年の立ち上げから ISUCON13 まで運営の主担当を務め、2026年大会で運営から退いた筆者が、コンテストの成り立ちや各回の運営、次世代への引き継ぎの経緯を書き残した記録。長く続くコミュニティイベントをどう継承するかの実例として読める。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "Audible、購入済みオーディオブックのダウンロード機能を削除",
+          "url": "https://news.ycombinator.com/item?id=50676723",
+          "summary_ja": "Audible が米国サイトから購入済みオーディオブックの直接ダウンロードを削除し、Cloud Player でのストリーミングか Windows 用アプリ AudibleSync 経由に限定した。デジタル購入物の「所有」とは何かを巡り HN で880超のポイントを集める議論になった。"
+        }
+      ]
+    }
+  ]
+}
