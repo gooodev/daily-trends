@@ -36,6 +36,7 @@ https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/
 https://aws.amazon.com/jp/blogs/news/aws-jpps-seminar-2026-july/
 https://aws.amazon.com/jp/blogs/news/test-your-applications-against-aws-locally-with-aws-emulator/
 https://azukiazusa.dev/blog/json-render-jev/
+https://azukiazusa.dev/blog/mastra-factory-software-factory/
 https://azukiazusa.dev/blog/pstack-agent-skills/
 https://azukiazusa.dev/blog/void-vite-cloudflare-deploy/
 https://azukiazusa.dev/blog/zod-compile-validation/
@@ -145,6 +146,7 @@ https://forest.watch.impress.co.jp/docs/news/2156900.html
 https://forest.watch.impress.co.jp/docs/news/2156904.html
 https://forest.watch.impress.co.jp/docs/news/2158040.html
 https://forest.watch.impress.co.jp/docs/review/localai/2137694.html
+https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html
 https://forest.watch.impress.co.jp/docs/serial/yajiuma/2158241.html
 https://four.htmx.org/announcements/2026-08-28-htmx-4.0.0-is-released
 https://frontier.replit.com/sandbox-engine-microvms-part-1/
@@ -282,6 +284,8 @@ https://huggingface.co/papers/2611.20218
 https://huggingface.co/papers/2611.21003
 https://huggingface.co/papers/2611.23068
 https://huggingface.co/papers/2611.30494
+https://huggingface.co/papers/2611.34051
+https://huggingface.co/papers/2611.34232
 https://huggingface.co/papers/2611.34813
 https://ikotaslabs.com/news/2026-11-27
 https://inside.pixiv.blog/2026/10/22/193321
@@ -364,6 +368,7 @@ https://news.web.nhk/newsweb/na/nd-20261113de75121
 https://news.web.nhk/newsweb/na/nd-20261114de75764
 https://news.web.nhk/newsweb/na/nd-20261118de77737
 https://news.web.nhk/newsweb/na/nd-20261122de79936
+https://news.web.nhk/newsweb/na/nd-20261126de81901
 https://news.yahoo.co.jp/articles/743e16ce8d8b3f48908d0248d48f4d15c913b90e
 https://news.yahoo.co.jp/articles/f0008179ada16d57148d0998c5c2a62872b7bb1a
 https://news.yahoo.co.jp/expert/articles/5e8495cadb5412ac2ca85a7253509eadf5360471
@@ -737,6 +742,16 @@ https://news.ycombinator.com/item?id=50676390
 https://news.ycombinator.com/item?id=50676672
 https://news.ycombinator.com/item?id=50676723
 https://news.ycombinator.com/item?id=50676752
+https://news.ycombinator.com/item?id=50683972
+https://news.ycombinator.com/item?id=50685643
+https://news.ycombinator.com/item?id=50686688
+https://news.ycombinator.com/item?id=50688360
+https://news.ycombinator.com/item?id=50689389
+https://news.ycombinator.com/item?id=50689816
+https://news.ycombinator.com/item?id=50689903
+https://news.ycombinator.com/item?id=50690043
+https://news.ycombinator.com/item?id=50690625
+https://news.ycombinator.com/item?id=50690685
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -827,6 +842,7 @@ https://qiita.com/hono_ai_labho/items/c9a40e481d4dd9c76fa5
 https://qiita.com/infra365/items/aa30a54fc6f0849385a7
 https://qiita.com/jiis-sasaki/items/7affa2e2ef22ebf93fa6
 https://qiita.com/jnchito/items/636c519c0b1d347c79b7
+https://qiita.com/k2_naka/items/7ae283ff0157c35aee60
 https://qiita.com/k2_naka/items/fa87685231377f15e7e3
 https://qiita.com/kentasatomi/items/06ccfbf7f6a2a24883ff
 https://qiita.com/kikuziro/items/53465eeb52b464757555
@@ -847,6 +863,7 @@ https://qiita.com/songchong/items/252947681e7914cd9e2c
 https://qiita.com/songchong/items/8b48962aa6d5408abe86
 https://qiita.com/songchong/items/94df4fbdeabaaf8f8ef5
 https://qiita.com/songchong/items/f80fad42b5a134fa3c14
+https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090
 https://qiita.com/superdora-cloud/items/8cad27487cd0e67d088c
 https://qiita.com/suwa_nobu/items/bc2e80a8c1d61b0b2cfe
 https://qiita.com/take-yoda/items/e5d9ce6618523af1ffc5
@@ -903,6 +920,7 @@ https://speakerdeck.com/iwashi86/a-resume-from-the-employers-perspective
 https://speakerdeck.com/k1nakayama/sono-lambda-8-bun-de-kanrisha-kengen-made-ubawaremasu
 https://speakerdeck.com/kaminashi/domain-modeling-with-the-whole-service-team
 https://speakerdeck.com/kawasy/isucon2026-statemachine-replication-for-multi-region-in-memory-data-store-maruchi-rijon-kousei-niokeru-deta-no-in-memorika-e46becf2-a792-4df7-b614-7d36bae5e42e
+https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu
 https://speakerdeck.com/kinopeee/hanesu-sekkei-nyuumon-kontekisuto-no-tsugi
 https://speakerdeck.com/kuracchi_enj1/yokohama-north-meetup-18
 https://speakerdeck.com/littlehands/ai-kudou-keiei-suraido-20261112-0eeda77b-3c60-4af9-b059-2eb1ff3ef2c1
@@ -930,6 +948,7 @@ https://speakerdeck.com/twada/debt-metaphor-in-agentic-engineering-age-202609-ed
 https://speakerdeck.com/upsider_tech/enjinia-ha-doko-made-ekkyou-surubeki-ka-take
 https://speakerdeck.com/yda/50-dai-de-hatsutenshoku-shita-hanashi
 https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu
+https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika
 https://speakerdeck.com/yuukiyo/building-teams-that-resist-cognitive-surrender-in-ai-dlc
 https://sre-magazine.net/articles/7/aoto/
 https://sshhole.com/
@@ -960,6 +979,7 @@ https://tech.dentsusoken.com/entry/2026/08/31/
 https://tech.dentsusoken.com/entry/2026/08/31/%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%E2%80%94%E2%80%94%22%E7%9B%9B%E3%82%8C%E3%81%B0%E5%8A%B9
 https://tech.dentsusoken.com/entry/2026/11/27/133501
 https://tech.every.tv/entry/2026/10/30/124255
+https://tech.every.tv/entry/2026/11/28/090000
 https://tech.kickflow.co.jp/entry/2026/11/27/154920
 https://tech.layerx.co.jp/entry/2026/09/18/185816
 https://tech.layerx.co.jp/entry/haro-alert-loop
@@ -1077,6 +1097,7 @@ https://www.itmedia.co.jp/aiplus/article/2611/24/2000003406/
 https://www.itmedia.co.jp/business/articles/2609/11/news072.html
 https://www.itmedia.co.jp/business/articles/2610/01/news040.html
 https://www.itmedia.co.jp/business/articles/2610/24/news009.html
+https://www.itmedia.co.jp/business/articles/2611/27/news018.html
 https://www.itmedia.co.jp/enterprise/articles/2609/01/news030.html
 https://www.itmedia.co.jp/enterprise/articles/2609/03/news045.html
 https://www.itmedia.co.jp/enterprise/articles/2609/04/news005.html
@@ -1164,10 +1185,12 @@ https://www.megamouth.info/entry/2026/11/06/165305
 https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
 https://www.mobtown.jp/article/old-engineer/
 https://www.ms.u-tokyo.ac.jp/~konno/grad_ai.html
+https://www.nature.com/articles/d41586-026-03875-6
 https://www.netlify.com/blog/edge-functions-firecracker-microvms/
 https://www.nict.go.jp/press/2026/10/13-1.html
 https://www.nikkei.co.jp/nikkeiinfo/news/information/1554.html
 https://www.nikkei.com/article/DGXZQOGM165SP0W6A111C2000000/
+https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/
 https://www.nikkei.com/article/DGXZQOGN101I30Q6A011C2000000/
 https://www.nikkei.com/article/DGXZQOGN122UY0S6A910C2000000/
 https://www.nikkei.com/article/DGXZQOGN18CYM0Y6A111C2000000/
@@ -1196,9 +1219,11 @@ https://www.publickey1.jp/blog/26/claude_codeagentsmdclaudemd.html
 https://www.publickey1.jp/blog/26/denocloudflaredenocloudflare_workersdurable_objects.html
 https://www.publickey1.jp/blog/26/duckdbducklabsawsduckdbmit.html
 https://www.publickey1.jp/blog/26/google_antigravityaiai.html
+https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html
 https://www.publickey1.jp/blog/26/jetbrainsmacjunie_localclaude_sonnet_45rtx5909.html
 https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html
 https://www.publickey1.jp/blog/26/mcpaihttp.html
+https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
 https://www.publickey1.jp/blog/26/net_11cjitaot.html
 https://www.publickey1.jp/blog/26/net_11netaot.html
 https://www.publickey1.jp/blog/26/nextjs_163turbopack90ssr22typescript_7.html
@@ -1273,6 +1298,7 @@ https://www.watch.impress.co.jp/docs/news/2148547.html
 https://www.watch.impress.co.jp/docs/news/2154508.html
 https://www.watch.impress.co.jp/docs/news/2157432.html
 https://www.watch.impress.co.jp/docs/news/2158698.html
+https://www.watch.impress.co.jp/docs/topic/2158618.html
 https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
 https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn
 https://www.wiz.io/blog/ai-infrastructure-honeypot
@@ -1346,6 +1372,7 @@ https://zenn.dev/juners/articles/e89fcdacce1299
 https://zenn.dev/junoha/articles/251a72a244fc67
 https://zenn.dev/kantacky/articles/b5a03eab70c7b1
 https://zenn.dev/karamage/articles/2ef2c2aea7dfdf
+https://zenn.dev/karamage/articles/506ee10c5fdc59
 https://zenn.dev/karamage/articles/5c3f8370b2b370
 https://zenn.dev/karamage/articles/73027ee36796dc
 https://zenn.dev/kas_blog/articles/20260826-apache-license-2-ai-compliance

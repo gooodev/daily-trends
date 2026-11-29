@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-30",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "ルールを増やすな、検証を自動化しろ",
+          "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+          "summary_ja": "CLAUDE.md に「触るな」と書いてもAIは守らないことがある、という失敗談を起点に、Markdownの禁止事項は「貼り紙」にすぎず、Hook・検証スクリプト・lint・権限設定といった決定論的な仕組みで機械的に止めるべきだと説くハーネスエンジニアリングの実践記事です。"
+        },
+        {
+          "title_ja": "ソフトウェアファクトリーと信頼",
+          "url": "https://tech.every.tv/entry/2026/11/28/090000",
+          "summary_ja": "エブリーのCTOが、個人のAI活用（TokenMaxxing）から、Issue起点で要件整理・実装・テスト・PR作成までをエージェントが担う組織的な「ソフトウェアファクトリー」へ移行する方針を説明し、エージェントに任せる前提となる権限・セキュリティの考え方を整理しています。"
+        },
+        {
+          "title_ja": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+          "url": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+          "summary_ja": "TypeScript製エージェントフレームワークMastraのチームが公開したOSSのソフトウェアファクトリー環境（ベータ）を実際に構築し、GitHub Issueの起票からPR作成・レビュー・マージ、ハーネス改善までを動かした検証記事です。工場側と対象リポジトリを分離する設計がポイントです。"
+        },
+        {
+          "title_ja": "MCPに新機能「Skills over MCP」登場、ツール接続に加えて使い方のスキルもMCP経由で提供",
+          "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
+          "summary_ja": "MCPサーバがツールだけでなくスキル（SKILL.md相当の使い方）も配信できるβ機能が追加され、エージェントは常に最新のスキルを必要なときだけ読み込めるようになりました。Claude/Claude CodeのPro・Max・Ultraプランではデフォルトで有効です。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "Google AntigravityのACPで「custom-agent」を使うとトークンあたり4倍のクォータを消費",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "summary_ja": "Antigravity CLIをACP経由で独自エージェントから使うとクォータ消費が4倍になるというIssueで、Google側は意図的な仕様と回答しています。HNでは、特定の語（例: \"claude code\"）を含むシステムプロンプトで429が返る事例や、条件で課金レートが変わる不透明さへの批判が集まりました。（※GitHub Issue本文は取得不可のためHNコメントから要約）"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "ローカルAIと人間同士のように会話できる「Haru-4B」を試す",
+          "url": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html",
+          "summary_ja": "クラウドAIで先行していた、発話がかぶっても聞き取るリアルタイム会話を、4BパラメータのローカルモデルHaru-4BでAI PC上で試した連載記事です。（※本文取得が不完全のため記事リード文から要約）"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "FP64が欲しい、INT8で十分、手元にあるのはFP4/6/8",
+          "url": "https://news.ycombinator.com/item?id=50685643",
+          "summary_ja": "低精度GEMMでFP64行列積をエミュレートするOzakiスキームIIの系統を組合せ最適化問題として統一的に扱い、GEMM回数を最小化する手法を提案した論文です。初のFP6スキームや従来より少ない回数のFP8スキームを導き、AI向けGPUで科学計算精度を得る道筋を示しています。"
+        },
+        {
+          "title_ja": "OS-Omni：長期ワークフローでクロスプラットフォームのコンピュータ操作エージェントを評価するベンチマーク",
+          "url": "https://huggingface.co/papers/2611.34232",
+          "summary_ja": "複数OS・アプリをまたぐ長い業務フローで汎用のコンピュータ操作エージェントを評価するNeurIPS 2026採択のベンチマークで、現行エージェントが長期タスクでどこまで通用するかを測ります。"
+        },
+        {
+          "title_ja": "Stable Gated DeltaNet-2：再帰状態の不安定性の理解と緩和",
+          "url": "https://huggingface.co/papers/2611.34051",
+          "summary_ja": "線形アテンションGated DeltaNet-2が長文脈学習で発散する原因を消去演算の非対称性に特定し、対称消去と減衰制御付き書き込みで状態成長をO(√T)に抑える手法を提案。1.6B規模で128K RULERスコアが6.8ポイント向上しました。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？ ひろぎんHDが直面した企業文化の壁",
+          "url": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
+          "summary_ja": "ひろぎんHDは融資稟議の副申書をボタン1つでAIが下書きする仕組みを内製し全営業店に展開したものの、汎用の対話型AIは社員の5〜6割が使う一方でこの業務組み込みAIは使われていないと明かし、その背景にある企業文化の壁を語るインタビューです。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/雇用への影響",
+      "items": [
+        {
+          "title_ja": "米国で広がる「バックドアエコノミー」 AI時代、生身の人間に価値再び",
+          "url": "https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/",
+          "summary_ja": "AIによる大量応募・選考で正面からの求人応募（フロントドア）が機能しにくくなり、米国では知人の紹介など個人的なつながり（バックドア）で就職が決まる傾向が強まっているというコラムです。（※有料記事のためリード部分から要約）"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/著作権",
+      "items": [
+        {
+          "title_ja": "NVIDIAが海賊版書籍をシードし、Adobeとも共有していたと作家らが主張",
+          "url": "https://news.ycombinator.com/item?id=50689389",
+          "summary_ja": "AI学習に海賊版書籍を使ったとしてNVIDIAを訴えている集団訴訟で、作家側が修正訴状を提出。Anna's ArchiveやLibGenからBitTorrentで取得した際にアップロードを無効化しておらず書籍を再配布していたほか、Adobeなど提携先とも共有していたと主張しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "5年後の世界はどうなる？「AIの父」ヒントン教授の懸念を追って",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261126de81901",
+          "summary_ja": "NHKスペシャルの取材記事で、ノーベル賞受賞者ヒントン教授が語る「ほぼ全員の暮らしが良くなる未来」と「社会に大混乱をもたらす未来」の2つの可能性を軸に、米中のAI開発最前線を追っています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "連邦4事件が示す、計9億7400万ドル相当のNVIDIA製チップ・サーバーの中国流出ルート",
+          "url": "https://news.ycombinator.com/item?id=50690625",
+          "summary_ja": "2025年以降に起訴された4件の輸出規制違反事件を分析し、ペーパー会社による購入・偽造書類・東南アジア経由の迂回という共通の手口と、取り締まり当局の予算不足を指摘しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/アカウント保護",
+      "items": [
+        {
+          "title_ja": "一億総“標的”時代、Googleアカウントを「高度な保護」で死守する",
+          "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+          "summary_ja": "大規模な個人情報漏えいとAIで巧妙化するフィッシングにより「人間の注意力」頼みの防御は限界に近いとして、Googleアカウントの「高度な保護機能プログラム」をパスキー等と組み合わせて導入する手順と注意点を解説しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号",
+      "items": [
+        {
+          "title_ja": "AIはインターネットの暗号を破ったのか？ 科学者を驚かせる「爆弾」の噂",
+          "url": "https://www.nature.com/articles/d41586-026-03875-6",
+          "summary_ja": "OpenAIやAnthropicなど主要AIラボが、RSAなど公開鍵暗号を多項式時間で破りうるアルゴリズムを発見したとの噂をScott Aaronson氏らが言及。Natureは真偽未確認としつつ、その脅威と耐量子暗号移行など取りうる対策を整理しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "約20億件の認証情報が公開状態のデータベースで露出",
+          "url": "https://news.ycombinator.com/item?id=50690043",
+          "summary_ja": "研究者Jeremiah Fowler氏が、パスワード・セッショントークン・Cookieなど約20億件の認証情報を含む、パスワードも暗号化もないデータベースを発見。地下マーケット由来か研究用データセットかは不明で、パスワード使い回しやセッション乗っ取りのリスクを警告しています。"
+        },
+        {
+          "title_ja": "「火の海」を冷静にみよう！ Webからの情報漏えいは32.5倍、急増した手口は2つ、入口は3つ、対策は5つだけ",
+          "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
+          "summary_ja": "2026年10〜11月に相次いだ国内の情報漏えい報道を件数・規模・手口で整理し、増えたのは公開Webシステム・APIの基本的不備を突く2つの手口であり、入口3つ・対策5つに絞って対処できると冷静に解説しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "TrojanMaxxing：重み空間プログラミングでVLMにバックドアを一発で仕込む",
+          "url": "https://news.ycombinator.com/item?id=50689903",
+          "summary_ja": "LLMが他のニューラルネットの重みを読み解き勾配計算なしで直接編集できる「重み空間プログラミング」を悪用し、自然言語の指示だけでVLMにバックドアを埋め込めることを示した論文です。HNでは、そもそもVLMの出力を信頼すべきでないという反論も出ています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+          "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+          "summary_ja": "H2O開発者でFastlyの奥一穂氏による347枚のスライドで、TCP/TLSからQUICまでの接続確立コストの変遷を踏まえ、HTTPをさらに高速化するための新しい輻輳制御技術を解説しています。"
+        },
+        {
+          "title_ja": "フェイルオーバーをうまく機能させたいなら、普段から使え",
+          "url": "https://news.ycombinator.com/item?id=50689816",
+          "summary_ja": "バックアップは最後にリストアした時点までしか信頼できないのと同様に、ウォームスタンバイも長期間アイドルだと古い接続・容量不足・運用上の想定外が潜むと指摘し、通常の変更作業の中で日常的に切り替えを行うべきだと提案しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/Web・ブラウザ",
+      "items": [
+        {
+          "title_ja": "ゼロから開発するWebブラウザ「Ladybird」がアルファ版に到達、Mac・Linuxで利用可能に",
+          "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+          "summary_ja": "ChromiumやWebKitのフォークではなく、独自のレンダリングエンジンLibWebとJavaScriptエンジンLibJSで構築するLadybirdがアルファ版に到達しました。今後Windows版も計画されています。"
+        },
+        {
+          "title_ja": "サーバールームの象：WordPressサイトの半数超が1月までにEOLのPHPで稼働",
+          "url": "https://news.ycombinator.com/item?id=50683972",
+          "summary_ja": "自己ホストWordPressの約3割がすでにサポート切れのPHPで動き、12月31日にPHP 8.2がEOLになると半数超に達すると分析。ホスティング側がパッチを当て続けてもプラグインの更新対象外になるなど、セキュリティと互換性への影響を整理しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/エンタープライズ",
+      "items": [
+        {
+          "title_ja": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI",
+          "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
+          "summary_ja": "NTTデータが2,574億円で落札したゆうちょ銀行勘定系のオープン化について、脱メインフレームやCOBOL資産の扱い、PITONなどの論点を公開情報から整理した分析記事で、複数の生成AIを工程ごとに使い分けて執筆した過程も明示しています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "持続可能なコミュニティとはなにか",
+          "url": "https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika",
+          "summary_ja": "JSConf JPを運営する古川陽介氏がYAPC::Tokyo 2026で発表したスライドで、技術コミュニティを長く続けるために必要な目的・運営体制・世代交代の考え方を整理しています。"
+        },
+        {
+          "title_ja": "なぜ私は難しい問題に取り組むのが好きなのか",
+          "url": "https://news.ycombinator.com/item?id=50688360",
+          "summary_ja": "ソフトウェアエンジニアとして難しい問題に向き合う中で、不確実性の下で推論する方法、解く価値のある問題の選び方、過程そのものを楽しむ姿勢を身につけたという経験を語るエッセイです。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "なぜ私は1ユーロのメール受信箱を売れないのか",
+          "url": "https://news.ycombinator.com/item?id=50690685",
+          "summary_ja": "ブログサービスに安価なメールボックス機能を付けようとした個人開発者が、EUで「公衆向け電子通信サービス事業者」に該当すると通信傍受対応などの規制義務が生じ、€1では提供できないと説明した記事です。HNではドイツのTKÜVに基づく傍受装置の義務など各国の事情が議論されました。（※本文取得不可のためHNコメントから要約）"
+        }
+      ]
+    }
+  ]
+}
