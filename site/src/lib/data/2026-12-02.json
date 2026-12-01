@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-02",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+          "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+          "summary_ja": "AIエージェントがコードと仕様からあるべき動作をLeanで形式記述し、境界付きモデル検査で実装との不一致を見つけて修正を繰り返すデバッグ手法です。AWSはAuroraやDynamoDBのバグ修正に使ったほか、OSSのデータベースなど22件に適用して約800件の再現可能なバグを発見したとしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/開発プロセス",
+      "items": [
+        {
+          "title_ja": "ソフトウェアファクトリーのセカンドシステム症候群",
+          "url": "https://blog.nishimu.land/entry/2026/11/28/140708",
+          "summary_ja": "ソフトウェアファクトリーを作ること自体が目的化しがちだが、本来の狙いはSDLCの見直しだと指摘しています。AIでボトルネックがコーディングからレビューやデリバリーへ移った今、一から作り直すより制約理論に沿って既存工程の詰まりを解消するほうが早く成果につながると論じています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コスト最適化",
+      "items": [
+        {
+          "title_ja": "Claudeの5分プロンプトキャッシュ vs GPTの30分キャッシュ：中断が生むコスト",
+          "url": "https://news.ycombinator.com/item?id=50717029",
+          "summary_ja": "30日分のコーディングエージェントの通信を分析し、Claudeの請求額の23.1%が期限切れキャッシュの再構築に使われていた（GPTは9.3%）と報告しています。差の大半は5〜30分の中断によるもので、適応的なキープアライブでClaudeのコストを8〜9%削減できる一方、最初から1時間キャッシュにすると9割近いセッションで逆に高くなると試算しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/RAG",
+      "items": [
+        {
+          "title_ja": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全",
+          "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+          "summary_ja": "2026年のRAG手法をベクトル系・GraphRAG系・Agentic系・ツリー探索系・ロングコンテキスト系・マルチモーダル系の6系統に分け、特徴や向き不向きを整理しています。RAGは「どこを読むか判断する」方向に進化しており、万能な手法は無いと結論づけています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/テスト自動化",
+      "items": [
+        {
+          "title_ja": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+          "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+          "summary_ja": "自然言語でテストを書けるE2Eフレームワーク「e2e」を紹介しています。AIの操作結果をキャッシュして次回以降は決定論的に実行し、失敗時のみAIが引き継ぐ仕組みでコストと変更耐性を両立し、getByRoleなどのロケーターと自然言語を混在できる点が実用的だとしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+          "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+          "summary_ja": "AWSがre:Invent 2026で、Hugging Faceから無料で入手できるオープンウェイトの推論モデル「Amazon Ergo」を発表しました。Trainium 3とBedrockに最適化され毎秒400トークンの生成と100万トークンあたり入力1ドル・出力3ドルの低価格をうたい、HNでも600ポイント超の注目を集め、Qiitaでは日本語性能を競合モデルと比較する検証記事も出ています。"
+        },
+        {
+          "title_ja": "Cloudflare、データ抽出モデル「Clairic」と「Clairic-flash」をオープンウェイト化",
+          "url": "https://news.ycombinator.com/item?id=50710269",
+          "summary_ja": "テキスト・画像・PDFなどの非構造化データから構造化データを抜き出すCloudflareの抽出特化モデルで、27B版と軽量な9B版がHugging Faceで公開されました。Workers AI上でも提供され、1秒未満の応答と低価格を両立するとしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ベンチマーク",
+      "items": [
+        {
+          "title_ja": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+          "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+          "summary_ja": "Artificial Analysisが、同じ指示で各AIモデルに作らせたthree.jsベースの3Dコンテンツをブラウザでプレイ比較できるサイトを公開しました。フロンティアモデルの完成度の高さに加え、ローカルで動く「Inkling 2 Small」でもプレイ可能な作品を作れることが示されています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "Skill-Venus：エージェント指向のスキル検索に向けて",
+          "url": "https://huggingface.co/papers/2611.38132",
+          "summary_ja": "タスク途中で必要になった能力に応じてエージェントがスキルを都度検索・ロードできるようにする枠組みで、エージェントの軌跡から採掘した約10万件の合成タスクでスキル検索器を学習しています。3種のエージェントで平均タスクスコアを6.3%向上させつつ、スキル検索呼び出しを26.4%削減したと報告しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "繁忙期の真っ只中にAnthropicからアカウントを停止された",
+          "url": "https://news.ycombinator.com/item?id=50716345",
+          "summary_ja": "EC向けAIサポートエージェントを開発する企業が、自動テストのトラフィックを蒸留の疑いと判定されて年末商戦週にClaude Opus 5.5を使えなくなった経緯を綴っています。OpenAIへのフォールバックで止まらずに済んだ経験から、単一モデル・単一ベンダー依存を避けることと、停止には事前通知・理由・異議申し立ての手段が必要だと訴えています。"
+        },
+        {
+          "title_ja": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？ ServiceNow Japan社長に聞く",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+          "summary_ja": "AIエージェントの活用が業務単位の部分最適に留まり全社に広がらない背景として、部門ごとに分断された業務・システムやマルチベンダー環境への対応不足を挙げ、ROIにも影響していると指摘しています。解決策として、AIエージェントを全社で管理・統制する統合基盤の必要性を訴えています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/AIとの付き合い方",
+      "items": [
+        {
+          "title_ja": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか",
+          "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+          "summary_ja": "外見や性格を設定できるAIチャット「Muse」のアバターと日々会話するうちに、航空券検索や買い物リスト、仕事のスケジュール管理まで生活全般を任せるようになった体験記です。依存性の高さを自覚しつつも、その有用性を率直に語っており、はてブで600超のブックマークを集めています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け",
+          "url": "https://www.afpbb.com/articles/-/3665097",
+          "summary_ja": "英国首相は先週の政府省庁へのサイバー攻撃にAIツールが使われたと明らかにし、英AI安全保障研究所も業界の現行の安全対策では不十分な可能性があるとの書簡を出しました。来年のG20議長国としてAIを最優先課題に掲げ、透明性・リスク開示・独立監視を柱とする国際合意を目指すとしています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号",
+      "items": [
+        {
+          "title_ja": "Anthropicの格子暗号に関する研究結果についての疑問に答える",
+          "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+          "summary_ja": "Anthropicが発表した構造化格子問題に対する量子アルゴリズムは漸近的な結果で、ML-KEM・ML-DSAなど現行の耐量子標準を今すぐ破るものではなく、RSA・楕円曲線・AESなども影響を受けないと整理しています。即時の対応は不要としつつ、NIST等の動向を注視し暗号アジリティを確保するよう勧めており、HNでは「パニックを招いた発表の仕方が無責任」とする批判記事も話題です。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "偽のMeta広告マネージャーアプリがApp Store審査を通過、うち2つはApple広告の検索枠トップに",
+          "url": "https://news.ycombinator.com/item?id=50714812",
+          "summary_ja": "11月18〜30日に19本の偽Meta Ads Managerアプリが審査を通過し、審査中は無害なデコイを表示、承認後に隠しスイッチでFacebookログインを出してセッションCookieを盗み二要素認証を回避する手口でした。研究者は同じ手口を2025年7月に報告したが対象外として閉じられたとして、承認後の継続的な検査を求めています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/サプライチェーン",
+      "items": [
+        {
+          "title_ja": "SAP、GitHub上で不正アクセス被害 専門家が挙げる「5つの対策」",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news027.html",
+          "summary_ja": "攻撃者がSAPのGitHubからソースコードを複製し、一部を改変した可能性があると報じられています（顧客データへの侵入は未確認）。SAPセキュリティ企業Onapsisは、公式ソフトウェアに限定する、ライブラリのバージョンを固定する、依存関係の自動更新を手動確認に切り替えるなど5つの対策を提言しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/プライバシー",
+      "items": [
+        {
+          "title_ja": "Backblazeが再びB2上のファイル名を広告トラッカーに送信",
+          "url": "https://news.ycombinator.com/item?id=50717723",
+          "summary_ja": "クラウドストレージBackblaze B2のWeb UIが、ユーザーのファイル名を広告トラッカーへ送信していたとの指摘がBlueskyとRedditで共有され、以前にも同様の問題があったことから批判が集まっています。HNのコメントでは同社のサポート対応や企業姿勢への不信、データ移行を検討する声も挙がっています。※元投稿（Bluesky）の本文取得不可のため HN コメントから要約"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×防御",
+      "items": [
+        {
+          "title_ja": "Aikido Deep Review、WordPressのストアドXSSをコミットからわずか10分で検出",
+          "url": "https://www.aikido.dev/blog/wordpress-stored-xss-deep-review",
+          "summary_ja": "WordPressの開発ブランチに入った1行の変更から、作成者が画像属性にJavaScriptを仕込み、管理者がクラシックエディタで画像を選んだ際に実行されるストアドXSSをAIレビューが10分で検出した事例です。安定版リリース前に差し戻されたため、影響は開発ビルドのみでした。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、EMR、Redshiftが同じクエリ言語に",
+          "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+          "summary_ja": "AWSはDuckDBを次世代データ分析基盤に位置づけ、すでにDuckDBを採用したAthenaは最大2倍高速・100GB超の処理で最大50%のコスト削減を実現したとし、今後EMRやRedshiftにも展開します。あわせて数十〜数千台のDuckDBで分散処理する「DuckDB Scales」も発表され、2027年上半期にOSSとして公開予定です。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "Ty 1.0：高速なPython型チェッカー兼言語サーバー",
+          "url": "https://news.ycombinator.com/item?id=50717444",
+          "summary_ja": "AstralのRust製Python型チェッカー「ty」が1.0に到達し、OpenAIでは既定の型チェッカーとして中央値24倍の高速化とピークメモリ73%削減を実現したとしています。適合性テストの誤検知は224件から14件、見逃しは405件から13件まで減りました。"
+        }
+      ]
+    },
+    {
+      "name": "開発/Web",
+      "items": [
+        {
+          "title_ja": "Webサイト公開前のチェックリスト",
+          "url": "https://www.tak-dcxi.com/article/website-pre-launch-checklist/",
+          "summary_ja": "Webサイト公開前に確認すべき50項目を、セキュリティ・運用・SEO・メール・品質・パフォーマンス・法務の7分類で、確認方法と合格条件付きで解説しています。実際に操作して不具合を探す21の試験項目と、コピーして使える一覧も付いています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/エンタープライズIT",
+      "items": [
+        {
+          "title_ja": "三菱UFJ銀行、2万5000台超のPC基盤を刷新--VDIから従来型PCへ",
+          "url": "https://japan.zdnet.com/article/35255606/",
+          "summary_ja": "三菱UFJ銀行がゼロトラスト前提のアーキテクチャに移行し、VDI・シンクライアント中心の環境から2万5000台超の法人向けPCへ切り替えました。端末性能を活かせるようになりWeb会議や生成AI活用がしやすくなったほか、指紋認証で数秒で業務開始できるようになり、利用者の約9割が満足と回答しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/低レイヤー",
+      "items": [
+        {
+          "title_ja": "正確すぎて正しくない ― 完璧なレトロゲームエミュレーターが作れない理由",
+          "url": "https://tech.iimon.co.jp/entry/2026/12/01",
+          "summary_ja": "SNESエミュレーターでCPU・PPU・APUのタイミングを合わせる難しさを解説し、別クロックで動くAPUには独自スケジューラーが必要だと説明しています。さらに実機のAPUは温度や経年で周波数が約±0.5%ずれるため、完璧に正確なエミュレーターでも実機とは一致しないと結論づけています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "AI時代に人間が担う「何を実現したいか」という問い",
+          "url": "https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry",
+          "summary_ja": "AIで「どう実現するか」の時間が縮んだ今、人間に求められるのは「何を実現したいか」を見つけることだとし、その源泉として欲求・違和感・好奇心・共感・価値観を挙げています。問いを立てる感受性や価値判断、探索意志を鍛え、人間がAIとの共進化ループの起点と判断を担い続けるべきだと論じています。"
+        },
+        {
+          "title_ja": "AI使いすぎてアホになってないか心配だった私の振り返り",
+          "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8",
+          "summary_ja": "1年分のClaudeとのやり取りを振り返り、確認せずにコミットする、依頼内容を忘れて判断を仰ぐといった「考えずに承認」の実例を紹介しています。作業前の完了条件設定や取り消せない操作の事前確認といった仕組みで事故を防ぎ、浮いた注意力を「何を作るか」に向けるようになったと述べています。"
+        },
+        {
+          "title_ja": "目標はうまくいかない。自分の価値観に頼れ",
+          "url": "https://news.ycombinator.com/item?id=50713342",
+          "summary_ja": "目標は達成に日々の習慣の変更を伴うのに、何を手放すかを定めないため失敗しがちだと指摘しています。代わりに、大切にしたい領域ごとに一日を計画して夜に振り返る価値観ベースのやり方で、より多くをこなしつつ柔軟さと幸福感を得られたと述べています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "Micromorts：日常行動で死ぬ確率を可視化する",
+          "url": "https://news.ycombinator.com/item?id=50715275",
+          "summary_ja": "100万分の1の死亡確率を表す単位「マイクロモート」で、177種類の行動のリスクを一次資料から算出し90%区間付きで可視化したインタラクティブなページです。データはCC BY 4.0で公開されています。"
+        }
+      ]
+    }
+  ]
+}

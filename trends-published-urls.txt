@@ -61,6 +61,7 @@ https://blog.lai.so/eli5-archify-explainer-skills/
 https://blog.master.dev/react-now-rusted-all-the-way-out/
 https://blog.mudatobunka.org/entry/2026/11/05/100000
 https://blog.nishimu.land/entry/2026/10/20/123916
+https://blog.nishimu.land/entry/2026/11/28/140708
 https://blog.p1ass.com/posts/agent-foundations/
 https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/
 https://blog.serverworks.co.jp/guardduty-ai-protection
@@ -71,6 +72,7 @@ https://blog.shibayu36.org/entry/2026/11/17/120000
 https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/
 https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/
+https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
 https://blog.willnet.in/entry/2026/10/28/180758
 https://blogs.jpcert.or.jp/ja/2026/10/web_api_attacks.html
 https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic
@@ -128,6 +130,7 @@ https://engineering.nature.global/entry/2026/11/30/162328
 https://engineering.nature.global/entry/2026/11/mcp-architecture-patterns
 https://engineers.ntt.com/entry/202610-offsec-intern/entry
 https://engineers.ntt.com/entry/202610-steganoC2/entry
+https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry
 https://enterprisezine.jp/article/detail/25178
 https://euglena1215.hatenablog.jp/entry/2026/09/27/113320
 https://fabscene.com/new/interview/solidcraft-open-source-cad-ai
@@ -239,6 +242,7 @@ https://gigazine.net/news/20261126-gemma-4-fine-tune/
 https://gigazine.net/news/20261126-openai-matrix-multiplication/
 https://gigazine.net/news/20261127-d2/
 https://gigazine.net/news/20261130-open-source-says-no/
+https://gigazine.net/news/20261201-aa-3d-explorer/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -294,6 +298,7 @@ https://huggingface.co/papers/2611.30494
 https://huggingface.co/papers/2611.34051
 https://huggingface.co/papers/2611.34232
 https://huggingface.co/papers/2611.34813
+https://huggingface.co/papers/2611.38132
 https://ikotaslabs.com/news/2026-11-27
 https://inside.pixiv.blog/2026/10/22/193321
 https://internet.watch.impress.co.jp/docs/column/security/2138390.html
@@ -320,6 +325,7 @@ https://japan.cnet.com/article/35255447/
 https://japan.cnet.com/article/35255575/
 https://japan.zdnet.com/article/35252229/
 https://japan.zdnet.com/article/35252683/
+https://japan.zdnet.com/article/35255606/
 https://jbpress.ismedia.jp/articles/-/96703
 https://jepsen.io/analyses/orkes-conductor-5.3.2
 https://jepsen.io/analyses/particledb-1.1.4
@@ -353,6 +359,7 @@ https://ledge.ai/articles/nicam_claude_code_migration
 https://levtech.jp/media/detail_911/
 https://levtech.jp/media/detail_965/
 https://linear.app/now/ci-bottleneck-reworked
+https://lobotomy.hatenadiary.org/entry/2026/12/01/083549
 https://logmi.jp/main/management/333618
 https://lolipop.jp/info/news/8279/
 https://mag.executive.itmedia.co.jp/executive/article/2608/26/2000000717/
@@ -772,6 +779,14 @@ https://news.ycombinator.com/item?id=50699391
 https://news.ycombinator.com/item?id=50699609
 https://news.ycombinator.com/item?id=50702171
 https://news.ycombinator.com/item?id=50702913
+https://news.ycombinator.com/item?id=50710269
+https://news.ycombinator.com/item?id=50713342
+https://news.ycombinator.com/item?id=50714812
+https://news.ycombinator.com/item?id=50715275
+https://news.ycombinator.com/item?id=50716345
+https://news.ycombinator.com/item?id=50717029
+https://news.ycombinator.com/item?id=50717444
+https://news.ycombinator.com/item?id=50717723
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -855,6 +870,7 @@ https://pwn.ai/blog/firecracker-escape
 https://pwn.ai/upload2shell
 https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a
 https://qiita.com/TaigoKuriyama/items/850a26760fc3c8d111ad
+https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8
 https://qiita.com/Y-Y-dev/items/d526fb7cdbe35a3f9384
 https://qiita.com/amiyamamoto/items/2c380c550963c8a5ca7a
 https://qiita.com/banquet_kuma/items/f43a22ab24f219ed0569
@@ -867,6 +883,7 @@ https://qiita.com/k2_naka/items/7ae283ff0157c35aee60
 https://qiita.com/k2_naka/items/fa87685231377f15e7e3
 https://qiita.com/kentasatomi/items/06ccfbf7f6a2a24883ff
 https://qiita.com/kikuziro/items/53465eeb52b464757555
+https://qiita.com/kikuziro/items/580da6efb303b01d9ec0
 https://qiita.com/konaito/items/16a6d2c5da7d144efe95
 https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e
 https://qiita.com/ktdatascience/items/02b6b45e2ca7d34ad146
@@ -1004,6 +1021,7 @@ https://tech.dentsusoken.com/entry/2026/08/31/%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%
 https://tech.dentsusoken.com/entry/2026/11/27/133501
 https://tech.every.tv/entry/2026/10/30/124255
 https://tech.every.tv/entry/2026/11/28/090000
+https://tech.iimon.co.jp/entry/2026/12/01
 https://tech.kickflow.co.jp/entry/2026/11/27/154920
 https://tech.layerx.co.jp/entry/2026/09/18/185816
 https://tech.layerx.co.jp/entry/haro-alert-loop
@@ -1060,6 +1078,7 @@ https://wirelesswire.jp/2026/11/94903/
 https://www.47news.jp/15170379.html
 https://www.47news.jp/15215887.html
 https://www.afpbb.com/articles/-/3654276
+https://www.afpbb.com/articles/-/3665097
 https://www.aihero.dev/the-home-repo-pattern
 https://www.aikido.dev/blog/ai-incidents-root-causes-patterns
 https://www.aikido.dev/blog/compromised-flutter-package-on-pub-dev-contains-xcsset-malware
@@ -1075,6 +1094,7 @@ https://www.aikido.dev/blog/stop-fearing-ai-pentesting
 https://www.aikido.dev/blog/stylesmuggler-fix
 https://www.aikido.dev/blog/supplychain-local-memtensor-npm-pypi
 https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes
+https://www.aikido.dev/blog/wordpress-stored-xss-deep-review
 https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html
 https://www.anthropic.com/engineering/redesigning-source-control
 https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
@@ -1140,6 +1160,8 @@ https://www.itmedia.co.jp/enterprise/articles/2611/25/news016.html
 https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html
 https://www.itmedia.co.jp/enterprise/articles/2611/27/news029.html
 https://www.itmedia.co.jp/enterprise/articles/2611/28/news005.html
+https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html
+https://www.itmedia.co.jp/enterprise/articles/2612/01/news027.html
 https://www.itmedia.co.jp/news/article/2608/28/2000000897/
 https://www.itmedia.co.jp/news/article/2608/30/2000000949/
 https://www.itmedia.co.jp/news/article/2609/04/2000001161/
@@ -1239,7 +1261,10 @@ https://www.preferred.jp/ja/blog/tech/1798
 https://www.preferred.jp/ja/blog/tech/plamo-3-translate-product-release
 https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html
 https://www.publickey1.jp/blog/26/awsaiec2vmaws_nitro_sandboxes.html
+https://www.publickey1.jp/blog/26/awsamazon_ergoai.html
+https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html
 https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html
+https://www.publickey1.jp/blog/26/awsproject_c2ailean.html
 https://www.publickey1.jp/blog/26/claude_codeagentsmdclaudemd.html
 https://www.publickey1.jp/blog/26/denocloudflaredenocloudflare_workersdurable_objects.html
 https://www.publickey1.jp/blog/26/duckdbducklabsawsduckdbmit.html
@@ -1308,6 +1333,7 @@ https://www.sbbit.jp/article/sp/186086
 https://www.sbbit.jp/document/sp/24293
 https://www.scutum.jp/information/waf_tech_blog/2026/10/waf-blog-085.html
 https://www.spinellis.gr/blog/20261008/?li261008
+https://www.tak-dcxi.com/article/website-pre-launch-checklist/
 https://www.tanp-blog.com/entry/2026/10/15/110018
 https://www.techno-edge.net/article/2026/09/07/5471.html
 https://www.techno-edge.net/article/2026/10/12/5574.html
@@ -1492,6 +1518,7 @@ https://zenn.dev/tmiyachi/articles/claude-team-managed-settings
 https://zenn.dev/tokium_dev/articles/adr-authoring-guideline
 https://zenn.dev/tomatomerde/articles/semantic-conflicts-outside-code
 https://zenn.dev/toshipon/articles/claude-code-security-assessment-skill
+https://zenn.dev/tsuemura/articles/81194bee65de6a
 https://zenn.dev/twinharness/articles/ai-telegraph-vs-plain-japanese
 https://zenn.dev/ubie_dev/articles/45501469c9c044
 https://zenn.dev/uehaj/articles/jev-semgrep-grep-by-meaning
