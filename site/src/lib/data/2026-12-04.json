@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-04",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "エージェントハーネスには「eBPF」が必要だ",
+          "url": "https://news.ycombinator.com/item?id=50740535",
+          "summary_ja": "Claude CodeやCodexのような固定ヒューリスティック（圧縮閾値・要約プロンプト・推論努力量）ではなく、エージェント自身に実行制御を委ねつつ、オペレーターの予算や安全ルールを守らせるには、OSのeBPFのような検証付きのポリシー差し込み機構が必要だと論じる研究ブログ。exokernel的な「各自が自分の方針に責任を持つ」モデルは、損害を被るのが人間側であるためエージェントには当てはまらないと指摘しています。"
+        },
+        {
+          "title_ja": "サブエージェントを畳むタイミング：単一ループ＋Skill設計への移行ガイド",
+          "url": "https://zenn.dev/miyan/articles/fold-subagents-main-loop",
+          "summary_ja": "Anthropicの「サブエージェントをメインループに畳むべきとき」ガイドを整理し、ルーターや専門サブエージェントを廃してSkillの段階的開示で単一ループに集約する判断基準をまとめた記事。サブエージェントの乱立や「フランケンプロンプト」、組織図のコピー化（Conwayの法則）といった失敗モードと、残すべき3つの場面も解説しています。"
+        },
+        {
+          "title_ja": "表面をなぞるだけで終わらせないAIリサーチ用スキル「grove-insight」「grove-search」を開発",
+          "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+          "summary_ja": "ディープリサーチが浅くなる原因を「検索の力不足」と「集めた情報を咀嚼して組み直す工程の欠如」と分析し、軽量モデルを並列の検索役にして要点だけを本体に返すスキルと、点→線→面へ洞察を組み上げるスキルを作った紹介記事。Codex・Claude Code・ChatGPT向けに用意されています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "Claude Code と Codex に同じ実装を書かせて比べた。6件とも1回目のレビューで直す所が出た",
+          "url": "https://zenn.dev/qzailabs/articles/claude-code-codex-same-task-blind-review",
+          "summary_ja": "本番の実装3題を両ツールに同条件で作り直させたところ、6件すべてがそのままでは取り込めず、設計文書に書かれた「欠けを0件と見せない」などの約束が外れる例もあった。評価側モデルの好みが点数に出る傾向も示しつつ、書く役とレビュー役を分けるときに先に確かめるべき5つのチェックリストを提示しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "放置サイトはMuseにまかせよう",
+          "url": "https://blog.hamachiya.jp/entry/muse",
+          "summary_ja": "自前のLinux環境を持ちコマンドを打てるAIエージェント「Muse」にSSHアカウントを渡し、更新されずに放置されたWordPressサイトなどの点検・修正・報告まで任せる活用法を紹介。自動巡回Botに狙われやすい放置サーバーの管理は、人間がやると丸一日かかる作業をスマホから依頼するだけで済むと述べています。"
+        },
+        {
+          "title_ja": "グループ内でAI製アプリを共有できるサイト「ZAP ROOM」を運営して1年",
+          "url": "https://techblog.kayac.com/intro-zaproom",
+          "summary_ja": "非エンジニアがGemini CanvasやClaude Codeで作った社内向けWebアプリを共有できる基盤を1年運営した振り返り。「人が機能を知らなくてもAIが知っていれば使える」形にし、サーバーを書かずにデータを守れる仕組みなど、インフラ知識が必要な部分を基盤側で肩代わりする設計方針を紹介しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "欧州のオープンモデル「Prelude 9B」公開",
+          "url": "https://news.ycombinator.com/item?id=50749376",
+          "summary_ja": "OpenEuroLLMコンソーシアム初の公式モデルで、Qwen 3系アーキテクチャの9B密モデルを欧州のスーパーコンピュータLeonardoで約10兆トークン学習。ベースモデルに加え学習データ・設定・コード・中間チェックポイント・ログまでApache 2.0で公開し、35言語の多言語ベンチマークでオープンモデル上位の成績を示しています。"
+        },
+        {
+          "title_ja": "オープンウェイトモデルはどれだけ遅れているのか？",
+          "url": "https://news.ycombinator.com/item?id=50748168",
+          "summary_ja": "Sebastian Raschka氏が、各オープンウェイトモデルの公開日と同スコアのプロプライエタリモデルが初めて登場した日の差を2024年5月から集計。主要モデルは公開時点でおおむね2〜6か月遅れ（DeepSeek-R1は130日、Amazon Ergoは175日）で、中国勢と米国勢のオープンモデル首位の間にも約3か月の差があると分析しています。"
+        },
+        {
+          "title_ja": "MiniMax-M4：ネイティブマルチモーダルのオープンウェイトMoEモデル",
+          "url": "https://news.ycombinator.com/item?id=50747624",
+          "summary_ja": "総パラメータ2.74T・アクティブ66B・100万トークン文脈のMoEモデルの技術レポートが公開（重みは近日公開予定）。KVキャッシュをSSDへ退避するMSA2/MFlashKVや、専門モデルを並列学習して蒸留で統合するRL戦略を採用し、Ascend 950DT上での高い推論効率もアピールしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "748BのDeepSeek-v4.1-Flashを無改変のままRTX 4090 1枚で動かす",
+          "url": "https://news.ycombinator.com/item?id=50751970",
+          "summary_ja": "RTX 4090とEPYC CPUの構成で、量子化以外の改変なしに748Bモデルを動かし、長文生成で約79 tok/s（短いリクエスト群では平均約43 tok/s）を記録した検証レポート。12.8万トークンのログから指定値を正確に抜き出す長文脈テストの結果も公開しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "人間の思考をQwenに転送する",
+          "url": "https://news.ycombinator.com/item?id=50745210",
+          "summary_ja": "公開された脳活動データ（埋め込み電極で記録した「心の中で言った文」）を、Qwen2.5-7Bの1%未満の小さなアダプタで直接モデルに写像し、100件中21件で文を一字一句再現したという研究。脳信号を途中でテキスト化せず、Qwen本体も変更しない点が特徴で、本人の協力と電極が必須なため無断では機能しないと強調しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ベンチマーク",
+      "items": [
+        {
+          "title_ja": "「1回で足りない」コーディングエージェントに再挑戦させるとリーダーボードが変わる",
+          "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+          "summary_ja": "一発勝負の評価ではなく「もう一度試して」と指示する簡単な手法でSWE Bench LiveやDatabricks Bench V2のスコアが上がり、モデルの順位も入れ替わることを示したDatabricksの研究。人がフィードバックする実務に近い評価の必要性を訴え、社内ではエンジニア1人あたりのマージPRが2年で約5.3倍になったとも述べています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "AWS AI Factories、顧客のデータセンターでClaudeやOpenAIのモデルを提供へ",
+          "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "summary_ja": "顧客のデータセンター内にAWSがAI基盤を持ち込み運用まで行うAWS AI Factoriesで、AnthropicとOpenAIのモデルを利用できるようにすると発表。データを組織外に出せない政府・規制業種でもオンプレミスで最先端モデルを使える選択肢になります。"
+        },
+        {
+          "title_ja": "アジア太平洋の本番AI、KPIを達成したのは37％のみ　IDC調査",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+          "summary_ja": "2025年に本番稼働したAIのうちKPIを達成したのは37％、78％の組織がAI支出を2027年のコスト圧迫要因の上位に挙げる一方、投資は拡大を続けているとIDCが報告。エージェントの自律性・フィジカルAI・データレジデンシー・価格モデルを一体で判断すべきだと提言し、特に主権AIの選択は後から変えにくいと指摘しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/プライバシー・監視",
+      "items": [
+        {
+          "title_ja": "米ワシントン州レドモンド警察、AIによる大規模監視を秘密裏に導入",
+          "url": "https://news.ycombinator.com/item?id=50752383",
+          "summary_ja": "レドモンド警察が115台以上のカメラをAXONのAI監視基盤FUSUSに接続し、ナンバープレート自動認識やAI検索を備えたリアルタイム情報センターを、市議会や市民への十分な説明なく稼働させていたと地元メディアが報道。公式資料では「新たな監視能力は追加しない」と説明されていた点を問題視しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "「AIヌード化アプリ」に対するEUの新禁止措置が発効",
+          "url": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
+          "summary_ja": "本人の同意なく服を脱がせた画像や児童性的画像を生成するAIツールを禁止する規制が2026年12月2日にEUで発効。ヌード化専用でなくとも「技術的に可能」なツールは対象になり得るため、汎用の画像生成サービスにも安全策が求められます。"
+        },
+        {
+          "title_ja": "Instagram、AIラベルのないリアルなAI生成コンテンツを「おすすめ」から除外へ",
+          "url": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
+          "summary_ja": "InstagramがAI生成コンテンツのラベル付け方針を更新し、ラベルなしのリアルなAIコンテンツやそれを投稿するプロフィールを「おすすめ」に表示しないと発表。表示制限を通じて投稿者に自己申告を促す仕組みです。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号",
+      "items": [
+        {
+          "title_ja": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+          "summary_ja": "最先端AIが未解決の数学問題を解き一部暗号の安全性に影響する発見があったことを受け、ONCD・NSA・CISAが耐量子暗号（PQC）への移行加速を勧告し、Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracleが共同で支持を表明。CloudflareのCEOは「軽く見ないで」と呼びかけ、非公開説明をめぐってネットでも議論が広がっています。"
+        },
+        {
+          "title_ja": "Cloudflare、2027年に完全な耐量子化を達成へ（Project Quantum Leap）",
+          "url": "https://news.ycombinator.com/item?id=50744609",
+          "summary_ja": "2017年から耐量子暗号に取り組んできたCloudflareが、鍵交換だけでなく証明書・認証まで含めて2027年に全面的に耐量子化する計画を発表。ブラウザからの接続の73％は既に耐量子鍵交換を使っており、Merkle Tree Certificatesなど標準化の取り組みも紹介しています。同日にはTailscaleもv1.106で耐量子鍵交換を導入しました。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "21年前から存在したLinuxの重大な脆弱性、ファイアウォールルールを回避可能に",
+          "url": "https://news.ycombinator.com/item?id=50751730",
+          "summary_ja": "Netfilterのコネクション追跡（conntrack）に、長い拡張ヘッダを持つ断片化IPv6パケットで通信を誤分類させ、認証なしにファイアウォールを回避できる脆弱性（CVSS 9.1）が見つかった。カーネル2.6.15以来の不具合で、5.10〜7.4系に修正版が出ており、パッチ適用までは不要なIPv6の無効化が推奨されています。"
+        },
+        {
+          "title_ja": "Androidマルウェアによる不正送金や不正決済が起きる仕組みを理解する",
+          "url": "https://engineers.ntt.com/entry/202612-adventcalender-day3/entry",
+          "summary_ja": "2026年8月末から観測されている、楽天やセブンイレブンなどを装ってAndroidマルウェアを配布するフィッシングキャンペーンについて、感染経路から不正送金・不正決済に至る裏側をNTTドコモビジネスのNA4Secが注意喚起を兼ねて解説しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI時代の防御",
+      "items": [
+        {
+          "title_ja": "CIガードレールによるセキュリティシフトレフトを改めて考える",
+          "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
+          "summary_ja": "生成AIでコードが大量・高速にデプロイされる時代に、脆弱性や設定不備をCIで検出して問題のある変更のマージを防ぐ「CIガードレール」の重要性が増しているとして、ABEMAのクラウドセキュリティチームの取り組みを紹介。クラウドのセキュリティ機能やSaaSの進化を踏まえた運用の見直しを解説しています。"
+        },
+        {
+          "title_ja": "Wiz AIDR：エージェント時代に向けて進化する検知と対応",
+          "url": "https://www.wiz.io/blog/wiz-aidr",
+          "summary_ja": "AIは非決定的に「意図」で動き、操作されたりドリフトしたりした広い権限のエージェントがクラウドやSaaSを横断して影響を広げ得るため、従来の手動トリアージでは間に合わないとして、AIアプリやエージェントを対象とした検知・対応製品を発表。エージェントの意図を実行時に評価するアプローチを紹介しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/アーキテクチャ",
+      "items": [
+        {
+          "title_ja": "UUIDだけではユーザーが困るので、表示用IDと連番IDを併用した話",
+          "url": "https://zenn.dev/counterworks/articles/c4288069df0b62",
+          "summary_ja": "マルチテナント化で主キーをUUIDにした結果「人間が扱えるIDが消える」問題が起き、代替キーとして表示用ID（OID）とテナントごとの連番ID（SID）を設計した連載第6回。URLへの対応方法も含め、実運用での設計判断を解説しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "Aurora PostgreSQLがデータベースのブランチ作成機能をプレビュー公開",
+          "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+          "summary_ja": "Gitのブランチのように既存データベースのコピーを手軽に作れる機能で、本番に触れずに実データでマイグレーションを試せる。AIエージェントごとにテスト用DBを用意する手間を減らす用途も想定されています。"
+        },
+        {
+          "title_ja": "1.7TBのデータをpgvectorから自社製Rust検索エンジンに移した",
+          "url": "https://news.ycombinator.com/item?id=50731995",
+          "summary_ja": "会議記録の検索をメインDB内のpgvector（ベクトルインデックスなし・1.7TB）で行っていたため、大口アカウントで最大40秒かかり、検索のたびにアプリ全体が遅くなっていた。専用のRust製検索基盤に作り直して高速化・精度向上・コスト削減を実現した経緯を解説しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "ArkType 3.0：集合論ベースで事前コンパイルするTypeScriptバリデータ",
+          "url": "https://news.ycombinator.com/item?id=50749041",
+          "summary_ja": "ビルド時に各Typeを単体のバリデータへ事前コンパイルするプラグインを導入し、32シナリオすべてでZod 4より中央値15倍高速だとするArkType 3.0が正式リリース。スキーマ名やエラーメッセージを保ったままZodから移行できる手順も用意されています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・学習",
+      "items": [
+        {
+          "title_ja": "プログラマのためのLean 4入門",
+          "url": "https://sakurada.github.io/lean-for-programmers/",
+          "summary_ja": "環境構築なしにブラウザのLean 4 Webで手を動かしながら、カリー＝ハワード対応・型推論・タクティク・依存型から、自作した自然数やリスト操作の性質を機械的に証明するところまでを一気通貫で学べるハンズオン教材。TypeScriptやRustなど静的型付け言語の経験者向けです。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "生産性を100倍にするために足りないのは狂気である",
+          "url": "https://daiksy.hatenablog.jp/entry/2026/12/03/151916",
+          "summary_ja": "AIで「生産性100倍」のような非連続な飛躍が手の届くものになった一方、そのために必要な常識やレールの破壊に対し、バランスを取ることが仕事のEMほどブレーキをかけてしまうというEM同士の議論をまとめた記事。飛躍には「頭のネジを外す」種類の発想転換が要ると論じています。"
+        },
+        {
+          "title_ja": "財務幹部の54％が人員・コスト削減でAI予算を確保へ　AI定着前に人を減らすと何が起きるか",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html",
+          "summary_ja": "Gartnerの調査で、AI予算を増やす組織は92％、そのうち2027年の増額分を販管費の人員・コスト削減で賄う計画の企業が54％に上った。AIを生かした業務フローが成熟する前に人を減らすと、組織の知識が失われAI投資の価値を損なうとGartnerは警告しています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "「がんを治す」と語るのはもうやめてほしい",
+          "url": "https://news.ycombinator.com/item?id=50744748",
+          "summary_ja": "Science誌のブログ「In the Pipeline」に掲載された、AIなどの技術で「がんを治す」と安易に語る風潮への批判記事で、HNでは1200ポイント超を集めた。コメント欄では、こうした宣伝的な比喩が非現実的な期待を生み研究の進み方への認識を歪めるという賛同と、株主価値のための発言だという冷ややかな見方が交わされています。（本文取得不可のためHNコメントから要約）"
+        }
+      ]
+    }
+  ]
+}
