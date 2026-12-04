@@ -41,6 +41,7 @@ https://azukiazusa.dev/blog/fast-check-property-based-testing/
 https://azukiazusa.dev/blog/json-render-jev/
 https://azukiazusa.dev/blog/mastra-factory-software-factory/
 https://azukiazusa.dev/blog/pstack-agent-skills/
+https://azukiazusa.dev/blog/tanstack-oracles/
 https://azukiazusa.dev/blog/void-vite-cloudflare-deploy/
 https://azukiazusa.dev/blog/zod-compile-validation/
 https://blog.calif.io/p/iphone
@@ -53,6 +54,7 @@ https://blog.cybozu.io/entry/logos-overview
 https://blog.flatt.tech/entry/github_actions_widespread_supply_chain_attack
 https://blog.flatt.tech/entry/package_registry_history
 https://blog.flatt.tech/entry/php2shell
+https://blog.google/security/keeping-https-connections-safe-in-chrome/
 https://blog.hamachiya.jp/entry/muse
 https://blog.jxck.io/entries/2026-11-19/cyber-security-emergency-package.html
 https://blog.kuniwak.com/entry/vibe-fm
@@ -124,6 +126,7 @@ https://developer.feedforce.jp/entry/2026/09/15/122838
 https://developer.hatenastaff.com/entry/2026/11/20/162322
 https://developers.cyberagent.co.jp/blog/archives/64920/
 https://developers.cyberagent.co.jp/blog/archives/67804/
+https://developers.freee.co.jp/entry/enjoying-work-beyond-ai
 https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails
 https://developers.freee.co.jp/entry/remote-2026
 https://disconnect3d.pl//2026/10/02/dont-put-tilde-in-your-path/
@@ -159,6 +162,7 @@ https://forest.watch.impress.co.jp/docs/news/2156904.html
 https://forest.watch.impress.co.jp/docs/news/2158040.html
 https://forest.watch.impress.co.jp/docs/news/2160294.html
 https://forest.watch.impress.co.jp/docs/news/2161046.html
+https://forest.watch.impress.co.jp/docs/news/2161830.html
 https://forest.watch.impress.co.jp/docs/review/localai/2137694.html
 https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html
 https://forest.watch.impress.co.jp/docs/serial/yajiuma/2158241.html
@@ -252,6 +256,8 @@ https://gigazine.net/news/20261130-open-source-says-no/
 https://gigazine.net/news/20261201-aa-3d-explorer/
 https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/
 https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/
+https://gigazine.net/news/20261204-ai-play-slay-the-spire/
+https://gigazine.net/news/20261204-haru-122b-a10b-preview/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -818,13 +824,24 @@ https://news.ycombinator.com/item?id=50745210
 https://news.ycombinator.com/item?id=50747624
 https://news.ycombinator.com/item?id=50748168
 https://news.ycombinator.com/item?id=50749041
+https://news.ycombinator.com/item?id=50749139
 https://news.ycombinator.com/item?id=50749376
+https://news.ycombinator.com/item?id=50750276
 https://news.ycombinator.com/item?id=50751730
 https://news.ycombinator.com/item?id=50751970
 https://news.ycombinator.com/item?id=50752383
+https://news.ycombinator.com/item?id=50757517
+https://news.ycombinator.com/item?id=50757548
+https://news.ycombinator.com/item?id=50758376
+https://news.ycombinator.com/item?id=50759957
+https://news.ycombinator.com/item?id=50760520
+https://news.ycombinator.com/item?id=50762585
+https://news.ycombinator.com/item?id=50764475
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
+https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
+https://nira.poi.jp/x-muse-tips/
 https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/
 https://nono.sh/credential-injection
 https://note.com/_snsk/n/n9473a6e95b1c
@@ -875,6 +892,7 @@ https://pc.watch.impress.co.jp/docs/news/2153969.html
 https://pc.watch.impress.co.jp/docs/news/2155676.html
 https://pc.watch.impress.co.jp/docs/news/2159894.html
 https://pc.watch.impress.co.jp/docs/news/2161229.html
+https://pc.watch.impress.co.jp/docs/news/2161928.html
 https://pivotlake.io/blog/its-the-memory-latency-stupid/
 https://piyolog.hatenadiary.jp/entry/2026/08/23/033006
 https://piyolog.hatenadiary.jp/entry/2026/09/04/115554
@@ -896,6 +914,7 @@ https://piyolog.hatenadiary.jp/entry/2026/11/17/030254
 https://piyolog.hatenadiary.jp/entry/2026/11/20/003148
 https://piyolog.hatenadiary.jp/entry/2026/11/26/153937
 https://piyolog.hatenadiary.jp/entry/2026/11/28/110735
+https://piyolog.hatenadiary.jp/entry/2026/12/04/085906
 https://plaid.co.jp/news/20261113/
 https://plaid.co.jp/news/20261120/
 https://pola.rs/posts/release-polars-2/
@@ -1049,6 +1068,7 @@ https://tech-blog.rakus.co.jp/entry/20260918/a11y
 https://tech-blog.rakus.co.jp/entry/20261019/weekly-reflection
 https://tech-blog.rakus.co.jp/entry/20261112/characterization-test-review
 https://tech-blog.rakus.co.jp/entry/20261116/mobile-to-fullstack
+https://tech-blog.tabelog.com/entry/advent-calendar-20261204
 https://tech-blog.tabelog.com/entry/autonomous-ai-agent-pipeline-cost-verification_55
 https://tech-blog.voicy.jp/entry/2026/09/10/183722
 https://tech.andpad.co.jp/entry/2026/12/01/100000
@@ -1074,6 +1094,7 @@ https://tech.newmo.me/entry/2026/10/27/100000
 https://tech.smarthr.jp/entry/2026/09/02/120000
 https://tech.smarthr.jp/entry/2026/09/16/110205
 https://tech.smarthr.jp/entry/2026/11/30/132234
+https://tech.speee.jp/entry/ai-speed-failures-engineer-value
 https://tech.stmn.co.jp/entry/2026/10/09/121328
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
@@ -1104,6 +1125,7 @@ https://togetter.com/li/2757347
 https://togetter.com/li/2770045
 https://togetter.com/li/2770106
 https://togetter.com/li/2774063
+https://togetter.com/li/2778513
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1147,6 +1169,7 @@ https://www.anthropic.com/research/employment-at-anthropic
 https://www.anthropic.com/research/formalizing-fermats-last-theorem
 https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities
 https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source
+https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 https://www.anthropic.com/research/migrating-api-to-rust
 https://www.anthropic.com/research/multiagent-systems
 https://www.anthropic.com/research/working-with-ai
@@ -1209,6 +1232,7 @@ https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html
 https://www.itmedia.co.jp/enterprise/articles/2612/01/news027.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html
+https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html
 https://www.itmedia.co.jp/news/article/2608/28/2000000897/
 https://www.itmedia.co.jp/news/article/2608/30/2000000949/
 https://www.itmedia.co.jp/news/article/2609/04/2000001161/
@@ -1272,6 +1296,7 @@ https://www.jpcert.or.jp/at/2026/at260030.html
 https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve
 https://www.kimi.ai/blog/kimi-k3-1-pro
 https://www.kobonemi.com/entry/2026/10/03/macOS-27-Full-Disk-Access-Additional-Controls
+https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/
 https://www.m3tech.blog/entry/2026/08/25/080000
 https://www.m3tech.blog/entry/2026/08/26/110000
 https://www.m3tech.blog/entry/2026/09/18/160000
@@ -1396,6 +1421,8 @@ https://www.techno-edge.net/article/2026/11/18/5756.html
 https://www.techno-edge.net/article/2026/11/23/5793.html
 https://www.techno-edge.net/article/2026/11/26/5819.html
 https://www.techno-edge.net/article/2026/11/26/5824.html
+https://www.techno-edge.net/article/2026/12/04/5897.html
+https://www.techno-edge.net/article/2026/12/04/5908.html
 https://www.theregister.com/security/2026/11/03/north-korean-fake-job-interview-led-to-63b-binance-heist/5307398
 https://www.tokyo-np.co.jp/article/530676
 https://www.uber.com/in/en/blog/postgres-to-mysql-migration/
@@ -1467,6 +1494,7 @@ https://zenn.dev/gitmame00/articles/a8f5f300d4ea86
 https://zenn.dev/gixo/articles/engineer-learning-three-layers
 https://zenn.dev/glaciermelt/articles/prisma-postgres-rls-interactive-transaction
 https://zenn.dev/goat_eat_any/articles/claude-code-cloud-sessions
+https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1
 https://zenn.dev/hampen2929/books/ai-dev-team-guide
 https://zenn.dev/hampen2929/books/claude-code-production-guide
 https://zenn.dev/helloyuki/articles/e1e312796f35ed
@@ -1478,6 +1506,7 @@ https://zenn.dev/hiromoo/articles/reading-less-preparing-more
 https://zenn.dev/holy_fox/articles/016f9efb4eb4d6
 https://zenn.dev/holygrail/scraps/dec6ae85d06b4f
 https://zenn.dev/honabochi/articles/claude-codex-development-letters
+https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order
 https://zenn.dev/jnch/articles/18cf3f1893ee5b
 https://zenn.dev/jtcc/articles/7e74fef42580a1
 https://zenn.dev/jtechjapan_pub/articles/local-llm-qwen-flash-next-eval
@@ -1522,6 +1551,7 @@ https://zenn.dev/mizchi/articles/ai-coding-loop-formal
 https://zenn.dev/mizchi/articles/jev-lint-intro
 https://zenn.dev/mizchi/articles/laya-mlx-60fps
 https://zenn.dev/mizchi/articles/mutation-test-quality
+https://zenn.dev/mkj/articles/deaf2850ac7e69
 https://zenn.dev/mocchi_agent/articles/ceab2005012245
 https://zenn.dev/monyyy/articles/3c55e83a596ccb
 https://zenn.dev/moonlights0228/articles/c92cef1c37dc7c

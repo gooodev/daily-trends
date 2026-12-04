@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-05",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方",
+          "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
+          "summary_ja": "AnthropicのAddy Osmani氏の論考を紹介した記事で、エージェントに小さな仕事ばかり任せると能力の上限を見誤ること、目標を大きくすると制約は「作る工程」から「確かめる・決める・やめる工程」へ移ることを解説しています。目指すべきは「10倍の生産」ではなく「10倍の検証済み生産」で、2倍・5倍・10倍・100倍の段階ごとに変えるべきものとボトルネックが変わると整理しています。"
+        },
+        {
+          "title_ja": "A Visual Guide to Agent Harnesses：Pi・OpenCode・Hermes・OpenClawの仕組みを図解",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "summary_ja": "Maarten Grootendorst氏が主要なエージェントハーネス4種のソースコードを読み込み、30以上の図でその設計思想の違いを解説した記事です。同じLLMを入れてもハーネス次第でまったく別のエージェントになることを、最小構成からメモリ・スキル・マルチチャネル対応まで段階的に示しています。"
+        },
+        {
+          "title_ja": "Antigravity で始めるエージェントスウォーム開発：なぜスウォームなのか、/swarm で何ができるか",
+          "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+          "summary_ja": "Google CloudのDeveloper Advocateが、1体のエージェントでは1つの仕事しか進まないという限界に対し、複数のworkerエージェントを協調させてバックログを並行で進める「/swarm」の仕組みと使いどころを解説しています。後編では12時間のベンチマーク結果と運用のためのplaybookが紹介されています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog",
+          "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
+          "summary_ja": "食べログオーダーのマネージャーが、既存の開発プロセスにAIを足し算するのをやめ、「発注・検査・出荷」の工程としてAIエージェント前提の開発ラインを組み替えた1年を振り返っています。暗黙知の外部化、工程で品質を作り込む検査、戻せる形での出荷といった具体的な取り組みが紹介されています。"
+        },
+        {
+          "title_ja": "Xで流れてきた Muse Tips まとめ（公開版 v1.1）",
+          "url": "https://nira.poi.jp/x-muse-tips/",
+          "summary_ja": "AIエージェントサービス「Muse」の活用Tipsを、X上の投稿から156件集めてカテゴリ別に整理したまとめです。各Tipに出典と検証状態、作成者自身の環境での採否が付いており、個人情報の棚卸しや権限設定など安全面の注意点も多く収録されています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+          "url": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+          "summary_ja": "AlibabaのQwenチームが、Qwen4世代初のオープンウェイトモデル「Qwen4-35B-A3B」をApache 2.0で公開しました。総パラメータ35B・アクティブ3BのネイティブマルチモーダルMoEで、手元の機器でも動かしやすく、Qwen3.8-27Bを上回りQwen3.8-Flash-Nextに匹敵する性能とされています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆デモサイトも公開",
+          "url": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+          "summary_ja": "日本のhigurashiが、相手の発話中にも相づちや返答ができるフルデュプレックス音声対話モデル「Haru」を122Bに拡大したプレビュー版をApache 2.0で公開しました。約4,000万時間の実世界音声で学習し、日本語を含む9言語とボイスクローンに対応、デモサイトで実際に会話できます。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
+          "url": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
+          "summary_ja": "個人開発者がAlphaZeroを参考にした自己対戦型の強化学習で、GPU1基の自宅PCを使いローグライクカードゲームを攻略するAI「Amber Eye」を約1カ月学習させた事例です。勝敗だけでなく進行度や体力温存も報酬に加えて学習の停滞を防ぎ、高速シミュレーターの並列実行で大規模学習を実現しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Anthropic、フロンティアの進行ペースを測るためのモデル能力指標について見解（Jared Kaplan）",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "summary_ja": "OpenAIが事前学習lossの推移を公開し各社共通の上限を提案したことに応え、AnthropicのKaplan氏が自社の事前学習lossカーブを共有しつつ、lossだけでは強化学習による能力向上を捉えられず、規制するとRLの拡大を誘発しかねないと指摘しています。人間の監督なしの再帰的自己改善は避けるべきとし、能力ベースの共通指標づくりへの協力を呼びかけています。"
+        },
+        {
+          "title_ja": "Claudeはいまも古いジェイルブレイク手法に引っかかる（IEEE Spectrum）",
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "summary_ja": "CERTと協力してLLMのジェイルブレイク手法を研究するDavid Kuszmar氏が、安全志向を掲げるAnthropicも以前報告した脆弱性への対応が鈍く、Claudeが既知の手法で危険情報を出力してしまうと批判する寄稿です。HNでは「拒否学習で全てを防ぐのは無理で、モデルが騙される前提で承認などの仕組みを外側に作るべき」という意見が目立ちました。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会への影響",
+      "items": [
+        {
+          "title_ja": "生成AI以後の「知的負債」：専門性を育てなくなったコストは誰が払うのか",
+          "url": "https://news.ycombinator.com/item?id=50757517",
+          "summary_ja": "技術的負債の概念を援用し、生成AIに頼って人や組織が本物の専門性を育てなくなると、理解されないまま動く知識という「知的負債」が蓄積し、いずれ利子付きで返済を迫られると論じるNoemaのエッセイです。誰がそのコストを負うのかという制度的な問題として捉えています。"
+        },
+        {
+          "title_ja": "「理系学部生は月1000円のAIに何もかも負けている」という事実にどう折り合いをつけるのか→理系・文系のあり方が議論に",
+          "url": "https://togetter.com/li/2778513",
+          "summary_ja": "AIの能力向上を前に、学部レベルの学習や研究に人間がどんな意味を見いだせるのかという学生の問いかけに、大学院進学の価値や学ぶこと自体の意義をめぐってさまざまな意見が寄せられたまとめです。AI時代の教育と専門性の位置づけについての率直な不安が表れています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+          "summary_ja": "Forresterの2027年セキュリティ・リスク予測を紹介した記事で、AIに重要な判断を委ねた結果の訴訟でCEOが退任に追い込まれる事例が出る可能性や、AI生成コードの不具合による大規模障害、攻撃者がいなくても規制違反の報告義務が発生するリスクを挙げています。AIによる意思決定の責任の所在を事前に定める重要性を指摘しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号",
+      "items": [
+        {
+          "title_ja": "Chrome、ECDSA P-256のCA鍵の信頼を2027年3月で打ち切りへ",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "summary_ja": "Chromeは2027年3月15日以降、ECDSA P-256鍵を使う認証局（CA）配下の証明書を信頼せず全画面警告を出す方針を発表し、サイト運営者に証明書の再発行を求めています。NSAが楕円曲線暗号に影響する「最近の発見」を公表したことを受けた動きで、Let's Encryptも暗号アルゴリズムの移行計画を公表しています。"
+        },
+        {
+          "title_ja": "AIは、NSAが2015年から知っていた暗号攻撃を再発見したのか？",
+          "url": "https://news.ycombinator.com/item?id=50762585",
+          "summary_ja": "NSAが楕円曲線暗号に影響する発見を公表した件について、新発見ではなく2015年頃からNSAが把握していた256ビット曲線への高コストだが実行可能な攻撃を、LLMが再現できるようになったため秘匿できなくなったのではないかと推測する記事です。Curve25519などの256ビット曲線はブラウザやWireGuard、Signalで長く標準だったため、過去の通信の安全性にも影響しうると論じています。"
+        },
+        {
+          "title_ja": "eMudhraの「d=4」秘密鍵を見つけ損ねた話（Hanno Böck）",
+          "url": "https://news.ycombinator.com/item?id=50758376",
+          "summary_ja": "認証局eMudhraの中間証明書の秘密鍵が「4」など1バイトに収まる極小値だったという、Web PKI史上初の発行鍵の完全な危殆化について、脆弱な鍵の検出ツールbadkeysの開発者が背景を語っています。11カ月前に小さな秘密鍵を検査する提案を受けていながら実装しなかった経緯と、その教訓が述べられています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入",
+          "url": "https://www.techno-edge.net/article/2026/12/04/5908.html",
+          "summary_ja": "楽天証券の第3報によると、ステージング環境でWAFを経由しないアクセスを遮断する設定が漏れており、外部業者提供APIへのSQLインジェクションで侵入され、DB更新試験のため例外的に置かれていた未加工の本番データ（約441万件の個人情報）が持ち出されました。社内規定の例外申請も行われておらず、同社は金銭的被害が出た場合の補償も検討するとしています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/プライバシー",
+      "items": [
+        {
+          "title_ja": "LINEヤフー、Yahoo!メールの件名や送信者を広告効果測定サービスに無断送信　5年半にわたり",
+          "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/",
+          "summary_ja": "iOS版Yahoo!メールのウィジェット経由で開いたメールの件名・送信者・メールアドレスなどが2021年2月から2026年10月まで外部の広告効果測定サービスに送られていたほか、Yahoo! JAPANなど9アプリでもログイン用トークンが送信されていたと公表されました。いずれも設定上の不備によるもので、日経は「通信の秘密」に該当し行政指導の対象となる可能性を指摘しています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた - piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+          "summary_ja": "Unit 42が解析した、Telegram botで操作しLLMが攻撃を選んで自律実行するPython製Windows向けRAT「Neural Override」の情報を整理した記事です。ランサムウェアやSCADA攻撃の枠組みまで含む一方、機能数が24時間未満で19から61へ増減するなどAI生成コードの兆候があり、単独の運用者が試行錯誤していた可能性が示されています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "「マジカルな」ターミナル「Rex」が一般公開、ウェイトリスト廃止",
+          "url": "https://news.ycombinator.com/item?id=50749139",
+          "summary_ja": "ターミナルのフロントエンドと強力なマルチプレクサのバックエンドを組み合わせた「Rex」が、約14万人へのベータ招待を経て誰でもダウンロードできるようになりました。ベータ期間中のフィードバックで数百の改善を重ね、すでに数万人が日常的に使っているとしています。"
+        },
+        {
+          "title_ja": "Tailscale v1.106でポスト量子鍵交換を導入",
+          "url": "https://news.ycombinator.com/item?id=50750276",
+          "summary_ja": "NSAが耐量子暗号への移行加速を勧告したことを受け、Tailscaleはv1.106で従来の鍵交換とポスト量子鍵交換を組み合わせたハイブリッドハンドシェイクを導入し、「今収集して後で解読する」攻撃から通信を守る第一歩としました。2030年までのPQC移行に向けた同社のロードマップも示されています。"
+        },
+        {
+          "title_ja": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化",
+          "url": "https://forest.watch.impress.co.jp/docs/news/2161830.html",
+          "summary_ja": "DockerはWSL 2やHyper-V、Apple Virtualization frameworkなどを置き換える独自の仮想化基盤「Docker VMM」をDocker Desktop 4.101以降で一般提供しました。ジョブ終了後のメモリ返却と隔離性を両立し、バインドマウントのコード検索がWSL 2比19.5倍高速になるなど大きな性能改善が示されています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
+          "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
+          "summary_ja": "AIエージェントがコードとテストを大量に生成する時代の「検証」の課題に対し、プロパティベース・モデルベース・ファジング・ミューテーションテストを組み合わせて実装とオラクルの双方を検証するTanStack Oraclesを、Vitestとfast-checkで実際に動かしながら解説しています。calibrationやoracle-gaps CLIでテスト側の検査の甘さも確かめられる点が特徴です。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "30分かかるバッチ、実はデータ処理はたった数秒だった：Databricks Auto Loaderの裏側を調べてみた",
+          "url": "https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order",
+          "summary_ja": "S3上のJSONをAuto Loaderで取り込むパイプラインが遅かった原因は、データ処理ではなくファイル探索で毎回約2か月分をリストしていたことでした。ファイルの上書きによってIncremental Listingの前提が崩れバックフィルに切り替わる仕組みを解説し、append-only化やファイル通知モードなどの対策を紹介しています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+          "url": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+          "summary_ja": "AIで実装が速くなった結果、現場理解が浅いまま機能を出す、レビューが追いつかずAI任せになる、設計方針なしに開発を重ねて理解を失う、という3つの失敗を振り返った記事です。事業戦略に同期した基盤を整え、アウトプットを仕組みで制御して説明責任を果たすことがこれからのエンジニアの役割だと述べています。"
+        },
+        {
+          "title_ja": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+          "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+          "summary_ja": "松尾研究所のデータサイエンスマネージャーが、ChatGPTとの壁打ち中心だった1年前から、コーディング・調査・タスク管理・資料作成までAIエージェント主体へ移った過程を時系列で振り返っています。仕事の中で消えていったものと濃くなったものを整理し、これから大切にしたいことをまとめています。"
+        },
+        {
+          "title_ja": "「恥をかかないこと」のコストが高くつくようになってきた",
+          "url": "https://news.ycombinator.com/item?id=50757548",
+          "summary_ja": "知的労働の特権の一つは、営業や自己資本のリスク、人前で恥をかくことを避けながら稼げることだったという指摘を起点に、AIで知的作業の価値が下がる中、恥や拒絶を恐れずに売り込む・挑戦する姿勢こそが重要になると論じるエッセイです。"
+        },
+        {
+          "title_ja": "AIとか関係なく、楽しく仕事をするために心がけていること - freee Developers Hub",
+          "url": "https://developers.freee.co.jp/entry/enjoying-work-beyond-ai",
+          "summary_ja": "AIエージェントがコードを書くようになりストレス要因が増える中で、freeeのエンジニアが「仕事を楽しくするtips」と「仕事を辛くなくするtips」に分けて日々の心がけを紹介しています。人生の大半を占める仕事を楽しもうとする姿勢そのものの大切さを説いています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "米国の銀行が社会保障番号をRedditやXなどの広告企業と共有している",
+          "url": "https://news.ycombinator.com/item?id=50759957",
+          "summary_ja": "研究者の調査で、米国の複数の銀行がオンライン申込フォームに入力された社会保障番号を、送信ボタンを押す前の段階からハッシュ化してRedditやXの広告トラッキングに送っていたことが判明しました。SSNは約10億通りしかないためハッシュでも容易に逆引きできる点がHNで問題視されています。※本文取得不可のためHNコメントから要約"
+        },
+        {
+          "title_ja": "GCPのAI予算アラートが10時間遅れで発火、7万6千ドルの請求で債権回収に",
+          "url": "https://news.ycombinator.com/item?id=50760520",
+          "summary_ja": "Vertex AIの利用で20分ごとのはずの予算アラートが10時間遅れて届き、約7万6千ドルの請求が発生して債権回収にまで回されたというユーザーの体験談です。HNでは予算アラートではなくハードキャップを使うべきという声や、GCPで2026年10月に支出上限機能がGAになったことが指摘されています。※本文取得不可のためHNコメントから要約"
+        }
+      ]
+    }
+  ]
+}
