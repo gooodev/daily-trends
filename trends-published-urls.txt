@@ -95,6 +95,8 @@ https://codezine.jp/article/detail/30424
 https://codezine.jp/article/detail/30438
 https://codezine.jp/article/detail/30501
 https://codezine.jp/article/detail/30505
+https://codezine.jp/article/detail/30585
+https://codezine.jp/article/detail/30586
 https://coliss.com/wp-content/cache/all/articles/build-websites/operation/work/7-adobe-apps-open-sourced.html/index.html
 https://collusion.wiki/
 https://comcomponent.com/blog/ada-vs-rust-safety/
@@ -275,6 +277,7 @@ https://github.com/libraz/suzume
 https://github.com/minorun365/agent-builder-skills
 https://github.com/mitaku/andon
 https://github.com/mizorewww/laya-mlx
+https://github.com/openai/mcpfs
 https://github.com/thisisme6598/gemini_files/
 https://gmo-cybersecurity.com/blog/20261019/
 https://go.dev/blog/http-connection-reuse
@@ -315,6 +318,7 @@ https://huggingface.co/papers/2611.34232
 https://huggingface.co/papers/2611.34813
 https://huggingface.co/papers/2611.38132
 https://huggingface.co/papers/2612.02442
+https://huggingface.co/papers/2612.06137
 https://ikotaslabs.com/news/2026-11-27
 https://inside.pixiv.blog/2026/10/22/193321
 https://internet.watch.impress.co.jp/docs/column/security/2138390.html
@@ -386,6 +390,7 @@ https://markezine.jp/news/detail/77595
 https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering
 https://methane.hatenablog.jp/entry/2026/09/04/AI_Coding%E6%99%82%E4%BB%A3%E3%81%AEOSS%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86
 https://mitchellh.com/writing/libghostty-1-0
+https://miyakawataku.hatenablog.com/entry/20261205/1796479829
 https://mtx2s.hatenablog.com/entry/2026/09/21/182658
 https://mtx2s.hatenablog.com/entry/2026/11/09/210114
 https://na2hiro.hatenablog.com/entry/2026/09/02/%E9%80%80%E8%81%B7%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E5%B0%B1%E8%81%B7%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82
@@ -396,6 +401,7 @@ https://news.mynavi.jp/techplus/article/20261009-5099252/
 https://news.mynavi.jp/techplus/article/20261120-5367457/
 https://news.mynavi.jp/techplus/article/20261125-5406233/
 https://news.tv-asahi.co.jp/news_international/articles/900199131.html
+https://news.tv-asahi.co.jp/news_politics/articles/900205974.html
 https://news.web.nhk/newsweb/na/nd-20261016de60742
 https://news.web.nhk/newsweb/na/nd-20261105de71024
 https://news.web.nhk/newsweb/na/nd-20261110de73285
@@ -837,6 +843,16 @@ https://news.ycombinator.com/item?id=50759957
 https://news.ycombinator.com/item?id=50760520
 https://news.ycombinator.com/item?id=50762585
 https://news.ycombinator.com/item?id=50764475
+https://news.ycombinator.com/item?id=50770970
+https://news.ycombinator.com/item?id=50771319
+https://news.ycombinator.com/item?id=50772169
+https://news.ycombinator.com/item?id=50772881
+https://news.ycombinator.com/item?id=50772977
+https://news.ycombinator.com/item?id=50773224
+https://news.ycombinator.com/item?id=50773827
+https://news.ycombinator.com/item?id=50774578
+https://news.ycombinator.com/item?id=50775540
+https://news.ycombinator.com/item?id=50775641
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -844,6 +860,7 @@ https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
 https://nira.poi.jp/x-muse-tips/
 https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/
 https://nono.sh/credential-injection
+https://note.com/110416/n/n4bd75dd7586b
 https://note.com/_snsk/n/n9473a6e95b1c
 https://note.com/aatoku/n/n129df4db50ba
 https://note.com/assuredjp/n/n6ec5f6544e0c
@@ -946,6 +963,7 @@ https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e
 https://qiita.com/ktdatascience/items/02b6b45e2ca7d34ad146
 https://qiita.com/ktdatascience/items/666a82fcdf3dc4af00d7
 https://qiita.com/nabe2030/items/ad2b6c223e5992ba78e4
+https://qiita.com/naunari/items/654b8456e41fae0727c7
 https://qiita.com/nogataka/items/d6a54f3694726b9141f3
 https://qiita.com/nuco_d/items/b279477cbcdbe5921abd
 https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8
@@ -964,6 +982,7 @@ https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090
 https://qiita.com/superdora-cloud/items/8cad27487cd0e67d088c
 https://qiita.com/suwa_nobu/items/bc2e80a8c1d61b0b2cfe
 https://qiita.com/take-yoda/items/e5d9ce6618523af1ffc5
+https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a
 https://qiita.com/teppei19980914/items/205353ed847956c45dd2
 https://qiita.com/tetsuro731/items/1f91493cfddbd53343b3
 https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e
@@ -1028,6 +1047,7 @@ https://speakerdeck.com/lycorptech_jp/aidlc-aidd-workshop
 https://speakerdeck.com/minodriven/invisible-requirement-thinking
 https://speakerdeck.com/minorun365/2026-11-lab-datsubotorunekku-ningen
 https://speakerdeck.com/mirakui/20261127-yapc-lt
+https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx
 https://speakerdeck.com/nakanao/ai-ni-makaseta-hinshitsu-ha-dare-ga-mitateru-no-ka-ai-jidai-no-tesuto-manejimento
 https://speakerdeck.com/nrslib/from-observer-to-practitioner-going-deep-into-domains-in-the-age-of-ai
 https://speakerdeck.com/nrslib/llms-evolve-harnesses-break
@@ -1095,6 +1115,7 @@ https://tech.smarthr.jp/entry/2026/09/02/120000
 https://tech.smarthr.jp/entry/2026/09/16/110205
 https://tech.smarthr.jp/entry/2026/11/30/132234
 https://tech.speee.jp/entry/ai-speed-failures-engineer-value
+https://tech.speee.jp/entry/collaborative-requirements-definition
 https://tech.stmn.co.jp/entry/2026/10/09/121328
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
@@ -1126,6 +1147,7 @@ https://togetter.com/li/2770045
 https://togetter.com/li/2770106
 https://togetter.com/li/2774063
 https://togetter.com/li/2778513
+https://togetter.com/li/2778857
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1232,6 +1254,7 @@ https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html
 https://www.itmedia.co.jp/enterprise/articles/2612/01/news027.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html
+https://www.itmedia.co.jp/enterprise/articles/2612/04/news016.html
 https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html
 https://www.itmedia.co.jp/news/article/2608/28/2000000897/
 https://www.itmedia.co.jp/news/article/2608/30/2000000949/
@@ -1290,6 +1313,7 @@ https://www.itmedia.co.jp/news/article/2611/30/2000003547/
 https://www.itmedia.co.jp/news/article/2612/02/2000003598/
 https://www.itmedia.co.jp/news/article/2612/02/2000003599/
 https://www.itmedia.co.jp/news/article/2612/03/2000003702/
+https://www.itmedia.co.jp/news/article/2612/05/2000003748/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1473,6 +1497,7 @@ https://zenn.dev/azunyan/articles/7a105969d7d16c
 https://zenn.dev/babarot/articles/claude-code-session-recall
 https://zenn.dev/caphtech/articles/qwen38-zh-ban
 https://zenn.dev/charge0315/articles/9008a27f7902b4
+https://zenn.dev/churadata/articles/f1d7b6de0ee52e
 https://zenn.dev/citras/articles/agents-md-what-to-write
 https://zenn.dev/coji/articles/artifactshare-preview-claude-codex-cursor
 https://zenn.dev/counterworks/articles/c4288069df0b62
@@ -1486,9 +1511,11 @@ https://zenn.dev/emilk1225/articles/73356c9b0e156d
 https://zenn.dev/emilk1225/articles/d37feb664ed8e5
 https://zenn.dev/facraft/articles/aws-org-security-for-enterprise-saas
 https://zenn.dev/factory_dx_eng/articles/ai-handson-veteran-autonomy
+https://zenn.dev/finatext/articles/5f8e8dc8a4bc41
 https://zenn.dev/finatext/articles/7dbbd9371fe046
 https://zenn.dev/finatext/articles/dbt-snowflake-and-tag
 https://zenn.dev/folkbench/articles/c90bdf45161bf2
+https://zenn.dev/gamella/articles/4b5cdb7db100fc
 https://zenn.dev/gangy/articles/04597efe1b64c5
 https://zenn.dev/gitmame00/articles/a8f5f300d4ea86
 https://zenn.dev/gixo/articles/engineer-learning-three-layers
@@ -1611,8 +1638,10 @@ https://zenn.dev/toshipon/articles/claude-code-security-assessment-skill
 https://zenn.dev/tsuemura/articles/81194bee65de6a
 https://zenn.dev/twinharness/articles/ai-telegraph-vs-plain-japanese
 https://zenn.dev/ubie_dev/articles/45501469c9c044
+https://zenn.dev/ubie_dev/articles/ec5badae9082af
 https://zenn.dev/uehaj/articles/jev-semgrep-grep-by-meaning
 https://zenn.dev/unsoluble_sugar/articles/8cdf1efc01e6cb
+https://zenn.dev/warifu_dev/articles/c31756ecab2d57
 https://zenn.dev/watany/articles/342b9815dd0553
 https://zenn.dev/web_benriya/articles/ai-sql-verification-bigquery-framework
 https://zenn.dev/web_benriya/articles/bigquery-data-engineering-agent-pipelines
