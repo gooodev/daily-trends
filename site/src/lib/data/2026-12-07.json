@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-07",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "AIに「ものの調べ方」を教える調査スキル「imozuru」を作ってバズった話",
+          "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
+          "summary_ja": "AIの調べものが物足りない原因を「なぜなぜ分析」で掘り下げ、情報探索研究の知見（要約させない、引用をたどる等）を手順化したClaude Code向けスキル「imozuru」の設計を解説。AIアシスタントアプリ「Muse」に組み込んで検索力を補う活用記事も話題になっている。"
+        },
+        {
+          "title_ja": "AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス",
+          "url": "https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9",
+          "summary_ja": "設計とチェックリスト作成をGemini、実装・独立レビュー・テストをClaudeに分担し、受け入れ要件を固定した4段階プロセス（設計・実装・動作確認・振り返り）でEpicを回した事例。コンテキストを共有しないレビューエージェントやpushを止めるゲートスクリプトなど、品質担保の仕組みが具体的。"
+        },
+        {
+          "title_ja": "仕様書をAIが読める形にした：取得・整形・振り分けの設計（mediba）",
+          "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+          "summary_ja": "社内wikiの大量の仕様書をローカルMarkdownに取り込み、AGENTS.mdで探索の起点を示すことで、Claude Codeが根拠のない推測で答えるのを抑え、回答の根拠ページを人が確認できるようにした設計を解説している。"
+        },
+        {
+          "title_ja": "エージェントメモリにおける「苦い教訓」",
+          "url": "https://news.ycombinator.com/item?id=50779419",
+          "summary_ja": "専用のメモリシステムを作り込むより、エージェントに自身のイベントログをSQLや検索で直接引かせる方が主要ベンチマークで同等以上の性能を出し、モデルの賢さに応じてスケールすると主張。圧縮を問い合わせ時まで遅らせることで情報損失を防ぐという考え方。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "業務理解をSkill化し、二度と考えなくてよい状態へ——開発投資の割合を50%増やした話（Speee）",
+          "url": "https://tech.speee.jp/entry/solve-once-never-again",
+          "summary_ja": "AI活用で各事業部からの依頼が倍増した開発基盤チームが、全工程の自動化ではなく一つひとつの問題を理解し考え抜いてSkillとして型にする方針に切り替え、投資に充てる時間を約4割から6割近くまで引き上げた経緯を紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "LLMが生成するUIの「におい」とその避け方",
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "summary_ja": "AI生成UIにありがちな無意味なパララックス、光るグラデーション、グラスモーフィズムなどを映画の「動機のないカメラワーク」になぞらえて列挙し、状態の伝達や注意誘導に役立たない装飾は削るという実践的なルールをまとめたガイド。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "オープンソースモデルを数学者の信頼できる研究アシスタントにする（Tencent HyMath）",
+          "url": "https://news.ycombinator.com/item?id=50784883",
+          "summary_ja": "Tencentが中国系オープンモデルとGPT系モデルを数学の研究課題で比較し、オープンモデルを数学研究の補助に使えるようにする取り組みを報告。HNでは「主要ラボには珍しい誠実さで、オープンモデルのベンチマーク最適化ぶりが見える」との評価が目立った。※本文取得不可のためHNコメントから要約"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "ローカルモデルはもう「十分に良い」",
+          "url": "https://news.ycombinator.com/item?id=50783316",
+          "summary_ja": "Qwen3.8-27Bの登場を機にClaudeのサブスクリプションをやめた筆者が、Inkling 2 Miniなど小型の「十分に良い」モデルに共通する特性と、量子化して手元で動かす実用性を論じている。HNではMoEモデルや、クラウドをバックアップにするハイブリッド構成の議論も。"
+        },
+        {
+          "title_ja": "富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件",
+          "url": "https://note.com/kiyo_shin/n/n65182286adea",
+          "summary_ja": "コンテキストを階層的に圧縮・復元する富士通のアーキテクチャPHOTONを論文から独自実装し、RTX 5090上で約2万トークン入力時にTTFT約25.6倍、生成完了まで約6.4倍の高速化とKVキャッシュ90%削減を確認。推論エンジンの違いなど比較条件の注意点も明記している。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "RTX 3060Ti 1台だけで学習した言語モデル「Lyra-326M」、開発者は14歳",
+          "url": "https://gigazine.net/news/20261206-lyra-326m/",
+          "summary_ja": "セルビアの14歳の開発者が、VRAM 8GBのRTX 3060Ti 1枚でFineWeb-Eduなど64億トークンからゼロ学習した3.26億パラメーターのモデルを、事前学習・SFT・推論パイプラインとともに公開した。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告——開発企業に3つの要請",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+          "summary_ja": "MI6長官がドーハ・フォーラムで、公開前の第三者安全性評価、攻撃能力の高いモデルの防御側への優先提供、人間の監督下での段階的な自律性拡大の3点をAI開発企業に要請。AIによる暗号解析の進展とPQC移行の動きにも言及した。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "米NSA、AIを使った暗号研究への規制を検討",
+          "url": "https://news.ycombinator.com/item?id=50787397",
+          "summary_ja": "AI企業による暗号の弱点発見を受け、NSAがAIを用いた暗号研究に制限をかけることを検討しているとロイターが報道。HNでは「敵対国は研究を続けるのに米国の研究者だけが締め出される」と反発する声が多い。※本文取得不可（ペイウォール）のためHNコメントから要約"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会・生活への影響",
+      "items": [
+        {
+          "title_ja": "【日記】AIアシスタントアプリ「Muse」をインストールしてから1週間が経った",
+          "url": "https://note.com/guiltyjake/n/n44ef90bc0d8b",
+          "summary_ja": "AIに詳しくない筆者が、アバターと会話できるAI秘書アプリ「Muse」を使い始め、数回のやり取りでキャラクターに愛着が湧き、アプリ側の巧みな導線で使い続けるようになった過程を率直に綴る。キャラクター性を持つAIが人に与える影響を考えさせる記録。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号・耐量子暗号",
+      "items": [
+        {
+          "title_ja": "AI企業が開示した暗号解析の進展と耐量子暗号への移行前倒しまとめ（piyolog）",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
+          "summary_ja": "OpenAIとAnthropicが未公開モデルの検証中に既存暗号の数学的な弱点を発見したと公表した件と、NSAのPQC移行加速勧告、大手9社の支持声明、ブラウザ・認証局の前倒し対応などを時系列で整理。両社はNIST PQC標準には影響せず差し迫った脅威ではないとしている。"
+        },
+        {
+          "title_ja": "OpenSSH、ML-DSA 87とECDSA P-384の複合署名に対応",
+          "url": "https://news.ycombinator.com/item?id=50781297",
+          "summary_ja": "OpenSSHに耐量子署名ML-DSA-87と従来のECDSA P-384を組み合わせたコンポジット署名のサポートが追加された。PQC移行が前倒しされる中、鍵交換に続き認証面でもハイブリッド化が進む動き。※本文取得不可のためHNタイトル・コミット情報から要約"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "中古で買った5GルーターにTailscaleのバックドアが仕込まれていた",
+          "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+          "summary_ja": "中古のTelstra 5Gルーターを調べたところ、売り手のTailscaleネットワークに購入者の姓入りの名前でexit node登録され、自宅LANがサブネットルートとして公開されていた。パスワードなしのroot shellも見つかり、確認方法と対処を解説している。"
+        },
+        {
+          "title_ja": "Intel、複数世代のCPUでHyper-Threadingの不具合を確認（修正不可）",
+          "url": "https://news.ycombinator.com/item?id=50781892",
+          "summary_ja": "Alder Lake・Raptor Lake・Meteor Lakeなどで、同じ物理コアを共有する論理スレッドが他方の命令実行を遅延させる不具合が仕様書更新で文書化された。シリコンは「No Fix」でファームウェアでの緩和のみ、トリガー条件や実害は未公表。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "LLMハニーポットネットワーク運用から得た知見",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "summary_ja": "設定ミスで無料推論できるように見せかけたLiteLLM・Ollama・vLLMの囮サーバー群を4週間運用し、1万1312アドレスから42万件超のリクエストを記録。脱獄プロンプトを含む想定外の通信が大半だったという、露出したLLMサーバーを狙う実態の分析。"
+        }
+      ]
+    },
+    {
+      "name": "Security/認証",
+      "items": [
+        {
+          "title_ja": "なぜパスキーは安全だと言われているのか？自分の言葉で説明できますか？",
+          "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464",
+          "summary_ja": "情報漏洩が相次ぐ中で普及が進むパスキーについて、公開鍵暗号に基づく仕組み、フィッシング耐性やサーバー漏洩時にも秘密が流出しない理由を、パスワードとの比較で平易に解説している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に",
+          "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+          "summary_ja": "Next.js 16.5ではTurbopackのコンパイル高速化・メモリ削減に加え、Go言語でのWebアプリ開発に対応。AI時代にはJS/TSの開発生産性だけでなくコンパイル言語の実行効率も重要になるという背景を解説している。"
+        },
+        {
+          "title_ja": "Vercel「AI SDK 7.1」公開、実行中エージェントへの介入やバッチ処理に対応",
+          "url": "https://codezine.jp/article/detail/30588",
+          "summary_ja": "長時間動くエージェント向けに、実行中のターンへの修正メッセージ送信（ステアリング）、大規模ツールセット対応、ストリーム途中のエラー復旧、複数プロセスの単一トレース化を追加。HarnessAgentにCline、Cursor、GitHub Copilotなど5つのアダプタも加わった。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "ミッチェル・ハシモト氏主導のターミナルマルチプレクサ「Rex」Mac版が正式リリース",
+          "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+          "summary_ja": "HashiCorp共同創業者が率いるSuperlogical初の製品で、「世界中のどのマシンもlocalhostのように」扱えるターミナルマルチプレクサ。macOS/iOS版が正式提供、Windows/Linux版はアーリーアクセスで、サーバー側はLinux・FreeBSD・Windowsに対応する。"
+        },
+        {
+          "title_ja": "【期限あり】年末年始までに確認したいGitHubの変更12件",
+          "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae",
+          "summary_ja": "pull_request_targetの挙動変更、Copilot code reviewの課金、モデルルールの廃止など、年末年始までに対応が必要なGitHubの変更を期限付きで整理。GitHub Actionsのセキュリティにも関わる項目が含まれる。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/キャリア",
+      "items": [
+        {
+          "title_ja": "伸びるやつはやってくる（そーだいなるらくがき帳）",
+          "url": "https://soudai.hatenablog.com/entry/2026/12/04/124252",
+          "summary_ja": "1on1を通じて見えた「伸びる人」の共通点として、勧められたことをとりあえず何回かやってみて内省を回し、その上で取捨選択する姿勢を挙げる。計画的偶発性理論にも通じる成長の習慣論。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/働き方",
+      "items": [
+        {
+          "title_ja": "企業のサイバー対応業務を「残業上限の例外」とする政府方針に現場から悲鳴",
+          "url": "https://togetter.com/li/2779472",
+          "summary_ja": "サイバー攻撃の調査・脆弱性対策業務に労基法の時間外労働上限の例外を適用する政府指針の検討に、セキュリティ・インフラ現場から悲鳴と怒りが上がる一方、サービス残業を防ぎ正当な残業代を払わせる措置ではとの見方も出ている。"
+        },
+        {
+          "title_ja": "さいきんの文章の書き方や開発方法について（逆瀬川）",
+          "url": "https://nyosegawa.com/posts/recent-writing-and-development/",
+          "summary_ja": "調べてまとめるだけの記事はAgentで誰でも手に入るため書かなくなり、下書きはAgentに任せて違和感のある部分を書き直すなど、Coding Agent全盛期の文章執筆と開発の進め方を共有している。"
+        }
+      ]
+    }
+  ]
+}

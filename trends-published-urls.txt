@@ -51,6 +51,7 @@ https://blog.cloudflare.com/emdash-cms-plugin-registry/
 https://blog.cloudflare.com/mcp-security-updates/
 https://blog.cloudnative.co.jp/articles/answer-ai-era-zero-trust/
 https://blog.cybozu.io/entry/logos-overview
+https://blog.euhe.eu/posts/second-hand-router-backdoor/
 https://blog.flatt.tech/entry/github_actions_widespread_supply_chain_attack
 https://blog.flatt.tech/entry/package_registry_history
 https://blog.flatt.tech/entry/php2shell
@@ -97,6 +98,7 @@ https://codezine.jp/article/detail/30501
 https://codezine.jp/article/detail/30505
 https://codezine.jp/article/detail/30585
 https://codezine.jp/article/detail/30586
+https://codezine.jp/article/detail/30588
 https://coliss.com/wp-content/cache/all/articles/build-websites/operation/work/7-adobe-apps-open-sourced.html/index.html
 https://collusion.wiki/
 https://comcomponent.com/blog/ada-vs-rust-safety/
@@ -260,6 +262,7 @@ https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/
 https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/
 https://gigazine.net/news/20261204-ai-play-slay-the-spire/
 https://gigazine.net/news/20261204-haru-122b-a10b-preview/
+https://gigazine.net/news/20261206-lyra-326m/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -853,6 +856,14 @@ https://news.ycombinator.com/item?id=50773827
 https://news.ycombinator.com/item?id=50774578
 https://news.ycombinator.com/item?id=50775540
 https://news.ycombinator.com/item?id=50775641
+https://news.ycombinator.com/item?id=50779419
+https://news.ycombinator.com/item?id=50781297
+https://news.ycombinator.com/item?id=50781892
+https://news.ycombinator.com/item?id=50783316
+https://news.ycombinator.com/item?id=50783703
+https://news.ycombinator.com/item?id=50784883
+https://news.ycombinator.com/item?id=50787125
+https://news.ycombinator.com/item?id=50787397
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -865,7 +876,9 @@ https://note.com/_snsk/n/n9473a6e95b1c
 https://note.com/aatoku/n/n129df4db50ba
 https://note.com/assuredjp/n/n6ec5f6544e0c
 https://note.com/at_sushi_at/n/n2e6ea3453e37
+https://note.com/guiltyjake/n/n44ef90bc0d8b
 https://note.com/kirik/n/n8e7920167c3f
+https://note.com/kiyo_shin/n/n65182286adea
 https://note.com/npaka/n/n1d86b2196515
 https://note.com/npaka/n/n2b9c36c471b6
 https://note.com/npaka/n/n5ac6abd04d67
@@ -893,6 +906,7 @@ https://note.com/yukukotani/n/n5607be0f8f4f
 https://nowokay.hatenablog.com/entry/2026/11/13/101644
 https://nyosegawa.com/posts/data-leak-era/
 https://nyosegawa.com/posts/qiita-writing-before-after-ai/
+https://nyosegawa.com/posts/recent-writing-and-development/
 https://onk.hatenablog.jp/entry/2026/11/25/022804
 https://openai.com/index/ai-agent-link-safety/
 https://openai.com/index/combatting-adversarial-distillation
@@ -932,6 +946,7 @@ https://piyolog.hatenadiary.jp/entry/2026/11/20/003148
 https://piyolog.hatenadiary.jp/entry/2026/11/26/153937
 https://piyolog.hatenadiary.jp/entry/2026/11/28/110735
 https://piyolog.hatenadiary.jp/entry/2026/12/04/085906
+https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
 https://plaid.co.jp/news/20261113/
 https://plaid.co.jp/news/20261120/
 https://pola.rs/posts/release-polars-2/
@@ -942,8 +957,10 @@ https://ptyhard.co.jp/blog/2026/10/code-review
 https://pwn.ai/blog/firecracker-escape
 https://pwn.ai/upload2shell
 https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8
+https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299
 https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a
 https://qiita.com/TaigoKuriyama/items/850a26760fc3c8d111ad
+https://qiita.com/TooMe/items/d7a8c1821456a5db8464
 https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8
 https://qiita.com/Y-Y-dev/items/d526fb7cdbe35a3f9384
 https://qiita.com/amiyamamoto/items/2c380c550963c8a5ca7a
@@ -971,6 +988,7 @@ https://qiita.com/rawajifu8752/items/71f1c6ac68350683556e
 https://qiita.com/ryosuke_ohori/items/5c560c086d8c92173ac7
 https://qiita.com/satokan3/items/015dacd6e133c9f1327e
 https://qiita.com/shahin0809/items/05a6c7431ee7e5b6e520
+https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae
 https://qiita.com/shahin0809/items/81e6a6737b2254bdc6ed
 https://qiita.com/shun123/items/260b4fa2c791da70f263
 https://qiita.com/songchong/items/073f202bb0ca65611b30
@@ -1019,6 +1037,7 @@ https://smhn.info/202611-gemini-subscription-third-party-harness-december-2
 https://songmu.jp/riji/entry/2026-10-11-github-actions-artifact-attestations.html
 https://songmu.jp/riji/entry/2026-10-24-scaling-github-actions-runners-with-ghalet.html
 https://sorae.info/space/20261115-starship-15.html
+https://soudai.hatenablog.com/entry/2026/12/04/124252
 https://speakerdeck.com/22mi/how-to-design-self-improvement-for-ai-agents
 https://speakerdeck.com/akiratom/ai-kudou-kaihatsu-ha-doko-made-kita-no-ka-no-saishin-jittai-chousa-de-yomitoku-genzaichi-devin-con-tokyo
 https://speakerdeck.com/anizozina/akitekucha-kanfarensu-2026-atomawashi-dekiru-sekkei-maedaoshi-subeki-sekkei
@@ -1116,6 +1135,7 @@ https://tech.smarthr.jp/entry/2026/09/16/110205
 https://tech.smarthr.jp/entry/2026/11/30/132234
 https://tech.speee.jp/entry/ai-speed-failures-engineer-value
 https://tech.speee.jp/entry/collaborative-requirements-definition
+https://tech.speee.jp/entry/solve-once-never-again
 https://tech.stmn.co.jp/entry/2026/10/09/121328
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
@@ -1148,6 +1168,7 @@ https://togetter.com/li/2770106
 https://togetter.com/li/2774063
 https://togetter.com/li/2778513
 https://togetter.com/li/2778857
+https://togetter.com/li/2779472
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1314,6 +1335,7 @@ https://www.itmedia.co.jp/news/article/2612/02/2000003598/
 https://www.itmedia.co.jp/news/article/2612/02/2000003599/
 https://www.itmedia.co.jp/news/article/2612/03/2000003702/
 https://www.itmedia.co.jp/news/article/2612/05/2000003748/
+https://www.itmedia.co.jp/news/article/2612/06/2000003754/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1381,11 +1403,13 @@ https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html
 https://www.publickey1.jp/blog/26/net_11cjitaot.html
 https://www.publickey1.jp/blog/26/net_11netaot.html
 https://www.publickey1.jp/blog/26/nextjs_163turbopack90ssr22typescript_7.html
+https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html
 https://www.publickey1.jp/blog/26/openaianthropicapiagent_routerlinux_foundation.html
 https://www.publickey1.jp/blog/26/planetscalepostgresql11800qpsdbneki.html
 https://www.publickey1.jp/blog/26/playwrightbun.html
 https://www.publickey1.jp/blog/26/postgresql_19repackio.html
 https://www.publickey1.jp/blog/26/postgresqlazure_horizondb.html
+https://www.publickey1.jp/blog/26/rexmacwindows.html
 https://www.publickey1.jp/blog/26/rustcctstier_1.html
 https://www.publickey1.jp/blog/26/slackaislack_code.html
 https://www.publickey1.jp/blog/26/supabase1sqlitetursoaidb.html
@@ -1533,6 +1557,7 @@ https://zenn.dev/hiromoo/articles/reading-less-preparing-more
 https://zenn.dev/holy_fox/articles/016f9efb4eb4d6
 https://zenn.dev/holygrail/scraps/dec6ae85d06b4f
 https://zenn.dev/honabochi/articles/claude-codex-development-letters
+https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9
 https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order
 https://zenn.dev/jnch/articles/18cf3f1893ee5b
 https://zenn.dev/jtcc/articles/7e74fef42580a1
@@ -1569,6 +1594,7 @@ https://zenn.dev/matsutake_prgrm/articles/remove-it-first-before-migrating
 https://zenn.dev/mattn/articles/6e9996319ac099
 https://zenn.dev/mconfjp/articles/transaction-action-order
 https://zenn.dev/mediba/articles/7d0d7d70678546
+https://zenn.dev/mediba/articles/8ac621d40b67da
 https://zenn.dev/microsoft/articles/explain-before-shorten
 https://zenn.dev/mikan_919/articles/irisout-ui-compiler
 https://zenn.dev/miraizuk/articles/ae8db2bc3ff561
