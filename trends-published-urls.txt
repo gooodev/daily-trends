@@ -53,11 +53,13 @@ https://blog.cloudnative.co.jp/articles/answer-ai-era-zero-trust/
 https://blog.cybozu.io/entry/logos-overview
 https://blog.euhe.eu/posts/second-hand-router-backdoor/
 https://blog.flatt.tech/entry/github_actions_widespread_supply_chain_attack
+https://blog.flatt.tech/entry/hashicorp_repo_compromise
 https://blog.flatt.tech/entry/package_registry_history
 https://blog.flatt.tech/entry/php2shell
 https://blog.google/security/keeping-https-connections-safe-in-chrome/
 https://blog.hamachiya.jp/entry/muse
 https://blog.jxck.io/entries/2026-11-19/cyber-security-emergency-package.html
+https://blog.kuniwak.com/entry/tdd-expt
 https://blog.kuniwak.com/entry/vibe-fm
 https://blog.kushii.net/archives/2026/11/17/211328
 https://blog.kushii.net/archives/2026/11/28/194645
@@ -120,11 +122,14 @@ https://dev.classmethod.jp/articles/aws-emulator-local-try/
 https://dev.classmethod.jp/articles/aws-security-bulletin-2026-137-kvm-kernel/
 https://dev.classmethod.jp/articles/cognito-self-signup-agentic-attack/
 https://dev.classmethod.jp/articles/local-llm-guide-2026-summer/
+https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/
+https://dev.henry.jp/entry/2026/12/04/232918
 https://dev.henry.jp/entry/e2e-repository
 https://dev.ponkotsu.dev/entry/claude-code-settings-local-secrets
 https://dev.sin5d.com/meta-muse-usage
 https://devblogs.microsoft.com/typescript/announcing-typescript-7-0-rc/
 https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
+https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/
 https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ja
 https://developer.feedforce.jp/entry/2026/09/15/122838
 https://developer.hatenastaff.com/entry/2026/11/20/162322
@@ -170,6 +175,7 @@ https://forest.watch.impress.co.jp/docs/news/2161830.html
 https://forest.watch.impress.co.jp/docs/review/localai/2137694.html
 https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html
 https://forest.watch.impress.co.jp/docs/serial/yajiuma/2158241.html
+https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html
 https://four.htmx.org/announcements/2026-08-28-htmx-4.0.0-is-released
 https://frontier.replit.com/sandbox-engine-microvms-part-1/
 https://future-architect.github.io/articles/20261008a/
@@ -263,6 +269,7 @@ https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/
 https://gigazine.net/news/20261204-ai-play-slay-the-spire/
 https://gigazine.net/news/20261204-haru-122b-a10b-preview/
 https://gigazine.net/news/20261206-lyra-326m/
+https://gigazine.net/news/20261207-openai-khovanov-homology/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -321,6 +328,7 @@ https://huggingface.co/papers/2611.34232
 https://huggingface.co/papers/2611.34813
 https://huggingface.co/papers/2611.38132
 https://huggingface.co/papers/2612.02442
+https://huggingface.co/papers/2612.04464
 https://huggingface.co/papers/2612.06137
 https://ikotaslabs.com/news/2026-11-27
 https://inside.pixiv.blog/2026/10/22/193321
@@ -864,6 +872,12 @@ https://news.ycombinator.com/item?id=50783703
 https://news.ycombinator.com/item?id=50784883
 https://news.ycombinator.com/item?id=50787125
 https://news.ycombinator.com/item?id=50787397
+https://news.ycombinator.com/item?id=50792109
+https://news.ycombinator.com/item?id=50792816
+https://news.ycombinator.com/item?id=50793627
+https://news.ycombinator.com/item?id=50793983
+https://news.ycombinator.com/item?id=50798847
+https://news.ycombinator.com/item?id=50799662
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -891,6 +905,7 @@ https://note.com/shi3zblog/n/ncb38d2978074
 https://note.com/shikimi_crypto/n/n35d0bb54e6fb
 https://note.com/shinshiro/n/n45c9931a88e5
 https://note.com/srt_taka/n/nff6c2d40c11b
+https://note.com/stumblepall/n/n265a4e30f88a
 https://note.com/suh_sunaneko/n/n23ed6981ff6a
 https://note.com/suthio/n/n91e27ebb133d
 https://note.com/takahiroanno/n/n4accbde18d56
@@ -924,6 +939,7 @@ https://pc.watch.impress.co.jp/docs/news/2155676.html
 https://pc.watch.impress.co.jp/docs/news/2159894.html
 https://pc.watch.impress.co.jp/docs/news/2161229.html
 https://pc.watch.impress.co.jp/docs/news/2161928.html
+https://pc.watch.impress.co.jp/docs/news/2162542.html
 https://pivotlake.io/blog/its-the-memory-latency-stupid/
 https://piyolog.hatenadiary.jp/entry/2026/08/23/033006
 https://piyolog.hatenadiary.jp/entry/2026/09/04/115554
@@ -946,6 +962,7 @@ https://piyolog.hatenadiary.jp/entry/2026/11/20/003148
 https://piyolog.hatenadiary.jp/entry/2026/11/26/153937
 https://piyolog.hatenadiary.jp/entry/2026/11/28/110735
 https://piyolog.hatenadiary.jp/entry/2026/12/04/085906
+https://piyolog.hatenadiary.jp/entry/2026/12/05/032943
 https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
 https://plaid.co.jp/news/20261113/
 https://plaid.co.jp/news/20261120/
@@ -1004,6 +1021,7 @@ https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a
 https://qiita.com/teppei19980914/items/205353ed847956c45dd2
 https://qiita.com/tetsuro731/items/1f91493cfddbd53343b3
 https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e
+https://qiita.com/uehaj/items/8fec0c0f5488007fffea
 https://qiita.com/xeje/items/48c9835a3e5c7b3d5489
 https://qiita.com/yama3133/items/11a360fc97ed3ec09742
 https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962
@@ -1121,6 +1139,8 @@ https://tech.dentsusoken.com/entry/2026/08/31/%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%
 https://tech.dentsusoken.com/entry/2026/11/27/133501
 https://tech.every.tv/entry/2026/10/30/124255
 https://tech.every.tv/entry/2026/11/28/090000
+https://tech.every.tv/entry/2026/12/05/120000
+https://tech.findy.co.jp/entry/2026/12/07/070000
 https://tech.iimon.co.jp/entry/2026/12/01
 https://tech.kickflow.co.jp/entry/2026/11/27/154920
 https://tech.layerx.co.jp/entry/2026/09/18/185816
@@ -1133,7 +1153,9 @@ https://tech.newmo.me/entry/2026/10/27/100000
 https://tech.smarthr.jp/entry/2026/09/02/120000
 https://tech.smarthr.jp/entry/2026/09/16/110205
 https://tech.smarthr.jp/entry/2026/11/30/132234
+https://tech.smarthr.jp/entry/2026/12/02/170145
 https://tech.speee.jp/entry/ai-speed-failures-engineer-value
+https://tech.speee.jp/entry/change-business-premise-before-building
 https://tech.speee.jp/entry/collaborative-requirements-definition
 https://tech.speee.jp/entry/solve-once-never-again
 https://tech.stmn.co.jp/entry/2026/10/09/121328
@@ -1188,6 +1210,7 @@ https://www.47news.jp/15170379.html
 https://www.47news.jp/15215887.html
 https://www.afpbb.com/articles/-/3654276
 https://www.afpbb.com/articles/-/3665097
+https://www.afpbb.com/articles/-/3666123
 https://www.aihero.dev/the-home-repo-pattern
 https://www.aikido.dev/blog/ai-incidents-root-causes-patterns
 https://www.aikido.dev/blog/compromised-flutter-package-on-pub-dev-contains-xcsset-malware
@@ -1233,6 +1256,7 @@ https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-so
 https://www.digital.go.jp/news/2026-0911-01
 https://www.docker.com/blog/ai-agent-security-systems-problem/
 https://www.docker.com/blog/what-is-yolo-mode/
+https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day
 https://www.du-soleil.com/entry/unify-into-google-ai-pro
 https://www.fnn.jp/articles/-/1112450
 https://www.getdbt.com/blog/dbt-context-engineering
@@ -1250,6 +1274,8 @@ https://www.itmedia.co.jp/aiplus/article/2609/20/2000001664/
 https://www.itmedia.co.jp/aiplus/article/2610/02/2000001965/
 https://www.itmedia.co.jp/aiplus/article/2611/12/2000003140/
 https://www.itmedia.co.jp/aiplus/article/2611/24/2000003406/
+https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/
+https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/
 https://www.itmedia.co.jp/business/articles/2609/11/news072.html
 https://www.itmedia.co.jp/business/articles/2610/01/news040.html
 https://www.itmedia.co.jp/business/articles/2610/24/news009.html
@@ -1336,6 +1362,8 @@ https://www.itmedia.co.jp/news/article/2612/02/2000003599/
 https://www.itmedia.co.jp/news/article/2612/03/2000003702/
 https://www.itmedia.co.jp/news/article/2612/05/2000003748/
 https://www.itmedia.co.jp/news/article/2612/06/2000003754/
+https://www.itmedia.co.jp/news/article/2612/07/2000003717/
+https://www.itmedia.co.jp/news/article/2612/07/2000003764/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1557,6 +1585,7 @@ https://zenn.dev/hiromoo/articles/reading-less-preparing-more
 https://zenn.dev/holy_fox/articles/016f9efb4eb4d6
 https://zenn.dev/holygrail/scraps/dec6ae85d06b4f
 https://zenn.dev/honabochi/articles/claude-codex-development-letters
+https://zenn.dev/hubble/articles/e5fd9135118e6a
 https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9
 https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order
 https://zenn.dev/jnch/articles/18cf3f1893ee5b
@@ -1667,6 +1696,7 @@ https://zenn.dev/ubie_dev/articles/45501469c9c044
 https://zenn.dev/ubie_dev/articles/ec5badae9082af
 https://zenn.dev/uehaj/articles/jev-semgrep-grep-by-meaning
 https://zenn.dev/unsoluble_sugar/articles/8cdf1efc01e6cb
+https://zenn.dev/vakeeshmoorthy/articles/1718d7e52b9dda
 https://zenn.dev/warifu_dev/articles/c31756ecab2d57
 https://zenn.dev/watany/articles/342b9815dd0553
 https://zenn.dev/web_benriya/articles/ai-sql-verification-bigquery-framework
