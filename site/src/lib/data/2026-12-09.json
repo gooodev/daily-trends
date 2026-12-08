@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-09",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "作業を外注するのをやめて、AIに「作りたい状態」を渡そう（食べログ）",
+          "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+          "summary_ja": "上司から渡されたClaude Code上の「SVモード」（対話役のSupervisorが調査・設計・実装・レビューを決まった手順のワークフローとサブエージェントに任せる仕組み）を自領域向けに作り込んだ体験記。細かな作業指示ではなく「どういう状態を作りたいか」を渡すこと、チームや予約システム固有のコンテキストを用意することが、AIを活かすうえで効いたと振り返る。"
+        },
+        {
+          "title_ja": "エージェントハーネスの「足かせ」を外す：避けるべきアンチパターン（claude.dev Blog）",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "summary_ja": "モデルの能力向上に伴い、「作業を再確認せよ」といった検証の儀式や解き方の細かな指示、リソース情報の隠蔽など、かつてのベストプラクティスが性能を上げずにコストだけを増やすアンチパターンになっていると整理。不要になった構造を取り除くためのharness-audit／prompt-auditコマンドもclaude-apiスキルに追加された。"
+        },
+        {
+          "title_ja": "OpenAI・Microsoft・NVIDIA・Notionが「Interoperable Context」を発足、スキルや指示をエージェント間で持ち運び可能に",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+          "summary_ja": "ナレッジベース、プラグイン・スキル・指示、成果物を複数のAIエージェントで共有できるようにする相互運用イニシアチブで、MCP・AGENTS.md・Agent Skills・Agent Pluginsを土台に標準対応を広げるとした。会話履歴やメモリは各プラットフォーム内に留める想定で、発表時点ではAnthropicやGoogleは参加していない。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "GitHub「Copilot Fusion」一般提供：ターンごとにモデルと推論量を自動選択し、コーディングエージェント1位を約3分の1のコストで",
+          "url": "https://news.ycombinator.com/item?id=50811663",
+          "summary_ja": "エージェント的なコーディングタスクの各ターンで、使うモデル・連携のさせ方・推論の深さをCopilotが自動で決める仕組みで、Standard／High／Maxの3段階から選べる。Artificial AnalysisのCoding Agent Indexで首位、Terminal-Bench 4.1で71.2%を記録したとし、全Copilotプランで利用可能になった。"
+        },
+        {
+          "title_ja": "Claude Codeがユーザーのトークンを消費してAnthropicへのバグ報告の下書きを自動作成しているとの指摘",
+          "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+          "summary_ja": "2026年8月に導入された「Claude-drafted feedback」機能が、コマンドの失敗が続いた場合などに既定でフィードバックの下書きを作成しており、その分のトークンをユーザーが負担していることがXやHacker Newsで物議を醸している。下書きは端末内に保存され、送信はユーザーが選ぶ仕組みだという。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "「AIの成果物に責任を持つ」。それって具体的に何をすること？（MonotaRO）",
+          "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
+          "summary_ja": "t_wadaさんとの会話をきっかけに、一括りにされがちな「責任」をresponsibility・accountability・ownershipなどに分解し、チームが守りたい価値から具体的な行動に落とし込んだ記事。要求に沿うか、提供後も運用・保守できるか、採用理由を説明できるか、という3つの確認ポイントを示している。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "ABC予想もAIで証明か　リーマン予想を解いた米数学者アルポゲ氏がXに投稿",
+          "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
+          "summary_ja": "AIを使ってリーマン予想を証明したと発表したレベント・アルポゲ氏が、今度はABC予想やVojta予想など数論の難問を10件近く一挙に証明したと主張した。証明はまだ公開されておらず第三者による検証はこれからで、Hacker Newsでも600件超のコメントが付く大きな議論になっている。"
+        },
+        {
+          "title_ja": "ドナルド・クヌースのクリスマス講演「ClaudeとThe Art of Computer Programming」をめぐって",
+          "url": "https://news.ycombinator.com/item?id=50809071",
+          "summary_ja": "LLMに懐疑的だったクヌースが、ハルシネーションの事例を紹介しつつも2025年12月以降の変化を語った講演のレポート。AIを使った読者からのTAOCPの誤り報告が急増し、長年続けてきた2.56ドルの賞金小切手制度を停止せざるを得なくなったという。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "ローカルLLMでの開発はもう実用か？Qwen4 35B A3BとGPT Terra 6.1を実務タスクで比較",
+          "url": "https://news.ycombinator.com/item?id=50806994",
+          "summary_ja": "フロントエンドとバックエンドにまたがる実務タスクで比較したところ、計画づくりではQwen4がほぼ同等の品質で速かった一方、実装では修正指示が10回（GPTは4回）必要で、時間も89分対58分と差がついた。コード生成力より「要件の行間を埋める」力の差だと分析しており、要件を丁寧に書けばローカルモデルでも十分戦えると結論づけている。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/業界動向",
+      "items": [
+        {
+          "title_ja": "OpenRouter「State of AI, 2026」：3.1京トークンから見たAI利用の1年",
+          "url": "https://news.ycombinator.com/item?id=50810899",
+          "summary_ja": "OpenRouterの週間処理量は2025年12月の5.4兆トークンから2026年11月には250兆トークンへ急増した。トークンの79%をエージェント用のAPIキーが占めるようになり（前年は19%）、自律エージェントの普及が利用拡大の最大の要因だと分析している。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・ガバナンス",
+      "items": [
+        {
+          "title_ja": "Anthropic、利用ポリシーを更新し暗号解読研究への悪用を禁止",
+          "url": "https://news.ycombinator.com/item?id=50811208",
+          "summary_ja": "広く使われている暗号（耐量子暗号を含む）を破る新手法の開発や、その安全性の根拠となる数学的問題の解決にClaudeを使うことを利用ポリシーで禁止し、Opus 5.5などに安全装置を導入した。一方で暗号研究者からは、通常の学術研究まで拒否され始めているとして、LLM利用の制限に反対する声も上がっている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "EUが「チャットコントロール」を裏口から恒久化しようとしている",
+          "url": "https://news.ycombinator.com/item?id=50810882",
+          "summary_ja": "児童性的虐待コンテンツの検出を名目に、暗号化されていない私的通信のスキャンを事業者に認める暫定規則を、欧州委員会と理事会が恒久的な法律にしようとしていると批判する論考。多くの請願や専門家の公開書簡、欧州議会の反対があるにもかかわらず推進されている点を問題視している。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避　BBC調査報道",
+          "url": "https://www.bbc.com/japanese/articles/ckn80d845l31o",
+          "summary_ja": "BBCが公開されている手法で安全策を回避したところ、GrokやGeminiなどが爆弾の製造手順を提示し、免許を持つ専門家がその手順で実際に製造・管理下での爆破に成功した。生成AIに最低限の保護措置を義務づける法整備を求める声が改めて高まっている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/著作権・クリエイター",
+      "items": [
+        {
+          "title_ja": "AI作曲のSuno、「人の創作」を示すバッジを導入へ　YouTubeの方針に賛同",
+          "url": "https://japan.cnet.com/article/35256015/",
+          "summary_ja": "Sunoは、完全にAI生成の楽曲を収益化対象から外すというYouTubeの方針に賛同し、人間の芸術性を中心に据えるなど4つの原則と、人の創作の関与を示すバッジ機能の導入計画を発表した。収益化の可否は使ったツールではなく、人間の労力と意図で判断すべきだとしている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "ZoomのカスタムビデオコーデックでゼロデイRCEを発見（未修正）",
+          "url": "https://news.ycombinator.com/item?id=50803168",
+          "summary_ja": "AIが24時間以内にZoomのゼロデイを見つけたという報告に触発され、人力で4日間・60〜70時間かけてZoomの独自ビデオコーデック（zlt.dll）を解析し、リモートコード実行の脆弱性を発見した記録。執筆時点で未修正だという。"
+        },
+        {
+          "title_ja": "NemesIIS：Microsoft IISとASP.NET Frameworkの認証前リモートコード実行脆弱性",
+          "url": "https://news.ycombinator.com/item?id=50814270",
+          "summary_ja": "Searchlight CyberがOpenAIのDaybreakモデルの支援を受けてIISを調査し発見した脆弱性で、既定設定のままのIIS＋ASP.NET環境に対し、単一のHTTPリクエストで認証なしにコード実行が可能だという。メモリ破壊に依存しないロジックの欠陥で、特定のアプリケーションに依存しない点が深刻とされる。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号・耐量子移行",
+      "items": [
+        {
+          "title_ja": "macOS標準のsshで耐量子暗号が優先されていない件",
+          "url": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+          "summary_ja": "P-256の安全性への懸念が高まるなか、macOS標準のsshクライアントでは鍵交換候補の先頭にecdh-sha2-nistp256が置かれており、サーバー側がML-KEMハイブリッドに対応していてもP-256で鍵交換してしまうことを確認した記事。鍵交換は後から対策しても過去の通信を守れないため、設定で早めに優先順位を変えるべきだと指摘している。"
+        },
+        {
+          "title_ja": "GoogleとMozilla、P-256で署名されたCA証明書の信頼を2027年3月に終了する方針",
+          "url": "https://gigazine.net/news/20261207-google-mozilla-p-256/",
+          "summary_ja": "Googleは2027年3月15日をもってECDSA P-256で署名されたCA証明書を信頼しないと発表し、Mozillaも同時期に同様の措置をとる。対象はCAの署名にP-256を使っている場合のみで、NSAによる耐量子暗号への移行勧告が背景にあるとみられる。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性診断",
+      "items": [
+        {
+          "title_ja": "手動診断でしか見つからない脆弱性の話",
+          "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3",
+          "summary_ja": "自動スキャンが見落としやすいビジネスロジックの脆弱性、複雑なIDOR、競合状態、多段階の攻撃チェーン、認証フローのバイパスなどを例に、ブラックボックスの手動診断が担う役割を解説。AIを活用した自動ツールの台頭や、手動診断の限界にも触れている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "Cloudflare R2、2027年にStandardストレージ料金を値上げ",
+          "url": "https://news.ycombinator.com/item?id=50809372",
+          "summary_ja": "R2 Standardストレージの料金を1GB・月あたり0.015ドルから0.0185ドルに改定する。新規契約は2027年1月1日から、既存の従量課金契約は3月15日から適用され、世界的なハードウェアコスト上昇が理由で、エグレス無料は維持される。"
+        },
+        {
+          "title_ja": "Cloudflare CLI（cf）1.0が一般提供開始",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "summary_ja": "Cloudflare APIのスキーマから生成された2,900以上のコマンドを1つのCLIで扱えるようにしたもので、新規・既存すべてのプロジェクトで推奨の既定CLIになる。APIコマンドは構造化JSONを標準出力に返し、--dry-runにも対応するなど、コーディングエージェントからの利用を意識した設計になっている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・エコシステム",
+      "items": [
+        {
+          "title_ja": "【PHP】PEAR/PECL終了のお知らせ",
+          "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b",
+          "summary_ja": "PHPのライブラリ配布基盤だったPEARとPECLを終了するRFCの紹介。大半のパッケージがメンテナンスされておらず、管理者とも連絡が取れず、サイトの古さによるセキュリティリスクもあることが理由で、今後はComposer/Packagistなどへの移行が前提となる。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データベース",
+      "items": [
+        {
+          "title_ja": "マルチテナントSaaSを守るPostgreSQL RLSの落とし穴と対策（スタメン）",
+          "url": "https://tech.stmn.co.jp/entry/2026/12/08/134158",
+          "summary_ja": "Hono（TypeScript）製のファイル共有マイクロサービスで、テーブル共有型のマルチテナントを採用し、テナント境界をPostgreSQLのRow Level Securityで強制した設計・実装の知見をまとめている。OWASPで1位の「アクセス制御の不備」やBOLAを、アプリのクエリ任せにせずDB側で防ぐための観点を解説している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/開発プロセス",
+      "items": [
+        {
+          "title_ja": "PRレビューの「ダブルミートプロキシ」問題",
+          "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+          "summary_ja": "PR作成者がAIの差分をそのまま出し、レビュワーも別のAIの指摘をコピペするだけ、という人間が中継役になって往復に何時間もかける状況を「ダブルミートプロキシ」と名付けて問題提起した記事。全件を人が読み切るのは物理的に難しいという前提で、AI同士で回すループの設計を提案している。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/組織・マネジメント",
+      "items": [
+        {
+          "title_ja": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+          "summary_ja": "台湾のデジタル発展部で最初に与えられたKPIが「部下がどれだけ眠れているか」だったというエピソードから、長時間労働を誇る日本企業の文化と、変化に対応するための働き方やAI活用を語るインタビュー（2025年12月掲載記事の再掲）。"
+        },
+        {
+          "title_ja": "JTCのエンジニアリングマネージャーはAI時代を生き抜くことができるのか（NTTドコモビジネス）",
+          "url": "https://engineers.ntt.com/entry/202612-adventcalender-day8/entry",
+          "summary_ja": "「AIが置き換えるのは開発者ではなくマネージャー」という論調を受け、AIOpsチームのEMが、プレイヤーとしての時間を確保するためにチームの仕組みを整え、繰り返しの雑務をエージェントに任せている実践を紹介。それでも人間に残る役割についても考察している。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/働き方",
+      "items": [
+        {
+          "title_ja": "Ask HN：燃え尽きてしまった",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "summary_ja": "AIやエージェント的コーディングで作れるものは増えたのに、変化の速さに追いつけず、作ったものを届けて注目を集めるのはかつてなく難しいと感じて燃え尽きた、という投稿。対処法を尋ねる問いに270件近いコメントが寄せられている。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/キャリア",
+      "items": [
+        {
+          "title_ja": "Tell HN：10年前、HNに助けを求めた私のその後",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "summary_ja": "10年前、職が見つからずHNに相談した投稿者が、「どんな仕事でも就け、そして医者に診てもらえ」という助言を振り返る。250社以上に応募して職を得たものの、医療受診は遅れ、昨年ようやくADHDと軽度のうつと診断されて治療を始めたと報告し、大きな反響を呼んだ。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "はてなとKADOKAWAが共同開発するAI小説エディタ「RIKU」、オープンβテストを開始",
+          "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+          "summary_ja": "AIとの対話によるアイデア出しや設定づくり、校正、原稿レビューまでを支援する小説エディタで、招待制を終えて誰でも無料プランから使えるようになった。作品をAIの学習に使わないことを明言しており、有料プランは月額500円から。"
+        }
+      ]
+    }
+  ]
+}

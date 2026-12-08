@@ -87,6 +87,7 @@ https://claude.com/ja/resources/articles/the-ai-native-sdlc-playbook
 https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
 https://claude.com/resources/articles/building-always-on-agents
 https://claude.dev/blog/solving-code-review-at-anthropic/
+https://claude.dev/blog/unhobbling-agent-harnesses/
 https://clivelab.jp/blogs/news/motherboard-rarely-fails
 https://cloud.google.com/blog/ja/products/identity-security/getting-started-with-the-mantis-harness-to-find-and-fix-bugs
 https://cloud.watch.impress.co.jp/docs/column/techwatch/2147521.html
@@ -133,6 +134,7 @@ https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/
 https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ja
 https://developer.feedforce.jp/entry/2026/09/15/122838
 https://developer.hatenastaff.com/entry/2026/11/20/162322
+https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
 https://developers.cyberagent.co.jp/blog/archives/64920/
 https://developers.cyberagent.co.jp/blog/archives/67804/
 https://developers.freee.co.jp/entry/enjoying-work-beyond-ai
@@ -149,6 +151,7 @@ https://engineers.ntt.com/entry/202610-offsec-intern/entry
 https://engineers.ntt.com/entry/202610-steganoC2/entry
 https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry
 https://engineers.ntt.com/entry/202612-adventcalender-day3/entry
+https://engineers.ntt.com/entry/202612-adventcalender-day8/entry
 https://enterprisezine.jp/article/detail/25178
 https://euglena1215.hatenablog.jp/entry/2026/09/27/113320
 https://fabscene.com/new/interview/solidcraft-open-source-cad-ai
@@ -269,7 +272,9 @@ https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/
 https://gigazine.net/news/20261204-ai-play-slay-the-spire/
 https://gigazine.net/news/20261204-haru-122b-a10b-preview/
 https://gigazine.net/news/20261206-lyra-326m/
+https://gigazine.net/news/20261207-google-mozilla-p-256/
 https://gigazine.net/news/20261207-openai-khovanov-homology/
+https://gigazine.net/news/20261208-claude-code-bug-report/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -294,9 +299,11 @@ https://go.dev/blog/http-connection-reuse
 https://go.dev/blog/jsonv2
 https://golden-lucky.hatenablog.com/entry/2026/11/27/111643
 https://harnesstax.github.io/
+https://hatena.co.jp/press/release/entry/2026/12/08/120000
 https://helentech.jp/news-google-bans-videostrong-xcpe-backdoor/
 https://hightouch.com/blog/llm-judges-identity-resolution
 https://hiraoku.dev/blog/mcp-cli-cloud/
+https://hnw.hatenablog.com/entry/2026/12/04/214758
 https://huggingface.co/blog/Banaxi-Tech/bananamind-2-pro-weve-almost-matched-smollm2-at-20
 https://huggingface.co/blog/FINAL-Bench/qwen-models
 https://huggingface.co/blog/agentic-evals
@@ -356,6 +363,7 @@ https://japan.cnet.com/article/35255447/
 https://japan.cnet.com/article/35255565/
 https://japan.cnet.com/article/35255575/
 https://japan.cnet.com/article/35255649/
+https://japan.cnet.com/article/35256015/
 https://japan.zdnet.com/article/35252229/
 https://japan.zdnet.com/article/35252683/
 https://japan.zdnet.com/article/35255606/
@@ -878,6 +886,17 @@ https://news.ycombinator.com/item?id=50793627
 https://news.ycombinator.com/item?id=50793983
 https://news.ycombinator.com/item?id=50798847
 https://news.ycombinator.com/item?id=50799662
+https://news.ycombinator.com/item?id=50803168
+https://news.ycombinator.com/item?id=50805617
+https://news.ycombinator.com/item?id=50806994
+https://news.ycombinator.com/item?id=50808749
+https://news.ycombinator.com/item?id=50809071
+https://news.ycombinator.com/item?id=50809372
+https://news.ycombinator.com/item?id=50810882
+https://news.ycombinator.com/item?id=50810899
+https://news.ycombinator.com/item?id=50811208
+https://news.ycombinator.com/item?id=50811663
+https://news.ycombinator.com/item?id=50814270
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -976,6 +995,7 @@ https://pwn.ai/upload2shell
 https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8
 https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299
 https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a
+https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3
 https://qiita.com/TaigoKuriyama/items/850a26760fc3c8d111ad
 https://qiita.com/TooMe/items/d7a8c1821456a5db8464
 https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8
@@ -1001,6 +1021,7 @@ https://qiita.com/naunari/items/654b8456e41fae0727c7
 https://qiita.com/nogataka/items/d6a54f3694726b9141f3
 https://qiita.com/nuco_d/items/b279477cbcdbe5921abd
 https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8
+https://qiita.com/rana_kualu/items/4720e785840df6958d6b
 https://qiita.com/rawajifu8752/items/71f1c6ac68350683556e
 https://qiita.com/ryosuke_ohori/items/5c560c086d8c92173ac7
 https://qiita.com/satokan3/items/015dacd6e133c9f1327e
@@ -1120,12 +1141,14 @@ https://syu-m-5151.hatenablog.com/entry/2026/10/05/132102
 https://syu-m-5151.hatenablog.com/entry/2026/11/06/132239
 https://tailwindcss.com/blog/tailwind-is-joining-shopify
 https://tech-blog-v2-opal.vercel.app/article/balancing-engineering-and-parenting
+https://tech-blog.monotaro.com/entry/2026/12/08/090000
 https://tech-blog.rakus.co.jp/entry/20260916/ai
 https://tech-blog.rakus.co.jp/entry/20260918/a11y
 https://tech-blog.rakus.co.jp/entry/20261019/weekly-reflection
 https://tech-blog.rakus.co.jp/entry/20261112/characterization-test-review
 https://tech-blog.rakus.co.jp/entry/20261116/mobile-to-fullstack
 https://tech-blog.tabelog.com/entry/advent-calendar-20261204
+https://tech-blog.tabelog.com/entry/advent-calendar-20261208
 https://tech-blog.tabelog.com/entry/autonomous-ai-agent-pipeline-cost-verification_55
 https://tech-blog.voicy.jp/entry/2026/09/10/183722
 https://tech.andpad.co.jp/entry/2026/12/01/100000
@@ -1159,6 +1182,7 @@ https://tech.speee.jp/entry/change-business-premise-before-building
 https://tech.speee.jp/entry/collaborative-requirements-definition
 https://tech.speee.jp/entry/solve-once-never-again
 https://tech.stmn.co.jp/entry/2026/10/09/121328
+https://tech.stmn.co.jp/entry/2026/12/08/134158
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
 https://techblog.ap-com.co.jp/entry/2026/09/17/103525
@@ -1241,6 +1265,8 @@ https://www.anthropic.com/research/multiagent-systems
 https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/threat-intelligence-report-september-2026
 https://www.asahi.com/articles/ASVCN30WCVCNULFA01NM.html
+https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html
+https://www.bbc.com/japanese/articles/ckn80d845l31o
 https://www.ben54.jp/news/3850
 https://www.ben54.jp/news/3852
 https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11
@@ -1280,6 +1306,7 @@ https://www.itmedia.co.jp/business/articles/2609/11/news072.html
 https://www.itmedia.co.jp/business/articles/2610/01/news040.html
 https://www.itmedia.co.jp/business/articles/2610/24/news009.html
 https://www.itmedia.co.jp/business/articles/2611/27/news018.html
+https://www.itmedia.co.jp/business/articles/2612/08/news039.html
 https://www.itmedia.co.jp/enterprise/articles/2609/01/news030.html
 https://www.itmedia.co.jp/enterprise/articles/2609/03/news045.html
 https://www.itmedia.co.jp/enterprise/articles/2609/04/news005.html
@@ -1364,6 +1391,7 @@ https://www.itmedia.co.jp/news/article/2612/05/2000003748/
 https://www.itmedia.co.jp/news/article/2612/06/2000003754/
 https://www.itmedia.co.jp/news/article/2612/07/2000003717/
 https://www.itmedia.co.jp/news/article/2612/07/2000003764/
+https://www.itmedia.co.jp/news/article/2612/08/2000003808/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1598,6 +1626,7 @@ https://zenn.dev/karamage/articles/2ef2c2aea7dfdf
 https://zenn.dev/karamage/articles/506ee10c5fdc59
 https://zenn.dev/karamage/articles/5c3f8370b2b370
 https://zenn.dev/karamage/articles/73027ee36796dc
+https://zenn.dev/karamage/articles/9448158b5e898f
 https://zenn.dev/kas_blog/articles/20260826-apache-license-2-ai-compliance
 https://zenn.dev/kas_blog/articles/20260828-codex-subagents-parallel-work
 https://zenn.dev/kas_blog/articles/20260831-vlm-quantization-best-practices
