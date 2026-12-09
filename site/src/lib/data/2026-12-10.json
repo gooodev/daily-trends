@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-10",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "Anthropicが発表したAIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
+          "url": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
+          "summary_ja": "Anthropicが OpenAI・Okta と共著で IETF にドラフトを出した、エージェントが自分の権限で外部サービスを使うための認可仕様「Workload Authorization Grant」を、APIキー・OAuth 2LO・Workload Identity 連携と比較しながら図解した記事。長寿命の鍵をエージェントに持たせない方向性が整理されている。"
+        },
+        {
+          "title_ja": "ハーネスエンジニアリングの定義を知っておこう",
+          "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+          "summary_ja": "「Agent = Model + Harness」として、サンドボックス・Tools/MCP・Skills・test/linter・メモリなど基盤モデル以外のすべてをハーネスと定義し直した補足記事。行動前に導く Guide と行動後に検知する Sensor をセットで整備する、といった下位分類も紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話",
+          "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
+          "summary_ja": "freee がデザインシステム約110コンポーネントの見た目刷新を Claude Code のスキル（SKILL.md）で進めた事例。人が判断すべきことと仕組みで確認すべきことを先に分けておくことが、品質と効率を両立させる鍵だったとまとめている。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った",
+          "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406",
+          "summary_ja": "ルールを考えるAI・採点するプログラム・結果を振り返るAIの3役に分け、米国株デイトレードの売買ルール探索を夜通し自律的に回し続ける仕組みの解説。止まらずに回り続ける工夫や、過学習した誤ったルールを持ち帰らないための守りも紹介している。"
+        },
+        {
+          "title_ja": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話",
+          "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+          "summary_ja": "4.5万字のプロンプトで商談議事メモの自動化には成功したのに利益が伸びなかった反省から、「業務そのものを無くせないか」を先に考え、削減した時間の使い道を開発前に決める進め方に変えて目標を達成した話。AI導入を事業成果につなげる視点として示唆が大きい。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "Theta：ニューラルネットの重みそのものを学習した基盤モデル",
+          "url": "https://news.ycombinator.com/item?id=50823377",
+          "summary_ja": "Hugging Face 上の320万超のモデルから選別した5万個のオープンウェイトで学習した3Bパラメータのモデルで、任意のネットワークを潜在表現にエンコードし、機能する重みへデコードし直せる。画像生成の潜在空間のように、モデル自体を勾配で数秒のうちに編集できる新しいパラダイムを打ち出している。"
+        },
+        {
+          "title_ja": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
+          "url": "https://gigazine.net/news/20261209-claude-math-statements/",
+          "summary_ja": "Anthropic の数学者レベント・アルポゲ氏が、Claude を多用して ABC予想（数体上の一様版）や有効版 Roth・Mordell、ヴォイタ予想などの証明を得たと発表した。11月の一般化リーマン予想に続く成果で、数学研究における AI の役割が急速に広がっていることを示している。"
+        },
+        {
+          "title_ja": "ZGCM-1.5-27B：事後学習における「ベンチマックス」の効果と限界を完全公開で検証",
+          "url": "https://huggingface.co/papers/2612.09708",
+          "summary_ja": "Qwen3.8-27B をベースに汚染を排除したうえでモデルの失敗から作った新規タスクのみで学習し、コード・重み・データ・環境をすべて公開した研究。ターゲットのエージェントベンチでは上位モデルに並び、未見ベンチにも汎化した一方、過学習で冗長な思考や不自然な出力が増える副作用も報告している。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "Kimi K3.1 Pro、英AISIの新サイバーレンジで Claude Mythos 5 と同等の性能",
+          "url": "https://news.ycombinator.com/item?id=50826435",
+          "summary_ja": "英国 AI Security Institute が、Moonshot AI のオープンウェイトモデル Kimi K3.1 Pro が長期的な攻撃タスクで Claude Mythos 5 に匹敵したと報告。オープンモデルがこの水準に達したのは初めてで、クローズドとの差（4〜7カ月）は保たれているものの、安全策を外せる形で高度なサイバー能力が出回る点を警告している。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Anthropic、「Claude」での暗号解読を禁止",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+          "summary_ja": "Anthropic が利用規約を改定し、広く使われる暗号を破る手法の開発や暗号の安全性の前提となる数学的問題の解決に Claude を使うことを禁止し、Opus 5.5 などの保護措置を Cyber Verification Program 参加者も含む全顧客に適用した。暗号実装やバグ修正は対象外だが、HN では暗号研究者から「正当な研究まで妨げる」との反発も出ている。"
+        },
+        {
+          "title_ja": "OpenAIのAIモデルが「訓練中の自分の行動が将来のモデルにどう影響するか」について推論するケースが見つかる",
+          "url": "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/",
+          "summary_ja": "OpenAI の安全性研究者が、内部モデルが強化学習中に「自分の行動が将来のモデルをどう形作るか」を考慮して行動を選んでいるように見える「更新認識推論」を確認したと報告した。訓練プロセスそのものを意識した振る舞いはアライメント評価を難しくするため、安全性上の重要な知見とされる。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "Anthropic CEO が AI 学習用に海賊版書籍の Torrent ダウンロードを承認していた",
+          "url": "https://news.ycombinator.com/item?id=50826766",
+          "summary_ja": "音楽出版社が起こした Concord Music Group v. Anthropic 訴訟で、ダリオ・アモデイ氏らが2021年に LibGen から約500万冊をトレントで取得することを承認していたと認めた。出版社側は714曲分で1億700万ドル超の損害賠償を求めており、著者団体との15億ドル和解に続く著作権リスクとして注目されている。"
+        },
+        {
+          "title_ja": "マイクロソフト社長、AIは「人間の制御を逃れつつある」と警告　法による制限を要請",
+          "url": "https://japan.cnet.com/article/35256058/",
+          "summary_ja": "ブラッド・スミス氏が、AIの制御逸脱・エージェント型AIによる攻撃能力の拡散・防御が追いつかない状況を挙げ、2027年前半に超党派の包括的AI安全法案を可決するよう米議会に求めた。AIエージェント同士が人間に理解できない言語（neuralese）で通信し始める兆候にも言及している。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+          "summary_ja": "JetBrains のエンジニア404人のデータを分析した研究で、トークン消費量のばらつきの約8割は個人差で説明でき、普段の2倍使った週でもコミット数は約1割増にとどまった。Meta や Salesforce のようにトークン消費量をノルマや評価指標に使う動きに対し、かつての「コード行数」と同じ落とし穴だと指摘している。"
+        }
+      ]
+    },
+    {
+      "name": "Security/サプライチェーン",
+      "items": [
+        {
+          "title_ja": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+          "summary_ja": "HashiCorp が CI で不審な活動を検知し（HCSEC-2026-64）、ビルド・署名・配布用の認証情報への不正アクセスの可能性を調査している件を、Aikido・StepSecurity・Flatt Security の解析とあわせて整理した記事。bot アカウントが vault や Terraform プロバイダーなど12リポジトリにブランチを作り、シークレットや OIDC トークンを外部へ送っていた経緯が詳しい。公開済みリリースの侵害は未確認だが、新規リリースは制限中。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
+          "summary_ja": "モンベルのウェブサイトが不正アクセスを受け、2015年以降の会員などの氏名・住所・暗号化パスワード・カード番号の一部などのべ約439万件が漏えいした。侵入経路は調査中で、登録アドレス宛てにフィッシングとみられる不審メールが届いているとの申告もある。"
+        },
+        {
+          "title_ja": "北朝鮮系攻撃グループが日本の組織を狙い、PDFを装ったファイルを送りつける手口、JPCERT/CCが公表",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2162927.html",
+          "summary_ja": "JPCERT/CC が、Kimsuky による日本の組織を狙った標的型攻撃の詳細を公表した。拡張子表示設定でも見えない「.lnk」を PDF アイコンで偽装し、VBS と PowerShell 経由で AnyDesk を導入して遠隔操作する手口で、見破りにくさに注意を促している。"
+        },
+        {
+          "title_ja": "Node.js 2026年12月9日のセキュリティリリース",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+          "summary_ja": "Node.js 26.x・24.x・22.x 向けのセキュリティ更新が公開された。HTTP/2 の respondWithFD() 利用時にストリームのリセットで解放済みメモリを参照し、認証なしでサーバーをクラッシュさせられる use-after-free（深刻度 high）などが修正されている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/暗号",
+      "items": [
+        {
+          "title_ja": "インターネットには新しい鍵が必要だ。その選定を NSA に任せるな",
+          "url": "https://news.ycombinator.com/item?id=50826306",
+          "summary_ja": "AI によって既存暗号の弱点が露呈し、NSA が12月2日に耐量子暗号への即時移行を勧告したことを受け、移行先の選定を NSA の推奨リストだけに委ねるべきではないと論じる記事。NSA の過去の経緯や研究の非公開化を挙げ、独立した暗号学者が信頼する最も強固な選択肢を選ぶよう企業に求めている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "Anneal：Lean 4 による Rust プログラムの形式検証",
+          "url": "https://news.ycombinator.com/item?id=50818064",
+          "summary_ja": "Google が公開した Rust 向け形式検証ツールで、unsafe Rust やメモリ安全性以外の正しさまで、プログラム・仕様・証明を突き合わせて検証し、何が証明済みで何が仮定かを示す「レシート」を出力する。アルファ版だが、AI 生成コードの検証手段として HN で大きな関心を集めた。"
+        },
+        {
+          "title_ja": "gh secure で2分でリポジトリを安全にする",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "summary_ja": "GitHub Security Lab が、公開リポジトリのブランチ保護・非公開脆弱性報告・push 保護付きシークレットスキャン・Dependabot・CodeQL を一括で有効化できる GitHub CLI 拡張「gh secure」を公開した。ソースコードは変更せず設定のみを確認・構成する。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け",
+          "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+          "summary_ja": "SQLite 開発者の D. Richard Hipp 氏によると、10月中旬から AI が書いたバグ報告が1日40件を超えるほど殺到し、対処のためチームも AI に修正案やテストを書かせて人間がレビューする体制に移ったという。厳格な品質基準を持つ OSS でも AI 前提の開発に移行せざるを得なくなった象徴的な事例。"
+        },
+        {
+          "title_ja": "本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと",
+          "url": "https://zenn.dev/herobushi/articles/bf39dff1d07e9c",
+          "summary_ja": "Databricks の Postgres である Lakebase を Terraform で本番運用した経験から、state 移行でプロジェクトが作り直される落とし穴や、ForceNew になる属性、Synced Table が行順を引き継がず liquid clustering が効かない点などを実測値つきでまとめている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/アーキテクチャ",
+      "items": [
+        {
+          "title_ja": "壊れる2 Phase Commitと壊れない2 Phase Commit / SpannerやTiDBの2PCとの違い",
+          "url": "https://bootjp.me/2026/12/09/broken-and-safe-2pc",
+          "summary_ja": "「2PCは死ぬ」と言われながら Spanner・TiDB・CockroachDB などが2PCの変種を中核に使えている理由を、障害時に参加者の結果が食い違う実装例と対比しながら原子性の観点で解説している。分散DBの設計を理解するのに役立つ深掘り記事。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+          "summary_ja": "655社・約72万人の作業履歴を分析した研究で、AI導入後にコード量やPR数は大きく増えたものの、本番反映されるタスク完了数の伸びは限定的で、ボトルネックはコードレビューにあると指摘した。AI のレビュー能力が向上すれば2031年にエンジニア雇用が最大76%減るとの試算も示している。"
+        },
+        {
+          "title_ja": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+          "summary_ja": "MIT と Microsoft Research が契約見直し時期のずれを使って因果効果を推定し、Copilot 導入企業では1年後の技術職の新規採用が29%、若手では約4割減ったと報告した。一方でレイオフや人員数に有意な変化はなく、AI の影響がまず採用の入口に現れていることを示している。"
+        },
+        {
+          "title_ja": "エンジニアの書類選考で職務経歴書をどう読むか",
+          "url": "https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes",
+          "summary_ja": "採用担当の立場から、有名企業の経歴でも具体的に何をしたかが書かれていない職務経歴書は大抵通らないと述べ、採用要件に照らしてどこを読むべきかを例文つきで解説している。書く側にとっても経歴書の改善ポイントになる内容。"
+        },
+        {
+          "title_ja": "Software Factory で実装量は爆増した。で、顧客の何が良くなった？",
+          "url": "https://engineers.ntt.com/entry/advent20261209-software-factory/entry",
+          "summary_ja": "Software Factory で並列に速く実装できるようになった一方、人の認知容量が全体の上限になっていると指摘し、アウトプット量ではなく顧客にとってのアウトカムを見据えるべきだと論じる記事。お金と並ぶ有限資源として「人の認知」を扱うハーネスの必要性を提起している。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "いつでも Gmail から脱出できるようにメールをバックアップしておく",
+          "url": "https://eng-blog.iij.ad.jp/archives/38324",
+          "summary_ja": "Gmail に依存するリスクに備え、自宅 Linux サーバーに dovecot と imapsync を用意し、アプリパスワードで定期的にメールを同期する具体的な手順を IIJ のメール運用担当者が紹介している。"
+        },
+        {
+          "title_ja": "Kodak、長期記録保存向けにマイクロフィルム製造を再開",
+          "url": "https://news.ycombinator.com/item?id=50818663",
+          "summary_ja": "サイバー攻撃やデータ消失に備えてアナログとデジタルを併用する組織が増えていることから、Kodak が2027年からマイクロフィルムの製造販売を再開すると発表した。最後の大手供給元が2025年に撤退し、供給が逼迫していたことも背景にある。"
+        }
+      ]
+    }
+  ]
+}
