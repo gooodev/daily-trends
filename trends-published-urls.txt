@@ -128,6 +128,7 @@ https://dev.classmethod.jp/articles/cognito-self-signup-agentic-attack/
 https://dev.classmethod.jp/articles/local-llm-guide-2026-summer/
 https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/
 https://dev.henry.jp/entry/2026/12/04/232918
+https://dev.henry.jp/entry/2026/12/10/094420
 https://dev.henry.jp/entry/e2e-repository
 https://dev.ponkotsu.dev/entry/claude-code-settings-local-secrets
 https://dev.sin5d.com/meta-muse-usage
@@ -284,6 +285,8 @@ https://gigazine.net/news/20261207-openai-khovanov-homology/
 https://gigazine.net/news/20261208-claude-code-bug-report/
 https://gigazine.net/news/20261209-claude-math-statements/
 https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/
+https://gigazine.net/news/20261210-mazda-openai-automotive-design/
+https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -359,6 +362,7 @@ https://internet.watch.impress.co.jp/docs/news/2154115.html
 https://internet.watch.impress.co.jp/docs/news/2154931.html
 https://internet.watch.impress.co.jp/docs/news/2160549.html
 https://internet.watch.impress.co.jp/docs/news/2162927.html
+https://internet.watch.impress.co.jp/docs/news/2163761.html
 https://internet.watch.impress.co.jp/docs/yajiuma/2159409.html
 https://itsallaboutthebit.com/i-am-sorry-but-you-still-have-to-think/
 https://iwashi.co/2026/10/01/how-to-study-in-ai-era
@@ -915,6 +919,17 @@ https://news.ycombinator.com/item?id=50823377
 https://news.ycombinator.com/item?id=50826306
 https://news.ycombinator.com/item?id=50826435
 https://news.ycombinator.com/item?id=50826766
+https://news.ycombinator.com/item?id=50836021
+https://news.ycombinator.com/item?id=50836606
+https://news.ycombinator.com/item?id=50837118
+https://news.ycombinator.com/item?id=50837317
+https://news.ycombinator.com/item?id=50837516
+https://news.ycombinator.com/item?id=50840177
+https://news.ycombinator.com/item?id=50842243
+https://news.ycombinator.com/item?id=50842439
+https://news.ycombinator.com/item?id=50842741
+https://news.ycombinator.com/item?id=50843159
+https://news.ycombinator.com/item?id=50843712
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -1050,6 +1065,7 @@ https://qiita.com/satokan3/items/015dacd6e133c9f1327e
 https://qiita.com/shahin0809/items/05a6c7431ee7e5b6e520
 https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae
 https://qiita.com/shahin0809/items/81e6a6737b2254bdc6ed
+https://qiita.com/shahin0809/items/ca12683828ddf30ae4db
 https://qiita.com/shun123/items/260b4fa2c791da70f263
 https://qiita.com/songchong/items/073f202bb0ca65611b30
 https://qiita.com/songchong/items/252947681e7914cd9e2c
@@ -1182,6 +1198,7 @@ https://tech.connehito.com/entry/2026/11/26/100507
 https://tech.dentsusoken.com/entry/2026/08/31/
 https://tech.dentsusoken.com/entry/2026/08/31/%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%E2%80%94%E2%80%94%22%E7%9B%9B%E3%82%8C%E3%81%B0%E5%8A%B9
 https://tech.dentsusoken.com/entry/2026/11/27/133501
+https://tech.dentsusoken.com/entry/aurora-postgresql-pr-preview
 https://tech.every.tv/entry/2026/10/30/124255
 https://tech.every.tv/entry/2026/11/28/090000
 https://tech.every.tv/entry/2026/12/05/120000
@@ -1208,6 +1225,7 @@ https://tech.stmn.co.jp/entry/2026/10/09/121328
 https://tech.stmn.co.jp/entry/2026/12/08/134158
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
+https://tech.uzabase.com/entry/2026/12/10/134619
 https://techblog.ap-com.co.jp/entry/2026/09/17/103525
 https://techblog.kayac.com/intro-zaproom
 https://techblog.kazaneya.com/20261030-agent-skills/
@@ -1215,6 +1233,7 @@ https://techblog.tver.co.jp/entry/shiroma/history-of-test-automation
 https://techblog.zozo.com/entry/cc-plugin-marketplace
 https://techblog.zozo.com/entry/verify-ai-agent-coding-rules-with-archunit
 https://techracho.bpsinc.jp/hachi8833/2026_11_24/161424
+https://teleport.jp/dataiscity/feature-meta-muse-2/
 https://terriblesoftware.org/2026/10/02/the-brain-sandwich/
 https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/
 https://terrytao.wordpress.com/2026/10/18/will-it-be-a-golden-age-or-a-dark-age-for-mathematics-and-science/
@@ -1578,6 +1597,7 @@ https://www.wiz.io/blog/off-guard-breaking-litellm-from-authentication-bypass-to
 https://www.wiz.io/blog/vcs-dfir-threat-hunting-github-gitlab-azure-devops
 https://www.wiz.io/blog/wiz-aidr
 https://www.wiz.io/blog/wiz-workstation-sensor-public-preview
+https://www.yomiuri.co.jp/economy/20261209-GYT1T00394/
 https://www.yomiuri.co.jp/national/20260912-GYT1T00002/
 https://www.yomiuri.co.jp/national/20260918-GYT1T00258/
 https://www.yomiuri.co.jp/science/20260912-GYT1T00169/
@@ -1645,6 +1665,7 @@ https://zenn.dev/holygrail/scraps/dec6ae85d06b4f
 https://zenn.dev/honabochi/articles/claude-codex-development-letters
 https://zenn.dev/hubble/articles/e5fd9135118e6a
 https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9
+https://zenn.dev/iddaoffice/articles/d57421c5a7aaac
 https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order
 https://zenn.dev/jnch/articles/18cf3f1893ee5b
 https://zenn.dev/jtcc/articles/7e74fef42580a1
@@ -1683,6 +1704,7 @@ https://zenn.dev/mattn/articles/6e9996319ac099
 https://zenn.dev/mconfjp/articles/transaction-action-order
 https://zenn.dev/mediba/articles/7d0d7d70678546
 https://zenn.dev/mediba/articles/8ac621d40b67da
+https://zenn.dev/microcms/articles/b46c5028f73452
 https://zenn.dev/microsoft/articles/explain-before-shorten
 https://zenn.dev/mikan_919/articles/irisout-ui-compiler
 https://zenn.dev/miraizuk/articles/ae8db2bc3ff561
@@ -1701,6 +1723,7 @@ https://zenn.dev/ncdc/articles/7199d618ad4c87
 https://zenn.dev/ncdc/articles/dcec80b0c067b0
 https://zenn.dev/nexta_/articles/42a828ca2b8a02
 https://zenn.dev/nextbeat/articles/b0ccca979da06b
+https://zenn.dev/niningashi/books/claude-code-harness
 https://zenn.dev/nonejp/articles/c7dd2859872f9d
 https://zenn.dev/nrs/articles/6ce38891833998
 https://zenn.dev/nrs/articles/c777388530aa84
@@ -1709,6 +1732,7 @@ https://zenn.dev/nwn/articles/e49154653ecea9
 https://zenn.dev/oikon/articles/claude-code-recipe
 https://zenn.dev/onozaty/articles/drizzle-db-comments-generator
 https://zenn.dev/oryo_data/articles/f94473ed24ef95
+https://zenn.dev/pdfractal/articles/4071656aa595eb
 https://zenn.dev/penginpenguin/articles/36a822bfd124d7
 https://zenn.dev/penginpenguin/articles/d69e7602b5459b
 https://zenn.dev/persimmoq/articles/deepseek-v41-flash-1017-fact-check
