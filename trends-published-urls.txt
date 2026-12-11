@@ -2,6 +2,7 @@ http://takagi-hiromitsu.jp/diary/20261124.html
 https://1password.com/blog/update-on-nov-2026-security-incident
 https://aba.hatenablog.com/entry/2026/10/22/194027
 https://about.gitlab.com/ja-jp/blog/whats-new-in-git-2-56-0/
+https://ael.sh/
 https://agilejourney.uzabase.com/entry/2026/11/19/103000
 https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/
 https://amix-design.com/tl/web-darkp/
@@ -17,6 +18,7 @@ https://ascii.jp/elem/000/004/452/4452982/
 https://ascii.jp/elem/000/004/455/4455531/
 https://ashunar0.dev/posts/does-your-project-need-nextjs/
 https://astro.build/blog/astro-730/
+https://astro.build/blog/astro-750/
 https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf
 https://atmarkit.itmedia.co.jp/ait/articles/2608/28/news020.html
 https://atmarkit.itmedia.co.jp/ait/articles/2608/28/news041.html
@@ -105,6 +107,7 @@ https://codezine.jp/article/detail/30505
 https://codezine.jp/article/detail/30585
 https://codezine.jp/article/detail/30586
 https://codezine.jp/article/detail/30588
+https://codezine.jp/article/detail/30648
 https://coliss.com/wp-content/cache/all/articles/build-websites/operation/work/7-adobe-apps-open-sourced.html/index.html
 https://collusion.wiki/
 https://comcomponent.com/blog/ada-vs-rust-safety/
@@ -311,6 +314,7 @@ https://go.dev/blog/http-connection-reuse
 https://go.dev/blog/jsonv2
 https://golden-lucky.hatenablog.com/entry/2026/11/27/111643
 https://harnesstax.github.io/
+https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000
 https://hatena.co.jp/press/release/entry/2026/12/08/120000
 https://helentech.jp/news-google-bans-videostrong-xcpe-backdoor/
 https://hightouch.com/blog/llm-judges-identity-resolution
@@ -328,6 +332,7 @@ https://huggingface.co/blog/harness-adapters-at-scale
 https://huggingface.co/blog/ibm-granite/granite-4-2
 https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
 https://huggingface.co/blog/moe-expert-streaming
+https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 https://huggingface.co/blog/quao627/your-inference-server-is-secretly-a-learner-reef
 https://huggingface.co/blog/transformers-llama-cpp-quants
 https://huggingface.co/moonshotai/Kimi-K3.1-Pro
@@ -350,6 +355,7 @@ https://huggingface.co/papers/2612.02442
 https://huggingface.co/papers/2612.04464
 https://huggingface.co/papers/2612.06137
 https://huggingface.co/papers/2612.09708
+https://huggingface.co/papers/2612.15230
 https://ikotaslabs.com/news/2026-11-27
 https://inside.pixiv.blog/2026/10/22/193321
 https://internet.watch.impress.co.jp/docs/column/security/2138390.html
@@ -930,6 +936,16 @@ https://news.ycombinator.com/item?id=50842439
 https://news.ycombinator.com/item?id=50842741
 https://news.ycombinator.com/item?id=50843159
 https://news.ycombinator.com/item?id=50843712
+https://news.ycombinator.com/item?id=50850084
+https://news.ycombinator.com/item?id=50850418
+https://news.ycombinator.com/item?id=50852005
+https://news.ycombinator.com/item?id=50852427
+https://news.ycombinator.com/item?id=50853105
+https://news.ycombinator.com/item?id=50854703
+https://news.ycombinator.com/item?id=50855968
+https://news.ycombinator.com/item?id=50856699
+https://news.ycombinator.com/item?id=50857341
+https://news.ycombinator.com/item?id=50857431
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
@@ -941,9 +957,11 @@ https://nono.sh/credential-injection
 https://note.com/110416/n/n4bd75dd7586b
 https://note.com/_snsk/n/n9473a6e95b1c
 https://note.com/aatoku/n/n129df4db50ba
+https://note.com/arclamp/n/n54226311ddcc
 https://note.com/assuredjp/n/n6ec5f6544e0c
 https://note.com/at_sushi_at/n/n2e6ea3453e37
 https://note.com/guiltyjake/n/n44ef90bc0d8b
+https://note.com/hiromu0228/n/n5a8035a86245
 https://note.com/kirik/n/n8e7920167c3f
 https://note.com/kiyo_shin/n/n65182286adea
 https://note.com/npaka/n/n1d86b2196515
@@ -982,6 +1000,7 @@ https://openai.com/index/hugging-face-incident-and-the-road-ahead/
 https://openai.com/index/people-must-remain-in-control-of-the-future
 https://opusfived.dev/
 https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-tsrs
+https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000
 https://pc.watch.impress.co.jp/docs/column/ubiq/2156149.html
 https://pc.watch.impress.co.jp/docs/news/2137917.html
 https://pc.watch.impress.co.jp/docs/news/2138676.html
@@ -1023,6 +1042,7 @@ https://plaid.co.jp/news/20261120/
 https://pola.rs/posts/release-polars-2/
 https://portablecode.info/2026/09/23/herdr-annotate-ai-review/
 https://portalshit.net/2026/10/03/ai-is-eating-product-management
+https://president.jp/articles/-/123697
 https://prtimes.jp/main/html/rd/p/000000268.000045379.html
 https://ptyhard.co.jp/blog/2026/10/code-review
 https://pwn.ai/blog/firecracker-escape
@@ -1189,6 +1209,7 @@ https://tech-blog.tabelog.com/entry/advent-calendar-20261204
 https://tech-blog.tabelog.com/entry/advent-calendar-20261208
 https://tech-blog.tabelog.com/entry/autonomous-ai-agent-pipeline-cost-verification_55
 https://tech-blog.voicy.jp/entry/2026/09/10/183722
+https://tech-lab.sios.jp/archives/57104
 https://tech.andpad.co.jp/entry/2026/12/01/100000
 https://tech.anotherball.com/ja/2026-09-04-interview-product-development-skills/
 https://tech.bm-sms.co.jp/entry/2026/09/02/110000
@@ -1284,6 +1305,7 @@ https://www.aikido.dev/blog/cve-spike-remediation-problem
 https://www.aikido.dev/blog/dark-figure-supply-chain-detection
 https://www.aikido.dev/blog/gitlab-email-push-to-main
 https://www.aikido.dev/blog/graphalgo-terraform-go-modules
+https://www.aikido.dev/blog/hcp-terraform-unauthorized-access
 https://www.aikido.dev/blog/hugging-face-phishing-pages
 https://www.aikido.dev/blog/popular-code-generator-for-tanstack-query-hit-by-supply-chain-worm
 https://www.aikido.dev/blog/shai-hulud-npm-resurfaces
@@ -1295,6 +1317,7 @@ https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-3
 https://www.aikido.dev/blog/wordpress-stored-xss-deep-review
 https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html
 https://www.anthropic.com/engineering/redesigning-source-control
+https://www.anthropic.com/news/risk-report-updates
 https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
 https://www.anthropic.com/research/ecdsa-curve-origins
 https://www.anthropic.com/research/employment-at-anthropic
@@ -1344,6 +1367,7 @@ https://www.itmedia.co.jp/aiplus/article/2611/12/2000003140/
 https://www.itmedia.co.jp/aiplus/article/2611/24/2000003406/
 https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/
 https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/
+https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/
 https://www.itmedia.co.jp/business/articles/2609/11/news072.html
 https://www.itmedia.co.jp/business/articles/2610/01/news040.html
 https://www.itmedia.co.jp/business/articles/2610/24/news009.html
@@ -1372,6 +1396,7 @@ https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html
 https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html
 https://www.itmedia.co.jp/enterprise/articles/2612/04/news016.html
 https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html
+https://www.itmedia.co.jp/enterprise/articles/2612/11/news004.html
 https://www.itmedia.co.jp/news/article/2608/28/2000000897/
 https://www.itmedia.co.jp/news/article/2608/30/2000000949/
 https://www.itmedia.co.jp/news/article/2609/04/2000001161/
@@ -1439,6 +1464,7 @@ https://www.itmedia.co.jp/news/article/2612/09/2000003718/
 https://www.itmedia.co.jp/news/article/2612/09/2000003820/
 https://www.itmedia.co.jp/news/article/2612/09/2000003849/
 https://www.itmedia.co.jp/news/article/2612/09/2000003852/
+https://www.itmedia.co.jp/news/article/2612/11/2000003977/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1452,6 +1478,7 @@ https://www.m3tech.blog/entry/2026/09/18/160000
 https://www.m3tech.blog/entry/2026/10/14/133340
 https://www.m3tech.blog/entry/contract-programming-in-lean
 https://www.m3tech.blog/entry/embulk-to-dlt-dbt
+https://www.m3tech.blog/entry/lean-api-verification
 https://www.mcdonalds.co.jp/company/info/261120a/
 https://www.megamouth.info/entry/2026/11/06/165305
 https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
@@ -1591,6 +1618,7 @@ https://www.wiz.io/blog/ai-infrastructure-honeypot
 https://www.wiz.io/blog/artifactory-under-attack-in-the-wild-exploitation-of-cve-2026-42016-cve-2026-4201
 https://www.wiz.io/blog/building-an-ai-detection-engine-for-agent-intent
 https://www.wiz.io/blog/cloud-risk-report-2026
+https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
 https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi
 https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities
 https://www.wiz.io/blog/off-guard-breaking-litellm-from-authentication-bypass-to-cloud-compromise
@@ -1614,6 +1642,7 @@ https://xtech.nikkei.com/atcl/nxt/column/18/03723/082000002/
 https://xtech.nikkei.com/atcl/nxt/news/24/03483/
 https://yedhu.me/posts/commit-description-as-a-thinking-tool/
 https://yurinchi2525.com/20261025emdash/
+https://zenn.dev/361do_sleep/articles/externalize-work
 https://zenn.dev/7nohe/articles/agents-on-guren-round-2
 https://zenn.dev/7nohe/articles/guren-bun-fullstack
 https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check
@@ -1678,6 +1707,7 @@ https://zenn.dev/karamage/articles/506ee10c5fdc59
 https://zenn.dev/karamage/articles/5c3f8370b2b370
 https://zenn.dev/karamage/articles/73027ee36796dc
 https://zenn.dev/karamage/articles/9448158b5e898f
+https://zenn.dev/karamage/articles/b43b54961559ea
 https://zenn.dev/kas_blog/articles/20260826-apache-license-2-ai-compliance
 https://zenn.dev/kas_blog/articles/20260828-codex-subagents-parallel-work
 https://zenn.dev/kas_blog/articles/20260831-vlm-quantization-best-practices
@@ -1728,6 +1758,7 @@ https://zenn.dev/nonejp/articles/c7dd2859872f9d
 https://zenn.dev/nrs/articles/6ce38891833998
 https://zenn.dev/nrs/articles/c777388530aa84
 https://zenn.dev/nttdata_tech/articles/9562962cc181a1
+https://zenn.dev/numekudi/articles/solid2-create-effect
 https://zenn.dev/nwn/articles/e49154653ecea9
 https://zenn.dev/oikon/articles/claude-code-recipe
 https://zenn.dev/onozaty/articles/drizzle-db-comments-generator
