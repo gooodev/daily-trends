@@ -10,12 +10,14 @@ https://anond.hatelabo.jp/20261028103922
 https://anond.hatelabo.jp/20261103160506
 https://anond.hatelabo.jp/20261126144022
 https://anond.hatelabo.jp/20261130214506
+https://anond.hatelabo.jp/20261212230235
 https://arclamp.hatenablog.com/entry/2026/11/14/224526
 https://article.auone.jp/090465f4-bbd4-4e07-8236-ac82cebd9552
 https://arxiv.org/abs/2610.37741
 https://ascii.jp/elem/000/004/440/4440100/
 https://ascii.jp/elem/000/004/452/4452982/
 https://ascii.jp/elem/000/004/455/4455531/
+https://ascii.jp/elem/000/004/460/4460024/
 https://ashunar0.dev/posts/does-your-project-need-nextjs/
 https://astro.build/blog/astro-730/
 https://astro.build/blog/astro-750/
@@ -51,6 +53,8 @@ https://blog.cloudflare.com/client-side-security-finds-4-malicious-campaigns/
 https://blog.cloudflare.com/dns-targeted-zone-builds/
 https://blog.cloudflare.com/emdash-cms-plugin-registry/
 https://blog.cloudflare.com/mcp-security-updates/
+https://blog.cloudflare.com/open-sourcing-infire/
+https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
 https://blog.cloudnative.co.jp/articles/answer-ai-era-zero-trust/
 https://blog.cybozu.io/entry/logos-overview
 https://blog.euhe.eu/posts/second-hand-router-backdoor/
@@ -84,9 +88,11 @@ https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/
 https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/
 https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 https://blog.willnet.in/entry/2026/10/28/180758
 https://blogs.jpcert.or.jp/ja/2026/10/web_api_attacks.html
 https://bootjp.me/2026/12/09/broken-and-safe-2pc
+https://certs.nii.ac.jp/news/20261212
 https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic
 https://claude.com/ja/resources/articles/the-ai-native-sdlc-playbook
 https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop
@@ -290,6 +296,7 @@ https://gigazine.net/news/20261209-claude-math-statements/
 https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/
 https://gigazine.net/news/20261210-mazda-openai-automotive-design/
 https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/
+https://gigazine.net/news/20261212firefox-on-ios/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -297,6 +304,7 @@ https://gihyo.jp/article/2026/10/emudhra-ca-key-compromise-dev-tools-fixes
 https://gihyo.jp/article/2026/10/life-with-ai-agents-01
 https://gihyo.jp/book/2026/978-4-297-15875-0
 https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/
+https://github.com/ACE-Music/ACE-Music-V1-Flash
 https://github.com/MaryCache/tsuzuri
 https://github.com/anthropics/code-migration-kit-with-claude-code
 https://github.com/argonautlabsai/deltafin
@@ -334,6 +342,7 @@ https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-langua
 https://huggingface.co/blog/moe-expert-streaming
 https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
 https://huggingface.co/blog/quao627/your-inference-server-is-secretly-a-learner-reef
+https://huggingface.co/blog/training-swarms-part-2
 https://huggingface.co/blog/transformers-llama-cpp-quants
 https://huggingface.co/moonshotai/Kimi-K3.1-Pro
 https://huggingface.co/papers/2609.01437
@@ -946,8 +955,15 @@ https://news.ycombinator.com/item?id=50855968
 https://news.ycombinator.com/item?id=50856699
 https://news.ycombinator.com/item?id=50857341
 https://news.ycombinator.com/item?id=50857431
+https://news.ycombinator.com/item?id=50862859
+https://news.ycombinator.com/item?id=50863065
+https://news.ycombinator.com/item?id=50864336
+https://news.ycombinator.com/item?id=50867581
+https://news.ycombinator.com/item?id=50867684
+https://news.ycombinator.com/item?id=50869920
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
+https://newsdig.tbs.co.jp/articles/-/3150776
 https://newsletter.dancohen.org/archive/the-slow-formation-of-durable-software/
 https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
 https://nira.poi.jp/x-muse-tips/
@@ -1085,6 +1101,7 @@ https://qiita.com/satokan3/items/015dacd6e133c9f1327e
 https://qiita.com/shahin0809/items/05a6c7431ee7e5b6e520
 https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae
 https://qiita.com/shahin0809/items/81e6a6737b2254bdc6ed
+https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7
 https://qiita.com/shahin0809/items/ca12683828ddf30ae4db
 https://qiita.com/shun123/items/260b4fa2c791da70f263
 https://qiita.com/songchong/items/073f202bb0ca65611b30
@@ -1179,6 +1196,7 @@ https://speakerdeck.com/terurou/ai-kudou-kaihatsu-no-jidai-ni-nata-node-toyota-s
 https://speakerdeck.com/timakin/kodingu-jidouka-no-tsugi-he-hito-no-kainyuu-o-zero-ni-suru-to-sapoto-ai-niyoru-jissen
 https://speakerdeck.com/tkikuc/vibes-containers-ai-de-kawaru-kontena-sekkei-to-unyou
 https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611
+https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868
 https://speakerdeck.com/tonkotsuboy_com/index-1f2ed0d2-597d-459d-abf2-db8db109c5d6
 https://speakerdeck.com/twada/debt-metaphor-in-agentic-engineering-age-202609-edition
 https://speakerdeck.com/upsider_tech/enjinia-ha-doko-made-ekkyou-surubeki-ka-take
@@ -1197,7 +1215,9 @@ https://syu-m-5151.hatenablog.com/entry/2026/09/23/123604
 https://syu-m-5151.hatenablog.com/entry/2026/09/27/120017
 https://syu-m-5151.hatenablog.com/entry/2026/10/05/132102
 https://syu-m-5151.hatenablog.com/entry/2026/11/06/132239
+https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103
 https://tailwindcss.com/blog/tailwind-is-joining-shopify
+https://takanakahiko.hatenablog.com/entry/2026/12/12/020727
 https://tech-blog-v2-opal.vercel.app/article/balancing-engineering-and-parenting
 https://tech-blog.monotaro.com/entry/2026/12/08/090000
 https://tech-blog.rakus.co.jp/entry/20260916/ai
@@ -1308,6 +1328,7 @@ https://www.aikido.dev/blog/graphalgo-terraform-go-modules
 https://www.aikido.dev/blog/hcp-terraform-unauthorized-access
 https://www.aikido.dev/blog/hugging-face-phishing-pages
 https://www.aikido.dev/blog/popular-code-generator-for-tanstack-query-hit-by-supply-chain-worm
+https://www.aikido.dev/blog/pr-checks-for-ai-generated-code
 https://www.aikido.dev/blog/shai-hulud-npm-resurfaces
 https://www.aikido.dev/blog/software-supply-chain-security-decisions-not-defaults
 https://www.aikido.dev/blog/stop-fearing-ai-pentesting
@@ -1464,6 +1485,7 @@ https://www.itmedia.co.jp/news/article/2612/09/2000003718/
 https://www.itmedia.co.jp/news/article/2612/09/2000003820/
 https://www.itmedia.co.jp/news/article/2612/09/2000003849/
 https://www.itmedia.co.jp/news/article/2612/09/2000003852/
+https://www.itmedia.co.jp/news/article/2612/11/2000003942/
 https://www.itmedia.co.jp/news/article/2612/11/2000003977/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
@@ -1513,6 +1535,7 @@ https://www.postgresql.org/about/news/postgresql-19-released-3449/
 https://www.preferred.jp/ja/blog/tech/1798
 https://www.preferred.jp/ja/blog/tech/plamo-3-translate-product-release
 https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html
+https://www.publickey1.jp/blog/26/aisdlc2026.html
 https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html
 https://www.publickey1.jp/blog/26/awsaiec2vmaws_nitro_sandboxes.html
 https://www.publickey1.jp/blog/26/awsamazon_ergoai.html
@@ -1539,6 +1562,7 @@ https://www.publickey1.jp/blog/26/planetscalepostgresql11800qpsdbneki.html
 https://www.publickey1.jp/blog/26/playwrightbun.html
 https://www.publickey1.jp/blog/26/postgresql_19repackio.html
 https://www.publickey1.jp/blog/26/postgresqlazure_horizondb.html
+https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html
 https://www.publickey1.jp/blog/26/rexmacwindows.html
 https://www.publickey1.jp/blog/26/rustcctstier_1.html
 https://www.publickey1.jp/blog/26/slackaislack_code.html
@@ -1589,6 +1613,7 @@ https://www.sbbit.jp/article/cont1/187087
 https://www.sbbit.jp/article/sp/186086
 https://www.sbbit.jp/document/sp/24293
 https://www.scutum.jp/information/waf_tech_blog/2026/10/waf-blog-085.html
+https://www.sourcenext.com/support/i/2026/1211_info/
 https://www.spinellis.gr/blog/20261008/?li261008
 https://www.tak-dcxi.com/article/website-pre-launch-checklist/
 https://www.tanp-blog.com/entry/2026/10/15/110018
@@ -1611,6 +1636,7 @@ https://www.watch.impress.co.jp/docs/news/2157432.html
 https://www.watch.impress.co.jp/docs/news/2158698.html
 https://www.watch.impress.co.jp/docs/news/2160456.html
 https://www.watch.impress.co.jp/docs/news/2160492.html
+https://www.watch.impress.co.jp/docs/news/2164081.html
 https://www.watch.impress.co.jp/docs/topic/2158618.html
 https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
 https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn
@@ -1713,6 +1739,7 @@ https://zenn.dev/kas_blog/articles/20260828-codex-subagents-parallel-work
 https://zenn.dev/kas_blog/articles/20260831-vlm-quantization-best-practices
 https://zenn.dev/kauche/articles/f3736c660aab77
 https://zenn.dev/kazuki_izutani/articles/1709552ca099f1
+https://zenn.dev/kiyoponkun/articles/fc1a622fb5c960
 https://zenn.dev/kkk555/articles/databricks-health-architecture
 https://zenn.dev/kkk555/articles/databricks-permissions
 https://zenn.dev/km100/articles/0a482487c9cb0e
@@ -1764,6 +1791,7 @@ https://zenn.dev/oikon/articles/claude-code-recipe
 https://zenn.dev/onozaty/articles/drizzle-db-comments-generator
 https://zenn.dev/oryo_data/articles/f94473ed24ef95
 https://zenn.dev/pdfractal/articles/4071656aa595eb
+https://zenn.dev/pdfractal/articles/c996862f085b5b
 https://zenn.dev/penginpenguin/articles/36a822bfd124d7
 https://zenn.dev/penginpenguin/articles/d69e7602b5459b
 https://zenn.dev/persimmoq/articles/deepseek-v41-flash-1017-fact-check
