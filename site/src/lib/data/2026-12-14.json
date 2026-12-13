@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-14",
+  "categories": [
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きで自動生成するコツ",
+          "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+          "summary_ja": "Inkdrop作者のTAKUYA氏が、リリースノートの作成からスクリーンショット撮影、ナレーション付きの機能紹介・マニュアル動画の生成までをClaude CodeとRemotionで自動化した手順を紹介しています。使っているエージェントスキルも公開されており、個人開発者が告知やドキュメント整備の負担を減らす実例として参考になります。"
+        },
+        {
+          "title_ja": "リグレッションテストをほぼ自動化した話（カウシェ）",
+          "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+          "summary_ja": "カウシェのQAリードが、Claude Codeに依頼文を渡すだけでアプリのリグレッションテストが回る仕組みを構築し、1回あたりの人手を30分以下（体感10分）に減らしてもインシデントが増えていないと報告しています。全PRの83%がAIレビューのみでマージされるなど、同社が目指す「ソフトウェアファクトリー」の文脈も紹介されています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "AIエージェントにWebのファイルを取得させるリスクについて考える",
+          "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
+          "summary_ja": "LayerXのFDEが、業務エージェントに任意URLの公開PDFを取得させる機能を追加した際のリスク分析を解説しています。Simon Willison氏の「lethal trifecta（非公開データ・信頼できない入力・外部通信）」を軸に、各リスクをどこでどう抑え、何が残るのかを具体的に整理しています。"
+        },
+        {
+          "title_ja": "dbt Evalsを調べてみた：dbtでAIエージェントの品質管理",
+          "url": "https://zenn.dev/myshmeh/articles/dbt-evals-overview",
+          "summary_ja": "dbt Labsが2026年11月に提案した実験的機能「dbt Evals」について、自然言語でデータに答えるAIエージェントの回答精度をdbtの中で評価する仕組みと書き方・動かし方をまとめています。セマンティックレイヤーなどのコンテキスト整備がエージェント品質にどう効くかを継続評価する手段として注目されます。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "Grafana Labs、オブザーバビリティ特化のオープンウェイトAIモデル「O11y-1 Flash」を公開",
+          "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+          "summary_ja": "Qwen3.8-27Bをベースに、社内のエージェント実行ログ約1万2000件でファインチューニングした監視特化モデルで、ダッシュボード作成やクエリ記述、インシデント調査を自社インフラ上のローカルAIで行えるとしています。同社のベンチマークo11y-benchでの性能向上も示されています。"
+        },
+        {
+          "title_ja": "irodori-cpu：CPUだけで動くIrodori-TTS向け高速ランタイム",
+          "url": "https://github.com/nyosegawa/irodori-cpu",
+          "summary_ja": "日本語音声合成モデルIrodori-TTS v5をGPUなしのCPUだけで高速に動かせるランタイムがOSSとして公開されました。Museでも利用でき、ローカル環境で手軽にTTSを動かしたい用途に向いています。※GitHubページが取得できずREADMEから要約"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "OpenAIによる「abc予想の証明」の検証は現在どこまで進んでいるか",
+          "url": "https://note.com/katobungen/n/nece0bd45bee5",
+          "summary_ja": "数学者の加藤文元氏が、OpenAIが公表したabc予想のLean形式証明についてMITのAndrew Sutherland氏による第三者検証の状況を解説し、古典版・有効版ともに全定理が検査を通過したと結論づけています。Hacker Newsでも元論文が600ポイント超を集め大きな話題になっています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "オープンウェイトモデルのための決定的なBitTorrent infohash規格",
+          "url": "https://news.ycombinator.com/item?id=50876782",
+          "summary_ja": "同じモデルフォルダから異なるツールでも同一のtorrent（infohash）を生成できるよう、ファイル順・ピースサイズ・パディングなどを固定するパッキング標準の提案です。配布元が消えてもオープンウェイトモデルをP2Pで保全・共有し続けるための取り組みとして注目されています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会への影響",
+      "items": [
+        {
+          "title_ja": "AIは15日ごとに公開インターネット1つ分の文章を書いている",
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "summary_ja": "SID Researchの推計によると、2026年にLLMは15日ごとにインデックスされた公開Web全体に相当するトークンを出力しており、累計では人類が書いたあらゆるデジタルテキストの1.7倍に達する見込みだといいます。学習データの汚染や情報環境の変化といった含意も議論されています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/雇用への影響",
+      "items": [
+        {
+          "title_ja": "28卒から始まる、ホワイトカラーの就職氷河期：AIが消した「新人の仕事」",
+          "url": "https://comemo.nikkei.com/n/ne8180f317e4a",
+          "summary_ja": "久松剛氏が、就活の早期化の裏で生成AIが新人向けの定型業務を代替し始めたことで、28卒の後半から新卒ホワイトカラーの採用枠が縮む「就職氷河期」が起きると指摘しています。就活の二極化や企業側の採用構造の変化を、人材業界での見聞をもとに論じています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会受容",
+      "items": [
+        {
+          "title_ja": "食品パッケージへのAI生成画像使用に違和感の声",
+          "url": "https://togetter.com/li/2782845",
+          "summary_ja": "コンビニの冷凍食品などでAI生成と思われる商品画像を使ったパッケージが増えていることに対し、「コストが安いから」という理解と「なぜ食品会社は嫌悪感に気づかないのか」という批判が集まっています。生成AI画像の商用利用における消費者受容の難しさを示す事例です。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "グーグルがAI学習データ供給元Mercorとの取引を停止",
+          "url": "https://forbesjapan.com/articles/detail/109690",
+          "summary_ja": "専門家を雇ってAI向け学習データ作成・評価を行う企業価値200億ドルのMercorとの取引をグーグルが停止したと報じられました。中国のAI研究機関へのデータ提供疑惑が取り沙汰された直後の判断ですが、関係者には無関係とする見方もあり、学習データサプライチェーンの信頼性が問われています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "JPRSサーバー証明書、シリアル番号の不備で12月19日に一斉失効へ",
+          "url": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
+          "summary_ja": "JPRSサーバー証明書の発行局を運用するセコムトラストシステムズのシリアル番号生成プログラムがCA/Browser ForumのBaseline Requirementsを満たしていないことが判明し、対象の全証明書が12月19日から順次失効されます。利用者は期限までに再発行と差し替えを行う必要があります。"
+        },
+        {
+          "title_ja": "ウォンテッドリー、不正アクセスで全サービスを一時停止",
+          "url": "https://japan.cnet.com/article/35256282/",
+          "summary_ja": "ウォンテッドリーは12月13日、第三者による不正アクセスを確認し、ビジネスSNS「Wantedly」や名刺管理の「Wantedly People」を含む全サービスを一時停止しました。個人情報などへの影響は調査中で、再開時期は未定とされています。※本文の一部のみ取得のため記事概要から要約"
+        }
+      ]
+    },
+    {
+      "name": "Security/サプライチェーン",
+      "items": [
+        {
+          "title_ja": "HashiCorp、社内CIシステムとHCP Terraformへの不正アクセスを公表",
+          "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+          "summary_ja": "HashiCorpはビルド・署名に使う社内CIシステムでの悪意ある活動と、HCP Terraformへの不正アクセスを明らかにし、HCP Terraformを調査のため停止しました。現時点で署名鍵の漏洩やリリース済みソフトウェアの改ざんの証拠はないものの、利用者には認証情報のローテーションや監視強化が推奨されています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "AI Hulud：AIエージェントを標的に拡散中の悪性キャンペーン",
+          "url": "https://news.ycombinator.com/item?id=50879674",
+          "summary_ja": "Shai-Huludワームの新亜種で、Claude・Gemini・Cursorがフォルダを開いた瞬間に読み込むセッション開始フックや常時適用ルールなどの設定ファイルをリポジトリに仕込み、マルウェアを実行させます。乗っ取られた約50アカウントの385リポジトリに広がっており、エージェント設定ファイルが新たな攻撃面になっていることを示しています。"
+        },
+        {
+          "title_ja": "AIエージェントがモニター303機種のファームからHDCP 2.x秘密鍵を抽出",
+          "url": "https://news.ycombinator.com/item?id=50869724",
+          "summary_ja": "Vector 35の研究者がAIエージェントを使い、303機種・814件のモニターファームウェアを解析して12個のHDCP 2.x秘密鍵を回収し、さらに中古スマホのroot化を通じて共有シークレットLC128も取得しました。AIエージェントがファーム解析やハードウェアDRMの突破を大幅に効率化しうることを示す事例です。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "バッチアプリケーション設計の原則（技術評論社）",
+          "url": "https://gihyo.jp/book/2026/978-4-297-16001-2",
+          "summary_ja": "クラウドやKubernetesを含むモダンな環境で動くバッチアプリケーションについて、信頼性と性能効率性を両立するための設計観点や注意点を言語非依存で解説した書籍です。資料が少ないバッチ設計の体系的な解説書として多くのブックマークを集めています。"
+        },
+        {
+          "title_ja": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する",
+          "url": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
+          "summary_ja": "乱立する形式検証ツールのうちAlloy・TLA+・Dafny・Leanについて、設計モデルの検証・並行システム・プログラム検証・定理証明といった得意分野と使い分けを整理した記事です。AIによる証明生成で形式検証への関心が高まる中、入門の地図として読まれています。"
+        },
+        {
+          "title_ja": "Safe C / Safe C++：メモリ安全性をコンパイル時に検査",
+          "url": "https://news.ycombinator.com/item?id=50873078",
+          "summary_ja": "Clangに組み込まれた静的解析で、new/deleteやポインタ演算、ダングリング参照などを拒否する検査可能なC/C++のサブセットを強制し、より安全な書き方へ誘導するプロジェクトです。既存のツールチェーンを置き換えずにCIで段階的に導入できる点が特徴です。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "AWS、エージェント時代の分析に向けてDuckDBを全面採用",
+          "url": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+          "summary_ja": "AWSはAmazon AthenaをDuckDBで作り直し、従来比で最大2倍速く、100GB以上のクエリでは最大50%のコスト削減を実現するとしています。今後EMRやRedshiftにも展開し、DuckDB SQLを分析サービス共通の言語にすることで、AIエージェントがシステム横断でデータを扱いやすくする狙いです。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "Web Install APIでPWAのインストールが簡単に",
+          "url": "https://news.ycombinator.com/item?id=50871407",
+          "summary_ja": "Microsoft EdgeなどChromium系ブラウザで、Webアプリが自前のUI上にインストールボタンを置き、ブラウザ標準の信頼できるインストール体験を呼び出せる「Web Install API」が利用可能になりました。開発者がPWAのインストールを提示するタイミングを制御できるようになります。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/キャリア",
+      "items": [
+        {
+          "title_ja": "令和バブルと「好きなことで生きていく」時代の終焉",
+          "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+          "summary_ja": "リーマンショック以降の長期好況と過剰流動性が、この15年の働き方や価値観、ビジネスモデルを支えていたにすぎないのではないかと論じるエッセイです。景気後退局面で何が本物の変化で何がバブルの産物だったかが露わになると指摘し、大きな反響を呼んでいます。"
+        },
+        {
+          "title_ja": "【MIT論文】GitHub Copilot導入企業でエンジニアの新規採用が29%減少",
+          "url": "https://zenn.dev/syoshida07/articles/07a785c2973c40",
+          "summary_ja": "MITとMicrosoft Researchの研究者が5,414社のデータを分析し、Copilot導入から1年後に技術職の新規採用が約29%減った一方でレイオフや離職の増加は見られなかったとする論文を紹介しています。採用の抑制と既存社員・新人の成長への影響を考察しています。"
+        },
+        {
+          "title_ja": "還暦が見えてきたエンジニアの現実",
+          "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+          "summary_ja": "30年以上のキャリアを持つエンジニアが、昨年から自分ではコードを1行も書かずAIエージェントに指示する働き方に変わったことなど、AI時代のシニアエンジニアとしての現在地と少し先の未来を気軽な筆致で綴っています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/組織・チーム",
+      "items": [
+        {
+          "title_ja": "インシデントコマンダーを引き受けるときに考えていること",
+          "url": "https://tech.timee.co.jp/entry/2026/12/12/100000",
+          "summary_ja": "タイミーのDevPlatformチームのエンジニアが、障害対応の場で集まったメンバーの動きを見て自分の役割を決め、インシデントコマンダーを引き受ける際に考えていることを言語化しています。障害対応での役割分担やコミュニケーションの実践知として参考になります。"
+        },
+        {
+          "title_ja": "技術が分かってくると無責任なことを言う営業が無理になってきた",
+          "url": "https://togetter.com/li/2782731",
+          "summary_ja": "技術の話が分かるようになった結果、手間のかかる作業を軽く投げてくる営業への不満が募ったという投稿に、技術出身の営業が重宝される理由など多くの共感と意見が集まっています。営業と技術職の間の相互理解の課題が浮き彫りになっています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "アルツハイマー研究の論文で使い回し画像を多数発見",
+          "url": "https://news.ycombinator.com/item?id=50870018",
+          "summary_ja": "Casey Handmer氏が自作の科学エラー検出エンジンをアルツハイマー研究に適用し、100ドル未満のトークン費用で被引用数上位200グループのうち17グループで明らかな画像の再利用を見つけたと報告しています。AIによる研究不正の大規模検出の可能性を示す事例として注目されています。"
+        }
+      ]
+    }
+  ]
+}

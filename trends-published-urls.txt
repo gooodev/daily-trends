@@ -39,6 +39,7 @@ https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/
 https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/
 https://aws.amazon.com/blogs/security/building-your-ai-vulnerability-harness-part-1/
 https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/
+https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/
 https://aws.amazon.com/jp/blogs/news/aws-jpps-seminar-2026-july/
 https://aws.amazon.com/jp/blogs/news/test-your-applications-against-aws-locally-with-aws-emulator/
 https://azukiazusa.dev/blog/fast-check-property-based-testing/
@@ -56,6 +57,7 @@ https://blog.cloudflare.com/mcp-security-updates/
 https://blog.cloudflare.com/open-sourcing-infire/
 https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
 https://blog.cloudnative.co.jp/articles/answer-ai-era-zero-trust/
+https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/
 https://blog.cybozu.io/entry/logos-overview
 https://blog.euhe.eu/posts/second-hand-router-backdoor/
 https://blog.flatt.tech/entry/github_actions_widespread_supply_chain_attack
@@ -119,6 +121,7 @@ https://collusion.wiki/
 https://comcomponent.com/blog/ada-vs-rust-safety/
 https://comemo.nikkei.com/n/nb6e629d1a85c
 https://comemo.nikkei.com/n/nd532d55c26c5
+https://comemo.nikkei.com/n/ne8180f317e4a
 https://corp.helpfeel.com/news/news-20260916-1
 https://cursor.com/blog/security-incident-update
 https://daiksy.hatenablog.jp/entry/2026/09/16/183544
@@ -173,6 +176,7 @@ https://euglena1215.hatenablog.jp/entry/2026/09/27/113320
 https://fabscene.com/new/interview/solidcraft-open-source-cad-ai
 https://findy-code.io/media/articles/list-yuma_prog
 https://forbesjapan.com/articles/detail/104911
+https://forbesjapan.com/articles/detail/109690
 https://forest.watch.impress.co.jp/docs/news/2135971.html
 https://forest.watch.impress.co.jp/docs/news/2140081.html
 https://forest.watch.impress.co.jp/docs/news/2142932.html
@@ -303,6 +307,7 @@ https://gihyo.jp/article/2026/10/anatomy
 https://gihyo.jp/article/2026/10/emudhra-ca-key-compromise-dev-tools-fixes
 https://gihyo.jp/article/2026/10/life-with-ai-agents-01
 https://gihyo.jp/book/2026/978-4-297-15875-0
+https://gihyo.jp/book/2026/978-4-297-16001-2
 https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/
 https://github.com/ACE-Music/ACE-Music-V1-Flash
 https://github.com/MaryCache/tsuzuri
@@ -315,6 +320,7 @@ https://github.com/libraz/suzume
 https://github.com/minorun365/agent-builder-skills
 https://github.com/mitaku/andon
 https://github.com/mizorewww/laya-mlx
+https://github.com/nyosegawa/irodori-cpu
 https://github.com/openai/mcpfs
 https://github.com/thisisme6598/gemini_files/
 https://gmo-cybersecurity.com/blog/20261019/
@@ -395,6 +401,7 @@ https://japan.cnet.com/article/35255575/
 https://japan.cnet.com/article/35255649/
 https://japan.cnet.com/article/35256015/
 https://japan.cnet.com/article/35256058/
+https://japan.cnet.com/article/35256282/
 https://japan.zdnet.com/article/35252229/
 https://japan.zdnet.com/article/35252683/
 https://japan.zdnet.com/article/35255606/
@@ -407,6 +414,7 @@ https://joisino.hatenablog.com/entry/filler
 https://joisino.hatenablog.com/entry/kasu
 https://joisino.hatenablog.com/entry/searchrecbook
 https://jpcertcc.github.io/ir_report_checklist/
+https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html
 https://k-tai.watch.impress.co.jp/docs/news/2148168.html
 https://k-tai.watch.impress.co.jp/docs/news/2156449.html
 https://kaminashi-developer.hatenablog.jp/entry/2026/09/07/ai-era-engineer-interviews
@@ -960,7 +968,14 @@ https://news.ycombinator.com/item?id=50863065
 https://news.ycombinator.com/item?id=50864336
 https://news.ycombinator.com/item?id=50867581
 https://news.ycombinator.com/item?id=50867684
+https://news.ycombinator.com/item?id=50869724
 https://news.ycombinator.com/item?id=50869920
+https://news.ycombinator.com/item?id=50870018
+https://news.ycombinator.com/item?id=50871407
+https://news.ycombinator.com/item?id=50873078
+https://news.ycombinator.com/item?id=50876782
+https://news.ycombinator.com/item?id=50879674
+https://news.ycombinator.com/item?id=50879862
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsdig.tbs.co.jp/articles/-/3150776
@@ -976,8 +991,10 @@ https://note.com/aatoku/n/n129df4db50ba
 https://note.com/arclamp/n/n54226311ddcc
 https://note.com/assuredjp/n/n6ec5f6544e0c
 https://note.com/at_sushi_at/n/n2e6ea3453e37
+https://note.com/clever_toucan166/n/nabf0bf954881
 https://note.com/guiltyjake/n/n44ef90bc0d8b
 https://note.com/hiromu0228/n/n5a8035a86245
+https://note.com/katobungen/n/nece0bd45bee5
 https://note.com/kirik/n/n8e7920167c3f
 https://note.com/kiyo_shin/n/n65182286adea
 https://note.com/npaka/n/n1d86b2196515
@@ -1064,6 +1081,7 @@ https://ptyhard.co.jp/blog/2026/10/code-review
 https://pwn.ai/blog/firecracker-escape
 https://pwn.ai/upload2shell
 https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8
+https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b
 https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299
 https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a
 https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406
@@ -1266,6 +1284,7 @@ https://tech.stmn.co.jp/entry/2026/10/09/121328
 https://tech.stmn.co.jp/entry/2026/12/08/134158
 https://tech.timee.co.jp/entry/2026/11/05/101407
 https://tech.timee.co.jp/entry/2026/11/09/120755
+https://tech.timee.co.jp/entry/2026/12/12/100000
 https://tech.uzabase.com/entry/2026/12/10/134619
 https://techblog.ap-com.co.jp/entry/2026/09/17/103525
 https://techblog.kayac.com/intro-zaproom
@@ -1298,6 +1317,8 @@ https://togetter.com/li/2774063
 https://togetter.com/li/2778513
 https://togetter.com/li/2778857
 https://togetter.com/li/2779472
+https://togetter.com/li/2782731
+https://togetter.com/li/2782845
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1547,6 +1568,8 @@ https://www.publickey1.jp/blog/26/claude_codeagentsmdclaudemd.html
 https://www.publickey1.jp/blog/26/denocloudflaredenocloudflare_workersdurable_objects.html
 https://www.publickey1.jp/blog/26/duckdbducklabsawsduckdbmit.html
 https://www.publickey1.jp/blog/26/google_antigravityaiai.html
+https://www.publickey1.jp/blog/26/grafana_labsaiai.html
+https://www.publickey1.jp/blog/26/hashicorp_1.html
 https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html
 https://www.publickey1.jp/blog/26/jetbrainsmacjunie_localclaude_sonnet_45rtx5909.html
 https://www.publickey1.jp/blog/26/jquery_41queryselectoralljquery_3xjquery_38.html
@@ -1737,6 +1760,7 @@ https://zenn.dev/karamage/articles/b43b54961559ea
 https://zenn.dev/kas_blog/articles/20260826-apache-license-2-ai-compliance
 https://zenn.dev/kas_blog/articles/20260828-codex-subagents-parallel-work
 https://zenn.dev/kas_blog/articles/20260831-vlm-quantization-best-practices
+https://zenn.dev/kauche/articles/8bf74bb1e73085
 https://zenn.dev/kauche/articles/f3736c660aab77
 https://zenn.dev/kazuki_izutani/articles/1709552ca099f1
 https://zenn.dev/kiyoponkun/articles/fc1a622fb5c960
@@ -1753,6 +1777,7 @@ https://zenn.dev/koukyosyumei/articles/c12422d128b9c6
 https://zenn.dev/kurosaki_ren/articles/typescript-7-vs-6-type-check-speed
 https://zenn.dev/kusuke/articles/98e178e6824cac
 https://zenn.dev/lambda_funtaro/articles/493c7143876ad8
+https://zenn.dev/layerx/articles/65b4828efcaee2
 https://zenn.dev/luvtechno/articles/isucon2026-competition-day
 https://zenn.dev/mana_mrl/articles/f1e503f153fb66
 https://zenn.dev/maronsan/articles/nenpi-residency-cost
@@ -1775,7 +1800,9 @@ https://zenn.dev/mkj/articles/deaf2850ac7e69
 https://zenn.dev/mocchi_agent/articles/ceab2005012245
 https://zenn.dev/monyyy/articles/3c55e83a596ccb
 https://zenn.dev/moonlights0228/articles/c92cef1c37dc7c
+https://zenn.dev/moshjp/articles/42dab8d7d0a429
 https://zenn.dev/muit_techblog/articles/6ea28887c79457
+https://zenn.dev/myshmeh/articles/dbt-evals-overview
 https://zenn.dev/ncdc/articles/7199d618ad4c87
 https://zenn.dev/ncdc/articles/dcec80b0c067b0
 https://zenn.dev/nexta_/articles/42a828ca2b8a02
@@ -1819,6 +1846,7 @@ https://zenn.dev/socialplus/articles/f5d9e28470eb99
 https://zenn.dev/sompojapan_dx/articles/846c6038fee45d
 https://zenn.dev/sugawara_ai/articles/ai-news-20261126
 https://zenn.dev/sunsun_eng/articles/api-key-leak-routes-env-scan
+https://zenn.dev/syoshida07/articles/07a785c2973c40
 https://zenn.dev/t_azk/articles/judge-by-exit-code-not-by-llm
 https://zenn.dev/t_shamoji/articles/28f0bc6915dd27
 https://zenn.dev/t_tokunaga/articles/2026-10-20-ai-support-accountability
