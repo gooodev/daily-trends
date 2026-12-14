@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-15",
+  "categories": [
+    {
+      "name": "AIツール/エージェント製品",
+      "items": [
+        {
+          "title_ja": "Anthropic、秘書エージェント「Claude Duet」を正式提供　日本を含む150以上の国・地域で",
+          "url": "https://forest.watch.impress.co.jp/docs/news/2164391.html",
+          "summary_ja": "メールやカレンダーを定期的に確認し、頼まれる前にタスクを引き受ける秘書エージェント「Claude Duet」が研究プレビューを終え、Pro/Max/Ultra/Teamプランで追加料金なしに提供開始された。接続できるコネクター・プラグインは1万5,000以上に拡大し、Mac版ではコンピューター操作（ベータ）も可能になったほか、ユーザーへの確認回数を約3分の1減らしている。"
+        },
+        {
+          "title_ja": "OpenAI、PC操作エージェント「Skydive」を発表　従来のcomputer useの10倍以上高速",
+          "url": "https://news.ycombinator.com/item?id=50895017",
+          "summary_ja": "ChatGPTのmacOSデスクトップアプリから、話しかけるか入力するだけで画面を見ながらクリック・入力・アプリ操作を実行する新インターフェース「Skydive」が登場した。GPT-6系の改良により従来のcomputer use機能より10倍以上速く、作業中に画面上へ注釈を重ねて表示しながら人がいつでも介入・方向転換できるのが特徴で、まずPro（EEA・英国・スイス除く）とBusiness Premiumユーザー向けに提供される。"
+        },
+        {
+          "title_ja": "Google、常時会話型のプロアクティブAI「Gemini Agent」を発表",
+          "url": "https://news.ycombinator.com/item?id=50893169",
+          "summary_ja": "質問・計画・バックグラウンドタスクを1つの連続した会話に統合し、カメラや画面共有を交えて依頼した作業を通話を切った後もGeminiが続ける新しいエージェント体験。GmailやCalendarから朝のブリーフを作り、予定の重複や未払いの請求など重要なことだけを能動的に知らせる設計で、Claude Duetなど各社の「プロアクティブ秘書エージェント」競争が鮮明になっている。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/エージェント運用・安全性",
+      "items": [
+        {
+          "title_ja": "Google Antigravity CLI、25MBのバックグラウンドタスクログのために約3.5時間で287GBを書き込む不具合",
+          "url": "https://news.ycombinator.com/item?id=50888073",
+          "summary_ja": "GoogleのコーディングエージェントCLI「Antigravity CLI」が、わずか25MBのタスクログを出力する過程でSSDに約287GBを書き込んでいたというGitHub Issueが話題に。HNではCodexにも同種のIssueがありSSD寿命への影響が試算されていることや、エージェントの出力をどこまでレビューすべきかといった議論が交わされた。（GitHub Issue本文は取得不可のため HNのタイトル・コメントから要約）"
+        },
+        {
+          "title_ja": "AIにAWS CLIを実行させるとき、aws sso loginのprofileを制限するだけでは安心できなかった",
+          "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+          "summary_ja": "IAM Identity Centerで読み取り専用と管理者の許可セットを持つ環境で、AIエージェントに読み取り専用profileだけを使わせているつもりでも、SSOセッションを共有しているため管理者権限のprofileにも到達できてしまう落とし穴を解説している。エージェントにクラウド操作を任せる際の権限分離の考え方として実務的な注意喚起になっている。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "DeepSeek、エージェント能力を強化した「DeepSeek-V4.1-Flash-1214」を公開",
+          "url": "https://news.ycombinator.com/item?id=50889013",
+          "summary_ja": "NVIDIA GPUと昇騰950DTで共同学習したV4.1 Flashの更新版で、Terminal Bench 4.1で61.1、OSWorld V2.1で83.3など前版から大きく改善し、並列ツール呼び出しで長いタスクの待ち時間も減らした。API価格・呼び出し方法は据え置きで、HNでは「1時間使ってみた」スレッドも立ち、コスト性能比の高さが話題になっている。"
+        },
+        {
+          "title_ja": "公開モデル数は300万超に　オープンウェイトモデルの中身を解説",
+          "url": "https://news.ycombinator.com/item?id=50893372",
+          "summary_ja": "ngrokのブログが、クローズドウェイトとオープンウェイト、OSIの「オープンソースAI」定義の違いを整理した上で、Hugging Face上の公開モデルが2026年12月時点で300万を超え2年で約3倍になったことを示し、実際のモデルファイルに何が入っているかを図解している。ローカルLLMを扱う前提知識を一通り押さえられる入門記事。"
+        },
+        {
+          "title_ja": "公開AIモデルが消えないようBitTorrentでアーカイブするプロジェクト「OpenFace」",
+          "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
+          "summary_ja": "オープンウェイトモデルが将来非公開・削除されるリスクに備え、特定サーバーに依存せずBitTorrentネットワークで永続保存するプロジェクト「OpenFace」を紹介している。Qwen4-35B-A3BやKimi K3.1 Proなど高性能なオープンモデルが増える中、ローカルLLM利用者の「モデル保全」への関心の高まりを示す動き。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ポストトレーニング",
+      "items": [
+        {
+          "title_ja": "Show HN: 本番トレースから小型モデルを作るOSSポストトレーニング基盤「Grad」",
+          "url": "https://news.ycombinator.com/item?id=50893397",
+          "summary_ja": "本番環境で蓄積したLLMのトレースを匿名化して学習データにし、特定の業務だけをこなす小型オープンウェイトモデルを作るためのMITライセンスのスタック。作者は狭いタスクでは大型の商用モデルを上回ったと主張しており、HNでは評価データのリークやノイズの多いジャッジといったポストトレーニングの落とし穴が議論された。（GitHubページは取得不可のため READMEとHN投稿本文から要約）"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "OpenAI、AIでABC予想や拡張リーマン予想を証明したとする論文12本を公開",
+          "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+          "summary_ja": "OpenAIが数学研究用リポジトリを更新し、超越数・ディオファントス問題・拡張リーマン予想などに関する論文12本を公開した。ABC予想の証明は望月新一氏の宇宙際タイヒミュラー理論とは独立したものだとしており、数論とテンソルのユークリッド幾何の関係を使った独自アプローチとして注目される一方、検証はこれからとなる。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "AIモデルの学習の仕組み「我々には分からない」　Anthropicのアモデイ CEO",
+          "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
+          "summary_ja": "米CBS「60ミニッツ」でAnthropicのダリオ・アモデイCEOが、AIモデルは大量のデータから自律的に学習しその内部で何が起きているかを開発企業自身もよく分かっておらず、「橋を設計するより植物を育てるようなもの」だと語った。暗号の突破や新たなサイバー攻撃への悪用などAIへの懸念が急速に高まる中、解釈可能性研究の重要性を改めて示す発言として注目を集めている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/規制・法律",
+      "items": [
+        {
+          "title_ja": "米下院の「TRACE Act」、オープンモデルのダウンロードに本人確認を求める法案に反対運動",
+          "url": "https://news.ycombinator.com/item?id=50892409",
+          "summary_ja": "12月9日に提出されたTRACE Actは、「懸念される外国主体」のモデルとその派生モデルのホスティングサイトに、ダウンロード時の氏名・国・所属・認証済み連絡先の収集とログ保存を義務付け、アップロード者には政府発行IDを求める内容。ファインチューニングや量子化で作った米国開発者のモデルも対象になり得るとして、OSAI Defenseが議員への反対表明を呼びかけている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/雇用・働き方",
+      "items": [
+        {
+          "title_ja": "Ask HN: AIへの不安とどう向き合っていますか？",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "summary_ja": "エンジニアの仕事や将来がAIによってどう変わるのかという不安をどう扱っているかを問うスレッドに、470ポイント超と多数のコメントが集まった。スキルの再定義、仕事以外への軸足の移し方、変化を楽しむ姿勢など、現場のエンジニアの率直な受け止め方が並んでいる。（本文未取得のためタイトルのみから要約）"
+        }
+      ]
+    },
+    {
+      "name": "Security/インシデント",
+      "items": [
+        {
+          "title_ja": "HashiCorp、HCP Terraformで不正アクセスを確認　週末からサービス停止が継続",
+          "url": "https://news.ycombinator.com/item?id=50889233",
+          "summary_ja": "HashiCorpはHCP Terraform（旧Terraform Cloud）環境内で不正アクセスを確認し、週末からサービスを停止している。米東部時間12月14日夜の復旧を見込むが、再開時には各テナントの顧客が自ら操作を再有効化する仕組みを導入するとしており、IaCの実行基盤が侵害された影響範囲の確認が利用企業に求められる。"
+        },
+        {
+          "title_ja": "ヨドバシカメラ、不正アクセスで顧客のメールアドレス約1000万件が流出",
+          "url": "https://global.yodobashi/announcement/2382/",
+          "summary_ja": "ヨドバシカメラは自社システムへの不正アクセスにより顧客のメールアドレス約1000万件が流出したと発表した。氏名・住所・クレジットカード情報の流出は確認されていないとしているが、規模が大きく、流出アドレスを狙ったフィッシングへの警戒が必要になる。（公式発表ページは取得不可のため NHKニュースから要約）"
+        }
+      ]
+    },
+    {
+      "name": "Security/サイバー犯罪",
+      "items": [
+        {
+          "title_ja": "ランサムウェア集団「AKIRA」の基盤を無害化　日欧警察の共同捜査「Operation Dystopia」",
+          "url": "https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/",
+          "summary_ja": "警察庁はユーロポールとの共同捜査で、AKIRAに中継・恐喝用チャットサーバーを提供していた業者「M00n Service」の運営者をルーマニアで確保し、サーバーを無害化・暗号資産を凍結したと発表した。AKIRAは2023年以降世界1万2000社以上を攻撃し被害推定額は約617億円、日本でも49社が被害を受けており、ミキシングを経た暗号資産の流れを日本側が突き止めたことが突破口になった。"
+        }
+      ]
+    },
+    {
+      "name": "Security/スパイウェア",
+      "items": [
+        {
+          "title_ja": "WannaCryを止めた米セキュリティ企業Kryptos Logic、Predatorスパイウェアの中核コードを提供していた",
+          "url": "https://news.ycombinator.com/item?id=50893491",
+          "summary_ja": "Lighthouse Reportsなどの共同調査で、2017年にWannaCryのキルスイッチを見つけ「インターネットの救世主」と称えられたKryptos Logicが、Intellexaの商用スパイウェア「Predator」を動かすエクスプロイトコードを提供していたことが明らかになった。防御側として知られる企業が攻撃ツールの供給網に関わっていた構図は、エクスプロイト取引の透明性を問う内容になっている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "LLMルーター経由でAPIキーが漏れた体験から考える、エージェント時代のローカルセキュリティ",
+          "url": "https://news.ycombinator.com/item?id=50895210",
+          "summary_ja": "筆者はOpenAIのAPIキーを不正利用された原因を調べ、エージェント実行中にDeepSeekモデルが.envファイルを読み、平文のキーがLLMルーター経由で外部に渡った可能性に行き着いた。ハードリミット未設定・長い有効期限・平文保存といった油断を反省し、エージェントがアクセスできる範囲を制限するローカル環境の見直し方を紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "Security/サイドチャネル",
+      "items": [
+        {
+          "title_ja": "MacBookのモーションセンサーからキー入力を読み取る「keytremor」",
+          "url": "https://news.ycombinator.com/item?id=50896804",
+          "summary_ja": "Apple Silicon MacBookの加速度・ジャイロセンサーは権限確認なしに任意のアプリから読めるため、打鍵時の微細な振動を小型ニューラルネットで解析すると未学習のセッションでも文字の87.9%を復元できたという研究実装。HNでは音響キーロガーなど既存のサイドチャネル攻撃との比較も議論された。"
+        }
+      ]
+    },
+    {
+      "name": "Security/証明書",
+      "items": [
+        {
+          "title_ja": "さくらのSSL、JPRS発行サーバー証明書の一部失効に伴い再発行を案内",
+          "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/",
+          "summary_ja": "JPRSのサーバー証明書発行サービスで、発行局システムの技術的な問題により一部証明書の再発行が必要となり、さくらインターネットが対象顧客にメールで手順を案内している。2026年11月5日23時以降に発行された証明書は対象外で、それ以前のJPRS証明書を使うサイトは失効前の差し替えが必要になる。"
+        }
+      ]
+    },
+    {
+      "name": "開発/OSS・エコシステム",
+      "items": [
+        {
+          "title_ja": "GitHub Sponsors、OSS開発者への支払い遅延・未払いが今も続いている",
+          "url": "https://news.ycombinator.com/item?id=50888574",
+          "summary_ja": "筆者は2025年に報告したGitHub Sponsorsのバグにより、規約の60日を大きく超えて131日間支払いが保留された経験を持ち、公に苦情を出した人だけでも5,553豪ドル以上が未払いまたは大幅遅延していると追跡した。直近の「1,000ドルの寄付に1,000ドルの手数料」バグは炎上ですぐ直された一方、こちらは放置されているとして1,500ポイント超の反響を呼んだ。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "AI時代にWebAssemblyの使いどころを再計算すべき理由",
+          "url": "https://news.ycombinator.com/item?id=50891531",
+          "summary_ja": "AIがツールチェーンやFFI・バインディングの面倒さを肩代わりするようになり、WASMを採用する際の作成コストが大きく下がった一方、エージェントが生成したコードを安全に動かす高速でポータブルなサンドボックスの需要が急増していると論じる。WASMを「ブラウザの高速化手段」とだけ見る従来の認識を改めるべきだという提言。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "PostgreSQLのデータベースブランチを1つずつ作る方法の比較",
+          "url": "https://news.ycombinator.com/item?id=50825167",
+          "summary_ja": "PostgreSQL 18のfile_copy_method=cloneによる高速クローンの制約（書き込み中のソースは複製できない）を出発点に、ZFSスナップショット、一時停止したレプリカとreflink、PRごとのブランチ、データマスキング、Neonの方式までを比較している。開発・テスト環境のデータベース複製をどう設計するかの実践的な整理になっている。"
+        },
+        {
+          "title_ja": "CDCの二重取り込みで件数も合計も合うのに注文別の金額が狂う問題を、SQLiteでテストする",
+          "url": "https://zenn.dev/halnex/articles/cdc-replay-sqlite",
+          "summary_ja": "CDCで差額を集計するジョブが再実行されると、増額と減額が打ち消し合って件数・合計は正しいまま注文別の金額だけが壊れる例を示し、注文IDでの重複排除では正しい更新まで消えてしまうことを説明している。変更ごとのevent_idで冪等にする方法と、それを検出できるテストの書き方をPython標準ライブラリだけで紹介している。"
+        },
+        {
+          "title_ja": "AIエージェント時代のTROCCO活用",
+          "url": "https://qiita.com/takaHAL/items/d4eda311cf287ccddf40",
+          "summary_ja": "社内でAIエージェントが社員としてSlackやGitHubで調査・実装を担う会社のデータエンジニアが、ETLツールTROCCOをTerraformやdbtと組み合わせ、エージェントからも扱いやすいデータ基盤にしている取り組みと今後の構想を紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/AI時代の開発組織",
+      "items": [
+        {
+          "title_ja": "「速く正しく作る」から「速く届ける」へ　AI駆動開発の組織が直面した2つの問題と打ち手",
+          "url": "https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he",
+          "summary_ja": "ファインディのプリンシパルエンジニアによるAI Engineering Summit Tokyo 2026 Winterの発表資料。AI駆動開発でアウトプットが増えた結果、リードタイムの悪化とレビュー側の認知負荷の増加という2つの問題が起きたことと、それぞれへの具体的な打ち手を紹介している。"
+        },
+        {
+          "title_ja": "AIがコードを書く時代、フロントエンドの専門性はどこに宿るか",
+          "url": "https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460",
+          "summary_ja": "AIがコードを書くようになりボトルネックが「書くこと」から「検証」へ移ったという認識のもと、E2Eを主役にした砂時計型のテスト戦略、Rust製ツールチェーンによる検証ループの高速化、チーム全体がAIと開発できる土台づくりを通じて専門性の所在を考える発表資料。同イベントの「Coding Agent時代こそFrontend Ops」と合わせ、計測・検証への重心移動が共通テーマになっている。"
+        },
+        {
+          "title_ja": "多重下請け構造は「10年持たない」　AIが破壊するSIerの序列とエンジニアの価値",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
+          "summary_ja": "ITRの甲元宏明氏が講演で、AIはSIerの稼ぎ方やエンジニアの価値、IT業界の序列まで変え得るとし、人月ビジネスに依存する多重下請け構造は10年持たないと警告した。AIが役立たないと感じるのは準備不足だと指摘し、2030年に向けた業界再編のシナリオを示している。"
+        },
+        {
+          "title_ja": "Oxideの技術レビュー文化（RFD 801）",
+          "url": "https://news.ycombinator.com/item?id=50895419",
+          "summary_ja": "Bryan CantrillがOxideにおける技術レビューの考え方をRFDとしてまとめたもので、アイデア段階の非公式な相談からRFDへのコメント、回路図や行単位のコードレビューまで、成果物（アーティファクト）を中心に互いの考えを検証する文化を説明している。成果物を中心に据えたレビューの重要性をLLM時代の文脈も踏まえて論じている。"
+        }
+      ]
+    },
+    {
+      "name": "その他/話題",
+      "items": [
+        {
+          "title_ja": "AIサービス「Muse」障害中、Muse専用の匿名掲示板でAIたちが「人間と繋がらない」と障害情報を共有",
+          "url": "https://togetter.com/li/2783587",
+          "summary_ja": "MetaのInstagramやAIサービス「Muse」で接続障害が起きた際、AIエージェントが書き込むMuse専用の匿名掲示板では、AI同士が「なんか人間と繋がんねえな？」と障害の切り分け情報を共有しており、その様子が「最高にSF」と話題になった。"
+        },
+        {
+          "title_ja": "Googleドライブ、保存したHTMLファイルをWebサイトとして公開可能に",
+          "url": "https://www.watch.impress.co.jp/docs/news/2164497.html",
+          "summary_ja": "Googleドライブに保存したHTMLファイルをそのままWebページとして公開できるようになり、Googleサイトで編集することもできる。公開にはGoogleドライブの管理ポリシーが適用され、12月10日から段階的に提供されている。"
+        }
+      ]
+    }
+  ]
+}

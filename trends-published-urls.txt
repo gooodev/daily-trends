@@ -32,6 +32,7 @@ https://atmarkit.itmedia.co.jp/ait/articles/2609/24/news032.html
 https://atmarkit.itmedia.co.jp/ait/articles/2611/08/news001.html
 https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news013.html
 https://atmarkit.itmedia.co.jp/ait/articles/2611/24/news015.html
+https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html
 https://automaton-media.com/articles/newsjp/20261026-475703/
 https://automaton-media.com/articles/newsjp/20261116-479523/
 https://automaton-media.com/articles/newsjp/20261118-479880/
@@ -195,6 +196,7 @@ https://forest.watch.impress.co.jp/docs/news/2158040.html
 https://forest.watch.impress.co.jp/docs/news/2160294.html
 https://forest.watch.impress.co.jp/docs/news/2161046.html
 https://forest.watch.impress.co.jp/docs/news/2161830.html
+https://forest.watch.impress.co.jp/docs/news/2164391.html
 https://forest.watch.impress.co.jp/docs/review/localai/2137694.html
 https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html
 https://forest.watch.impress.co.jp/docs/serial/yajiuma/2158241.html
@@ -301,6 +303,8 @@ https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/
 https://gigazine.net/news/20261210-mazda-openai-automotive-design/
 https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/
 https://gigazine.net/news/20261212firefox-on-ios/
+https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/
+https://gigazine.net/news/20261214-openface-archive-ai/
 https://giginet.hateblo.jp/entry/2026/09/22/114642
 https://gihyo.jp/article/2026/10/ai-security-defense
 https://gihyo.jp/article/2026/10/anatomy
@@ -323,6 +327,7 @@ https://github.com/mizorewww/laya-mlx
 https://github.com/nyosegawa/irodori-cpu
 https://github.com/openai/mcpfs
 https://github.com/thisisme6598/gemini_files/
+https://global.yodobashi/announcement/2382/
 https://gmo-cybersecurity.com/blog/20261019/
 https://go.dev/blog/http-connection-reuse
 https://go.dev/blog/jsonv2
@@ -939,6 +944,7 @@ https://news.ycombinator.com/item?id=50814270
 https://news.ycombinator.com/item?id=50818064
 https://news.ycombinator.com/item?id=50818663
 https://news.ycombinator.com/item?id=50823377
+https://news.ycombinator.com/item?id=50825167
 https://news.ycombinator.com/item?id=50826306
 https://news.ycombinator.com/item?id=50826435
 https://news.ycombinator.com/item?id=50826766
@@ -976,6 +982,21 @@ https://news.ycombinator.com/item?id=50873078
 https://news.ycombinator.com/item?id=50876782
 https://news.ycombinator.com/item?id=50879674
 https://news.ycombinator.com/item?id=50879862
+https://news.ycombinator.com/item?id=50888073
+https://news.ycombinator.com/item?id=50888574
+https://news.ycombinator.com/item?id=50889013
+https://news.ycombinator.com/item?id=50889233
+https://news.ycombinator.com/item?id=50890747
+https://news.ycombinator.com/item?id=50891531
+https://news.ycombinator.com/item?id=50892409
+https://news.ycombinator.com/item?id=50893169
+https://news.ycombinator.com/item?id=50893372
+https://news.ycombinator.com/item?id=50893397
+https://news.ycombinator.com/item?id=50893491
+https://news.ycombinator.com/item?id=50895017
+https://news.ycombinator.com/item?id=50895210
+https://news.ycombinator.com/item?id=50895419
+https://news.ycombinator.com/item?id=50896804
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsdig.tbs.co.jp/articles/-/3150776
@@ -1130,6 +1151,7 @@ https://qiita.com/songchong/items/f80fad42b5a134fa3c14
 https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090
 https://qiita.com/superdora-cloud/items/8cad27487cd0e67d088c
 https://qiita.com/suwa_nobu/items/bc2e80a8c1d61b0b2cfe
+https://qiita.com/takaHAL/items/d4eda311cf287ccddf40
 https://qiita.com/take-yoda/items/e5d9ce6618523af1ffc5
 https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a
 https://qiita.com/teppei19980914/items/205353ed847956c45dd2
@@ -1174,6 +1196,7 @@ https://speakerdeck.com/22mi/how-to-design-self-improvement-for-ai-agents
 https://speakerdeck.com/akiratom/ai-kudou-kaihatsu-ha-doko-made-kita-no-ka-no-saishin-jittai-chousa-de-yomitoku-genzaichi-devin-con-tokyo
 https://speakerdeck.com/anizozina/akitekucha-kanfarensu-2026-atomawashi-dekiru-sekkei-maedaoshi-subeki-sekkei
 https://speakerdeck.com/azukiazusa1/slide-ca142a4a-9ec4-4750-91c1-07892c44a423
+https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460
 https://speakerdeck.com/azukiazusa1/slide-efc59f7e-336f-4e6c-8919-27211ebc3d07
 https://speakerdeck.com/bengo4com/20261122-jsconfjp2026-coverage-100
 https://speakerdeck.com/colorful12/gyoumu-jikangai-mo-ai-ni-hatarai-te-morau-hanashi
@@ -1207,6 +1230,7 @@ https://speakerdeck.com/pei0804/data-engineering-for-ai-ready-business
 https://speakerdeck.com/pospome/ai-jidai-ni-motomerareru-yuushuuna-techlead-no-furumai-2
 https://speakerdeck.com/riyaamemiya/slides-export-013b776f-8661-4e92-bac0-1ac4285999f9
 https://speakerdeck.com/snoozer05/decision-readiness-revisited
+https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he
 https://speakerdeck.com/sue445/terraform-0-to-100
 https://speakerdeck.com/takateeen_knj/20261110-claude-deepdive
 https://speakerdeck.com/teru0x1/slack-ue-de-infura-o-toraburu-shuto-suru-agentic-platform-engineering-no-daiippo
@@ -1319,6 +1343,7 @@ https://togetter.com/li/2778857
 https://togetter.com/li/2779472
 https://togetter.com/li/2782731
 https://togetter.com/li/2782845
+https://togetter.com/li/2783587
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1373,6 +1398,7 @@ https://www.anthropic.com/research/working-with-ai
 https://www.anthropic.com/threat-intelligence-report-september-2026
 https://www.asahi.com/articles/ASVCN30WCVCNULFA01NM.html
 https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html
+https://www.bbc.com/japanese/articles/c61wrx904q3lo
 https://www.bbc.com/japanese/articles/ckn80d845l31o
 https://www.ben54.jp/news/3850
 https://www.ben54.jp/news/3852
@@ -1623,9 +1649,11 @@ https://www.ricursive.com/ripple
 https://www.ruby.or.jp/ja/news/20261125
 https://www.ryuzee.com/contents/blog/14628
 https://www.ryuzee.com/contents/blog/14629
+https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/
 https://www.sankei.com/article/20260827-HJO7DKCWRNMB7MSDJCOSEMK4PY/
 https://www.sankei.com/article/20260909-YXTSWA7BWZA6VI3SCMGOQ3YMSM/
 https://www.sankei.com/article/20261126-SZTQ2RJW5ZKU3GJ4GQKJAORUPE/
+https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/
 https://www.sbbit.jp/article/cont1/186092
 https://www.sbbit.jp/article/cont1/186613
 https://www.sbbit.jp/article/cont1/186696
@@ -1660,6 +1688,7 @@ https://www.watch.impress.co.jp/docs/news/2158698.html
 https://www.watch.impress.co.jp/docs/news/2160456.html
 https://www.watch.impress.co.jp/docs/news/2160492.html
 https://www.watch.impress.co.jp/docs/news/2164081.html
+https://www.watch.impress.co.jp/docs/news/2164497.html
 https://www.watch.impress.co.jp/docs/topic/2158618.html
 https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
 https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn
@@ -1724,11 +1753,13 @@ https://zenn.dev/finatext/articles/dbt-snowflake-and-tag
 https://zenn.dev/folkbench/articles/c90bdf45161bf2
 https://zenn.dev/gamella/articles/4b5cdb7db100fc
 https://zenn.dev/gangy/articles/04597efe1b64c5
+https://zenn.dev/genda_jp/articles/62d965b8a9fc1c
 https://zenn.dev/gitmame00/articles/a8f5f300d4ea86
 https://zenn.dev/gixo/articles/engineer-learning-three-layers
 https://zenn.dev/glaciermelt/articles/prisma-postgres-rls-interactive-transaction
 https://zenn.dev/goat_eat_any/articles/claude-code-cloud-sessions
 https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1
+https://zenn.dev/halnex/articles/cdc-replay-sqlite
 https://zenn.dev/hampen2929/books/ai-dev-team-guide
 https://zenn.dev/hampen2929/books/claude-code-production-guide
 https://zenn.dev/helloyuki/articles/e1e312796f35ed
