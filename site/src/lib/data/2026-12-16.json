@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-16",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "ループエンジニアリングの原則",
+          "url": "https://news.ycombinator.com/item?id=50903585",
+          "summary_ja": "AI が自律的に作業・評価・修正を繰り返す「ループ」を設計するための原則集で、測定可能な目標と一定の後退を許容する仕組みを前提に、バックプレッシャー・出力ごとの単一オーナー・ハーネスをリポジトリに置くこと・コードを削れるループを持つことなどを挙げています。HN では社内で Software Factory を構築している人の実践談や、最新モデルではこうした作り込み自体が不要になりつつあるという声も出ていました。"
+        },
+        {
+          "title_ja": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜",
+          "url": "https://tech.iimon.co.jp/entry/2026/12/14/",
+          "summary_ja": "Issue をもとに AI エージェントが実装するチームで、mypy の段階導入や ruff ルール追加、抑制コメントの制限、pre-push での CI 同等チェックなど静的解析を厳格化した取り組みの紹介です。人間のレビューで見落としがちな問題が見つかり AI がその場で直せるようになったとし、将来的には機械チェックだけでマージできる状態を目指しています。"
+        },
+        {
+          "title_ja": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+          "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+          "summary_ja": "誰もいない週末に、Renovate の脆弱性対応 PR で force-push が繰り返され、Vertex AI を呼ぶ CI テストが約 25 時間で 1,586 回実行されて約 15 万円が課金された事例です。LLM を呼ぶテストを CI に組み込む際のコスト暴走リスクと、その原因調査・再発防止策がまとめられています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
+          "url": "https://developers.gmo.jp/technology/88354/",
+          "summary_ja": "Claude Code で 4 つのモデルに同じお題を解かせ、作業の進め方とトークンの使い方を比較した検証記事です。Opus/Sonnet 5.5 世代で単価だけでなく 1 タスクあたりのトークン消費が減った理由を、ツール呼び出しや探索の仕方の違いから読み解いています。"
+        },
+        {
+          "title_ja": "Sakana AI、エージェントハーネス「Sakana Code」をオープンソースで公開",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+          "summary_ja": "Sakana AI が自社モデル「Sakana Fugu」に最適化したコーディングエージェント「Sakana Code」を発表し、コアエンジンと CLI を Apache 2.0 で GitHub に公開しました。標準モデルの Fugu Max v2 は 100 万トークンあたり入力 1 ドル・出力 4.5 ドルで、先着 5000 アカウントに 10 ドル分のクレジットを提供します。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "「DeepSeek-V4.1-Flash-1214」がオープンウェイトで無償公開",
+          "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+          "summary_ja": "DeepSeek が V4.1-Flash の更新版「1214」をオープンウェイトで公開しました。DeepSWE v1.1 や Terminal-Bench 4.1 などのエージェント系ベンチマークで前バージョンから大きくスコアを伸ばし、GPT-6.2 Sol や Claude Opus 5.5 と競う性能とされています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開",
+          "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+          "summary_ja": "東大発ベンチャーの Parakeet が、約 2 億 6200 万パラメーターの軽量な日本語音声認識モデル「Kanaria v1.0」を公開しました。GPU なしの PC でも CPU だけで高速に文字起こしでき、asr-ja-bench の 5 データセットで CER 6.14% と話し言葉に強い精度を示しています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "HarnessKG：LLM のコンテキストエンジニアリングのための進化するハイパーグラフ記憶",
+          "url": "https://news.ycombinator.com/item?id=50906326",
+          "summary_ja": "LLM の外部記憶を知識ハイパーグラフとして持ち、記憶候補を変更・検証データで評価し、性能向上の根拠がある変更だけを採用する進化ループでハーネス自体を最適化する手法の論文です。医療・化学・法律のベンチマークで記憶なしのプロンプトより精度が向上したと報告しており、HN では変化の速いコードベースで記憶が有害になり得る点も議論されていました。"
+        },
+        {
+          "title_ja": "OpenAI がビールの予想を解決したとする論文を公開",
+          "url": "https://news.ycombinator.com/item?id=50902382",
+          "summary_ja": "OpenAI の数学リポジトリに、フェルマーの最終定理を特殊ケースとして含む「ビールの予想」を解決したとするプレプリントが公開されました。HN では、既存のフェルマーの定理の証明より大幅に短い点への驚きや、AI による証明が次々出てくることの科学的な意味を問う議論が交わされています。（本文（PDF）取得不可のため HN コメントから要約）"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/利用動向",
+      "items": [
+        {
+          "title_ja": "State of AI 2026（OpenRouter）",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "summary_ja": "OpenRouter が 3.1 京トークン分の利用データから 2026 年の AI 利用動向をまとめたレポートです。週あたりの処理量は 1 年で 5.4 兆から 250 兆トークンへ急増し、11 月にはエージェント用 API キーがトークンの 79% を占めるなど、人間のチャットからエージェント主体の利用へ移ったことを示しています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "GitLab、各ページにこっそり「AIエージェント向け隠し指示文」 自社CLIを“必須ツール”と記述、無効化もできず",
+          "url": "https://www.techno-edge.net/article/2026/12/15/6017.html",
+          "summary_ja": "GitLab 19.2 以降、Issue などのページに CSS で非表示の「GitLab AI Context」ブロックが埋め込まれ、AI エージェントに README や AGENTS.md に従うことや glab を必須ツールとして使うことを指示していると告発された件の解説です。セルフホスト環境でも無効化する設定がなく、ベンダー自身による間接プロンプトインジェクションではないかと問題視されています。"
+        },
+        {
+          "title_ja": "Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化",
+          "url": "https://japan.cnet.com/article/35256400/",
+          "summary_ja": "Google は 2027 年 2 月 1 日から、ChatGPT や Claude などの外部 AI が API 経由で Gmail や Google ドライブのデータを取得する際、原則として Google が指定する接続方法の利用を義務付けます。Workspace を他社 AI と連携させている企業は、連携方式の見直しが必要になる可能性があります。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/プライバシー",
+      "items": [
+        {
+          "title_ja": "CVS の処方薬アプリが健康情報を基に AI を学習させ広告にも利用",
+          "url": "https://news.ycombinator.com/item?id=50910525",
+          "summary_ja": "米薬局チェーン CVS が処方薬の利用を新アプリ「Health100」に集約する中、そのプライバシーポリシーが健康情報を AI 学習やターゲティング広告に使える内容になっていると問題視された話題です。HN では、同意しなければ使うなという条項の実質的な強制性や、アプリの「必須」度合いについて議論されています。（本文取得不可のため HN コメントから要約）"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/著作権",
+      "items": [
+        {
+          "title_ja": "MetaがAI学習のため本を大量購入し破壊、極秘プロジェクトの実態が訴訟で明らかに",
+          "url": "https://japan.cnet.com/article/35256377/",
+          "summary_ja": "Meta が AI 学習用に紙の本を大量購入し、背を切り落としてスキャンしていたことを訴訟で認めました。フェアユースを根拠に著者・出版社へ使用料を払っておらず、Anthropic や Amazon など他社も同様の手法を採ってきたとされます。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Googleのエンジニアが「AI開発の無謀なペース」を理由に同社を退職",
+          "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
+          "summary_ja": "Google 翻訳チームで 14 年働き、Transformer につながる研究や T5 の評価にも関わったジェフ・クリングナー氏が、AI の安全性への懸念から退職したことを明かしました。開発ペースが安全性の検討を置き去りにしているという内部からの警鐘として注目されています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "トレンドマイクロ、IIS の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報が漏洩",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+          "summary_ja": "12 月 8 日に公表された Microsoft IIS の脆弱性「NemesIIS」が世界規模で悪用される中、トレンドマイクロでも IIS サーバー 1 台からパートナーポータルの氏名・メールアドレス・ログイン用パスワードなどが漏洩しました。5 万台超の資産を特定して防御策を講じたものの防ぎきれなかったとしており、パスワードは全件リセット済みです。"
+        },
+        {
+          "title_ja": "研究者、Apple の無反応を受けて iOS のゼロデイ脆弱性を公開",
+          "url": "https://news.ycombinator.com/item?id=50906571",
+          "summary_ja": "2026 年 7 月に Apple へ報告した iOS の脆弱性が 5 か月間進展せず、修正予定時期も消えたとして、研究者が PoC を GitHub で公開しました。HN では Apple の報告対応の遅さへの批判と、公開日を事前通告しなかった研究者側の進め方への疑問の両方が出ています。（本文取得不可のため HN コメントから要約）"
+        },
+        {
+          "title_ja": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出",
+          "url": "https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html",
+          "summary_ja": "ヨドバシカメラが、外部サービスとの連携システムを標的とした不正アクセスにより、11 月 18 日から 12 月 6 日にかけて顧客のメールアドレス 1043 万 2119 件が持ち出されたと発表しました。氏名・住所・パスワード・クレジットカード情報は含まれないとしていますが、メールニュースの配信を一時停止し、フィッシング詐欺への注意を呼びかけています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/PKI・証明書",
+      "items": [
+        {
+          "title_ja": "セコムトラストシステムズのサーバー証明書の失効についてまとめてみた",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637",
+          "summary_ja": "セコムトラストシステムズが、CA システムの起動時刻をシードにした SHA1PRNG でシリアル番号を生成していたため予測可能だったとして、15 の発行 CA の証明書を 12 月 19 日に失効させる件の経緯と技術的背景をまとめた記事です。秘密鍵の漏えいではないものの、CT ログ解析での発覚から失効対応までの流れや利用者への影響が整理されています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/Webセキュリティ",
+      "items": [
+        {
+          "title_ja": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+          "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+          "summary_ja": "バイブコーディングで作ったアプリが URL の ID 書き換えで他人のデータを返してしまった事例を出発点に、Entra ID や Cognito などのマネージドサービスと DB 側の行レベル制御で認可漏れを防げるかを Azure と AWS で検証した記事です。マネージドサービスでセキュリティは上がるが、誰に何を見せるかという設計の責任は開発者に残ると結論づけています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "Source Phase ImportsでWasmを読み込める環境が整ってきた",
+          "url": "https://zenn.dev/ryuapp/articles/source-phase-imports-2026",
+          "summary_ja": "ランタイムやバンドラーごとにバラバラだった Wasm の読み込み方法を、`import source` でコンパイル済みの WebAssembly.Module を直接受け取る Source Phase Imports で統一できるようになってきた状況を紹介しています。ライブラリ配布時に Base64 埋め込みなどの回避策が不要になる点がメリットです。"
+        },
+        {
+          "title_ja": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+          "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
+          "summary_ja": "Chrome と Edge に、Web サイトや Web アプリを単体アプリとして OS にインストールさせるボタンを設置できる「Web Install API」が実装されました。これまでブラウザ依存だった PWA のインストール手続きが標準化され、アプリストアのような第三者サイトからのインストール起動も可能になります。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "AI-Readyなデータエンジニアリング：dbtのテストで組むハーネス",
+          "url": "https://zenn.dev/finatext/articles/20261206_ai_ready_dbt_harness",
+          "summary_ja": "TDD の考え方をデータエンジニアリングに持ち込み、dbt の Unit Tests で SQL の計算ロジックを固定し、Data Tests で粒度やコード値を YAML に書き出すことで、テストを「AI への仕様伝達」と「品質検証」の両方に使う手法を紹介しています。AGENTS.md や hook・権限制限と組み合わせ、AI が自律的に開発を進められるデータ基盤を目指しています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/OSS運営",
+      "items": [
+        {
+          "title_ja": "LLM 時代の Go へのコントリビューション",
+          "url": "https://news.ycombinator.com/item?id=50905666",
+          "summary_ja": "Go チームが、直近 3 か月で CL 数が前年同期比 2 倍超、カジュアルな貢献が 3 倍に増える一方でマージ率は 30% に半減したとして、LLM 生成コントリビューションへの方針を示しました。LLM 利用は禁止せず、作者がすべての行を説明・擁護できることを求める姿勢で、HN でも現実的な落とし所として支持されています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "Anthropic と OpenAI の SDK で Go バイナリが 75MB 膨らんだ",
+          "url": "https://news.ycombinator.com/item?id=50906767",
+          "summary_ja": "LLM API を少し使うだけの Go プロジェクトのバイナリが 100MB を超え、うち 75MB が Anthropic と OpenAI の SDK 由来だったことと、Go のデッドコード除去が効かなかった理由を解説した記事です。HN では OpenAI の API 担当者が投稿を受けてすぐにバイナリサイズを 20% 削減したとコメントしています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/市場動向",
+      "items": [
+        {
+          "title_ja": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
+          "url": "https://anond.hatelabo.jp/20261215161418",
+          "summary_ja": "2008 年から IT 業界で働くエンジニアが、秋以降に求人・案件が明らかに減り、特に中堅以上の即戦力向けポジションが絞られているとして、リーマンショック前夜に似た空気を感じると綴った匿名日記です。AI だけが原因ではないという見立てとあわせ、500 近いブックマークを集め議論を呼んでいます。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/組織づくり",
+      "items": [
+        {
+          "title_ja": "Software Factoryから考えるAI-Nativeな開発組織のつくり方",
+          "url": "https://speakerdeck.com/yukukotani/software-factory-and-ai-native-org",
+          "summary_ja": "Ubie CTO の小谷氏が、1969 年の日立「ソフトウェア工場」から Dark Factory に至る言葉の系譜を整理した上で、Ubie の Software Factory の全体像と基盤づくりの苦労、Builder と Architect という役割分担や Agent Native な情報流通など AI ネイティブな開発組織像を語った登壇資料です。"
+        },
+        {
+          "title_ja": "AI で前提が変わったので、プロダクトエンジニア指針を作った",
+          "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+          "summary_ja": "コーディングのコストが大きく下がり「エンジニアの仕事とは」「生産性とは」の答えが人によってばらつく中、READYFOR がルールではなく「指針」として、AI との向き合い方や学びの比重、持続可能性などを 6 項目で言語化した経緯と中身を紹介しています。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/採用",
+      "items": [
+        {
+          "title_ja": "「人を採用してしまっていいのか」AI時代、経営者はエンジニアに何を求めるのか【DeNA南場智子】",
+          "url": "https://type.jp/et/feature/32305/",
+          "summary_ja": "DeNA の南場智子氏が、AI への投資は人への投資より成果を見通しやすくなり、スタートアップのシリーズ A までに必要な人数も減ったと語る一方、社内で最も求められているのは依然エンジニアだという、AI 時代の採用をめぐる経営側の迷いを伝える記事です。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/働き方",
+      "items": [
+        {
+          "title_ja": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話",
+          "url": "https://tech.speee.jp/entry/rethink-the-question",
+          "summary_ja": "社内問い合わせ対応の自動化で、AI に要件整理を頼るほど要件が膨らんでいった経験から、似て非なる 2 種類の問い合わせが混在していた実態に気づき、問いそのものを見直すことの重要性を説いた記事です。AI が速く答えを返すほど、問いが正しいかを疑う工程が人間に残ると述べています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "Ask HN：どうすれば自分がバカになっていくのを止められるか",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "summary_ja": "AI で生産性は上がったものの、エージェントの単なる中継役になってログを読み流し何も身についていないと悩むジュニア開発者の質問に、好奇心を保つことや下位レイヤーを学ぶこと、エージェントを学習の入口として使うことなど多くの助言が寄せられています。"
+        },
+        {
+          "title_ja": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+          "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+          "summary_ja": "IP アドレス確認や DNS 伝播確認、機器の EOL・脆弱性情報など、ネットワーク・サーバー運用の日常的な確認作業をまとめた無料ツール集を、テーマ別の 7 サイトとして公開した紹介記事です。"
+        }
+      ]
+    }
+  ]
+}
