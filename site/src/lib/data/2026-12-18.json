@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-18",
+  "categories": [
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "デジタル庁が「AI駆動開発実践ガイドブック」を公表",
+          "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+          "summary_ja": "政府情報システムでAIコーディングエージェントを使うための指針で、機密性に応じたAI入力可否や発注者・受託者の役割分担、AI利用記録、工程別プロンプト例22種やチェックリスト5種までまとめている。民間の開発でも参考にできる文書として公開されている。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "Claude Codeのベストプラクティスを再考する",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+          "summary_ja": "ベストプラクティスの重心がプロンプトからセットアップへ移ったとして、auto mode・deny ルール・サンドボックス・クラウド実行・フックやCIによる検証・Claude による事前PRレビューなど、長時間セッションを安全かつ高品質に回す構成を解説している。"
+        },
+        {
+          "title_ja": "朝起きたら Claude Code が改善 PR を作っている生活を半年続けてみた",
+          "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+          "summary_ja": "平日朝にスキルをルーティン実行し、Issue や Sentry から改善候補選定→PR作成まで任せる運用を半年続けた事例。担当者のいる Issue との衝突やQA待ちの滞留といった失敗を経て、本番での効果測定結果を翌日の候補選びに戻す改善ループを作った経緯を紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」をAWSが公開",
+          "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
+          "summary_ja": "資料があればそれを根拠に、無ければエージェントがアプリを実際に操作して要件とテストシナリオを提案し、Playwright のテストコードまで生成する Agent Skills。人が判断すべき場面でAIを止め、要件とテストの対応をツールで判定する設計でテスト改ざんや抜け漏れを防ぐ。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/オープンモデル",
+      "items": [
+        {
+          "title_ja": "Mistral 5 Nano と Flash が登場",
+          "url": "https://news.ycombinator.com/item?id=50940325",
+          "summary_ja": "NVIDIA と共同開発したオープンウェイトモデルのプレビューで、Nano は95B（アクティブ7B）で単一 Hopper GPU で動作し、Flash は422B（アクティブ24B）で DeepSeek・GLM・Qwen の最新モデルに匹敵するとしている。サイバー防御タスクの性能と悪意あるタスクの拒否率の高さも強調している。"
+        },
+        {
+          "title_ja": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開、最大7.4倍高速化",
+          "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
+          "summary_ja": "オープンウェイトの日本語音声合成モデル Irodori-TTS の v4.1-Small と v5-Small を4ステップ・2ステップに蒸留し、読み誤り率や音質を大きく落とさず生成を高速化した。MIT ライセンスで Hugging Face に公開され、小型デコーダとの組み合わせでは10倍以上速くなる。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "ローカル LLM 入門＆現在地（2026 冬）― 基礎用語から Strata・グラボ高騰・自宅実測まで",
+          "url": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
+          "summary_ja": "Strata 系推論ランタイムの拡大、Sparse MoE や線形 Attention など「脱・素の Transformer」の潮流、最新オープンモデルの知能水準、DDR5・GPU 価格高騰までを体系的に整理した記事。RTX 5080 + 5060 Ti の自宅サーバーでの実測値も載っている。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "Anthropic が「Claude Conjectures」を公開、AIによる生物学の候補発見をカタログ化",
+          "url": "https://news.ycombinator.com/item?id=50938868",
+          "summary_ja": "Claude のエージェント群が公開ゲノムデータから数万件の候補発見を行い、そのうち数百件を根拠付きの「予想」としてオープンカタログ化した。8文字単位で読まれる遺伝暗号などの仮説を含み、検証研究のため最大1億ドルの助成も用意する。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Opus 5.5 のセーフガードが Huawei GPU やローカルモデルの質問で発動するという報告",
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "summary_ja": "Huawei Atlas300i でローカルモデルを動かす方法を尋ねただけで「Frontier AI」関連として旧モデルに切り替えられたという投稿。コメントではセキュリティや ML 研究目的の正当な質問まで拒否・格下げされるとの不満が相次ぎ、過剰なセーフガードの是非が議論になっている。※リンク先本文が無い投稿のため HN スレッドから要約"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "Gemini 規約違反の疑いで Google が GCP プロジェクト全体を停止",
+          "url": "https://news.ycombinator.com/item?id=50938539",
+          "summary_ja": "電話応対の音声エージェントを提供する2人の企業が、理由不明のまま Gemini 規約違反の疑いで Cloud Run や Firestore を含むプロジェクト全体を停止され、深夜から朝まで顧客対応が止まった体験談。HN 投稿後に Google の担当者から連絡があり復旧したが、AI 利用規約違反がインフラ全体の停止につながるリスクを示している。"
+        },
+        {
+          "title_ja": "福岡県議会の海外視察写真で人物が消される、Gemini の透かしらしきマークも",
+          "url": "https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
+          "summary_ja": "議会事務局の職員が視察報告書の写真から当時の事務局幹部らを消していたことを認めた件で、画像には Gemini 生成時の透かしに似たマークが残っていた。公的記録の改変に生成AIが使われた疑いとして注目されている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "AI 時代前後に公開された脆弱性を 2 万件ずつ分析してみた",
+          "url": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
+          "summary_ja": "月平均2,363件から14,244件に急増した脆弱性公開を原因別に分類し、内訳の約8割は変わらない一方、仕様や複数ファイルの理解が必要な認証・認可系や IDOR、不完全な修正の指摘が大きく伸びていると分析したスライド。従来の対策を体系的に続ける重要性を説いている。"
+        },
+        {
+          "title_ja": "1Password の自動入力メニューから氏名・メール・カード番号の一部が漏えい",
+          "url": "https://news.ycombinator.com/item?id=50939439",
+          "summary_ja": "ページ側からは見えない自動入力メニューの高さを測り、入力文字を1文字ずつ総当たりすることで保存済みの名前やメールアドレス、カード番号の先頭・末尾4桁を背後で読み出せた問題。カード番号と名前は修正済みだが、メールは既定設定のままだと依然漏れるため設定変更が推奨されている。"
+        },
+        {
+          "title_ja": "Node.js 26.15.1 が JSON.parse の重大な脆弱性を修正",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+          "summary_ja": "Node.js 26 系に同梱の V8 で、深くネストした不正な JSON を拒否した後に内部状態が壊れ、リモートの未認証攻撃者がプロセスをクラッシュさせたり任意コードを実行したりできる（CVE-2026-143945）。26 系のみ影響で、22・24 系は対象外のため、26 系利用者は即時アップデートが求められる。"
+        },
+        {
+          "title_ja": "RedHat の Keycloak に CVSS 9.6 の脆弱性",
+          "url": "https://news.ycombinator.com/item?id=50942394",
+          "summary_ja": "Keycloak の CVE-2026-127227（CVSS 9.6）が話題になり、外部 IdP 連携ログインを悪用して他人のアカウントを乗っ取れる可能性が指摘されている。ただしコメントでは「悪用が確認されている」というタイトルの根拠となるソースは見当たらないとの指摘もある。※NVD 本文取得不可のため HN コメントから要約"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "AI を使った新世代の攻撃への防御（Wiz）",
+          "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+          "summary_ja": "Wiz Research が追跡した ARTEX などのエージェント型攻撃フレームワークや、1時間に数百〜数千の操作を行う AI 駆動のクラウド侵入の実態をまとめ、10〜11月だけで44の AI・開発者プラットフォームが侵害を公表したと報告。予防と対応の両面で AI を活用した防御強化を提言している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "さようなら Electron：OpenCode がネイティブデスクトップ・Web 基盤「Rune」に移行",
+          "url": "https://news.ycombinator.com/item?id=50936753",
+          "summary_ja": "OpenCode v2.6.0 で Electron をやめ Rust ベースの Rune に移行し、最大100倍の高速化とメモリ・インストーラサイズの削減を実現した。JavaScript の GUI プラグインやサブエージェントの2段ネスト、自動コンパクションの調整なども追加されている。"
+        },
+        {
+          "title_ja": "Go 1.28 リリース候補版が公開",
+          "url": "https://news.ycombinator.com/item?id=50938897",
+          "summary_ja": "複合リテラルの型省略、ビルド約20%高速化とオブジェクトファイル縮小、ポータブルな SIMD API、sync.Counter、プロセスメモリプロファイル、ポスト量子暗号への移行加速などを含む。パッケージ作者が独自の静的解析を配布できる vetfiles 実験も入った。"
+        },
+        {
+          "title_ja": "HCP Terraform のインシデントを受けて、やっておいて良かったこと・やっておけば良かったこと",
+          "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+          "summary_ja": "不正アクセスで約1週間停止した HCP Terraform について、ワークスペースや Variables 自体を Terraform 管理していたことで漏れなく認証情報をローテーションできた点や、Dynamic Provider Credentials 運用の効果など、BCP の観点から振り返った記事。"
+        },
+        {
+          "title_ja": "Rex というターミナルが最高だった",
+          "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+          "summary_ja": "Ghostty 作者らの Superlogical が作る、libghostty ベースのターミナルと tmux 的マルチプレクサを一体化した Rex の使用感レビュー。サーバー／クライアント構成でアプリを閉じてもセッションが残り、CLI や同梱 skill で Claude Code などのエージェントからペイン操作できる点を評価している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "Railway、静的 Web サイトのホスティングを無料で提供へ",
+          "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+          "summary_ja": "自社の Rust・WebAssembly 製 CDN を使い、帯域やリクエスト数に関係なく静的サイトを無料で配信する「Railway Websites」を発表。Vite・Astro・Next.js・SvelteKit などのビルドにも対応し、サーバーサイドコードがあれば動的サイトとして従量課金でデプロイされる。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "全社セキュリティ組織の設計と配置について",
+          "url": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
+          "summary_ja": "ANDPAD が管理部門側に情報セキュリティ推進室を立ち上げた経験から、GRC・プロダクト・コーポレートの3領域を IIA の3ラインモデルに当てはめ、第2線の「支援」と「モニタリング」をどこに置くかという観点でセキュリティ組織の類型を比較している。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "Own Your Phone：購入したスマホを自由に使う権利を求める運動",
+          "url": "https://news.ycombinator.com/item?id=50925154",
+          "summary_ja": "銀行・行政・ID アプリがハードウェア認証で非純正 OS を締め出す流れに対し、ブートローダー開放などスマホの所有権を守る国際的な法的保護を求めるキャンペーン。計画的陳腐化や電子廃棄物、EU のデジタル主権の観点から訴えている。"
+        },
+        {
+          "title_ja": "カナダの Bill C-22（Lawful Access Act）可決は世代的な過ち",
+          "url": "https://news.ycombinator.com/item?id=50936183",
+          "summary_ja": "カナダ下院が、事業者に利用者の行動記録や監視機能の組み込みを秘密命令で求められる法案を、暗号の弱体化禁止など上院の主要な修正を退けて可決した。OpenMedia は大規模監視とプライバシー侵害の恒久化だと強く批判している。"
+        }
+      ]
+    }
+  ]
+}
