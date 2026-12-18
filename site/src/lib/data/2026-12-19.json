@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-19",
+  "categories": [
+    {
+      "name": "AIツール/コーディングエージェント",
+      "items": [
+        {
+          "title_ja": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+          "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+          "summary_ja": "Teamプランでも使えるようになったClaude CodeのProjects（指示・メモリ・リポジトリをまとめ、コーディネーター役のClaudeが作業ごとにクラウド上の並列スレッドへ振り分ける機能）を2週間使い込んだatama plusのエンジニアが、気に入った点を紹介している。ローカルのターミナルを使わずほぼ全作業をクラウドで回す運用への移行例として参考になる。"
+        },
+        {
+          "title_ja": "Claude Codeの2026年の振り返りと、2027年の展望",
+          "url": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
+          "summary_ja": "Oikon氏によるFindyイベントの登壇資料で、v2.0.76・Opus 4.5時代の2025年末からの1年を、長時間実行やSwarmingなど当時のエージェント予想の答え合わせ形式で振り返り、2027年に向けた備えを展望している。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/エージェントのセキュリティ",
+      "items": [
+        {
+          "title_ja": "Claude Code に GitHub トークンを持たせるのが怖いので、Docker Sandboxes と herdr で環境を作った",
+          "url": "https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d",
+          "summary_ja": "確認なしで夜間も動かすClaude Codeに、GitHubトークンの値を読ませないまま gh や git を使わせる構成を紹介している。Claude CodeをDocker SandboxesのmicroVM内で動かし手元のherdrから操作することで、自律実行と認証情報の分離を両立させる実践例。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/ナレッジ管理",
+      "items": [
+        {
+          "title_ja": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+          "summary_ja": "Google Cloudが公開した、AIエージェント向けナレッジをYAMLフロントマター付きMarkdownのディレクトリとして表現するオープンフォーマット「Open Knowledge Format（OKF）」を解説している。AGENTS.mdやCLAUDE.md、Obsidianの保管庫のように個別最適化されがちなナレッジを、ベンダー非依存でエージェント間共有できるようにする狙い（7月記事の年末再掲）。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/開発プロセス",
+      "items": [
+        {
+          "title_ja": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+          "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+          "summary_ja": "扱う情報の8割がAI生成で、常に100件ほどのタスクを並列にさばく開発現場を想定し、生成物を直接読まずAIを要約のプロキシにするなど、情報過多の中で認知負荷を下げるための具体的な工夫をまとめている。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "2026年のローカルLLMまとめ",
+          "url": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+          "summary_ja": "約40モデルの紹介記事を書いてきたきしだ氏が2026年のローカルLLMを振り返り、実用レベルから実務向けへ進み、実行環境の最適化によって小さなハードウェアでも小規模タスクなら十分にこなせるようになった流れを整理している。"
+        },
+        {
+          "title_ja": "RTX 3090 1枚で Mistral 5 Nano（95B）を 107.9 tok/s で動かす chonk.cpp",
+          "url": "https://news.ycombinator.com/item?id=50956530",
+          "summary_ja": "llama.cppへのパッチとQ8_0-MXFP4量子化、MTP-2による投機的デコードで、95BのMoEモデルを24GBのRTX 3090単体で動かすプロジェクト。v1.1ではプロンプト処理がv1比3.6〜4.2倍、32Kコンテキストでのデコードが79 tok/sに向上したとしている。"
+        },
+        {
+          "title_ja": "新しい LiteRT アクセラレータでデスクトップの Gemma 4 を高速化",
+          "url": "https://news.ycombinator.com/item?id=50952346",
+          "summary_ja": "GoogleのオンデバイスランタイムLiteRTに、NVIDIA TensorRT RTX・Apple Core AI・OpenVINOのバックエンドが追加され、ベンダー別の書き換えなしでGemma 4を最大1.6倍高速・低消費電力で動かせるようになった。RTX 5080上の64Kコンテキストでは、llama.cpp比でプリフィル1.6倍・デコード1.4倍としている。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ベンチマーク",
+      "items": [
+        {
+          "title_ja": "AIベンチマークの嘘、大嘘、そして統計",
+          "url": "https://news.ycombinator.com/item?id=50948647",
+          "summary_ja": "Hamel Husain氏らが主要な公開ベンチマークを調査し、解けないタスクや採点ミス、慎重な検証を評価しない設計などの欠陥を指摘している。他人のスコアでモデルを選ぶのではなく、自分のユースケースで評価すべきだと主張し、HNで400ポイント超を集めた。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/著作権・ライセンス",
+      "items": [
+        {
+          "title_ja": "Ask HN：AI時代にライセンスを付ける意味はあるのか",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "summary_ja": "AI企業がライセンスを無視して人間の成果物を学習に使っている前提で、社会的・法的にライセンスを尊重する理由はまだあるのかを問うスレッド。「弁護士を雇える者だけが無視できる」という皮肉や、著作権法自体がもともと独占に有利だったという指摘が交わされている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "米大手小売がAIチャットボット玩具を撤去、消費者テストで問題が発覚",
+          "url": "https://news.ycombinator.com/item?id=50955160",
+          "summary_ja": "AmazonやWalmartなど米大手小売が、消費者団体のテストで不適切な応答が確認されたAIチャットボット搭載玩具の販売を取りやめた。HNでは、ニューヨーク州のように子ども向けAI玩具にモラトリアムを設けるべきだという意見が目立った。 ※本文取得不可のためHNコメントとタイトルから要約"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会への影響",
+      "items": [
+        {
+          "title_ja": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に",
+          "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+          "summary_ja": "Redditで、2年かけて開発中のゲームを「AI slop」の2語で片付けられた開発者の投稿が話題になった。共感の声の一方で、AI製と誤認されやすい見せ方にも問題があるとの指摘もあり、AI生成物への警戒感が人間の創作物の評価にまで影響している現状を示している。"
+        }
+      ]
+    },
+    {
+      "name": "Security/インシデント分析",
+      "items": [
+        {
+          "title_ja": "英国税務当局HMRCが侵害され、850万人にデータ窃取を通知していなかった",
+          "url": "https://news.ycombinator.com/item?id=50955223",
+          "summary_ja": "英国の情報コミッショナーが、2017年公開のOracle WebLogic脆弱性CVE-2017-10271を把握しながら修正しなかったHMRCを戒告した。5か月後にこの穴を突かれ850万人分の氏名・住所が窃取されたが、本人への通知は行われていないという。既知脆弱性の放置がもたらす典型的な被害例。"
+        },
+        {
+          "title_ja": "Contaboが侵害された。どれほど深刻か？彼ら自身も知りたがっている",
+          "url": "https://news.ycombinator.com/item?id=50951711",
+          "summary_ja": "45万台のサーバーを抱えるホスティング事業者Contaboが11月に侵害され、検知から利用者への通知まで33日かかったうえ「アクセスされた可能性は否定できない」としか説明できていないことを、利用者が辛辣に批判している。クラウド事業者側のインシデント対応と透明性の問題を示す事例。"
+        }
+      ]
+    },
+    {
+      "name": "Security/国内インシデント",
+      "items": [
+        {
+          "title_ja": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+          "summary_ja": "JR東日本は、きっぷ予約サービス「えきねっと」への不正アクセスで一部利用者のJRE IDが第三者に漏えいしたと発表し、JRE IDによるログインや一部機能を停止している。"
+        },
+        {
+          "title_ja": "メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+          "summary_ja": "メルカリ・メルペイ・メルコインのサービス利用状況を管理する社内システムで、APIの設定不備により一部記録が外部からアクセス可能になっていた。退会者を含む7216人分の氏名・住所・電話番号や、問い合わせ対応の管理メモなどが流出した可能性がある。"
+        }
+      ]
+    },
+    {
+      "name": "Security/運用・対策",
+      "items": [
+        {
+          "title_ja": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+          "summary_ja": "AIによる脆弱性発見の加速もあってサイバー攻撃による情報漏えいが激増する中、人手が手薄になる年末年始にWebサービスを予防的に止める「計画停止」を発表する企業・団体が相次いでいる。Forkwellのような求人サービスからEC、JICA運営サイトまで顔ぶれは幅広い。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+          "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+          "summary_ja": "全面改訂された『データ指向アプリケーションデザイン 第2版』の約600ページの要点を、訳者のTaro L. Saito氏が30分にまとめたスライド。オブジェクトストア前提のクラウドネイティブな設計や、同期エンジン・ローカルファースト、耐久性のある実行、形式手法といった追加トピックを紹介している。"
+        },
+        {
+          "title_ja": "CockroachDB の新バージョンはソースコード非公開に",
+          "url": "https://news.ycombinator.com/item?id=50957123",
+          "summary_ja": "Cockroach Labsが、AI時代のソースコード保護を理由に今後のCockroachDBとPebbleの開発を非公開で行うと発表した。HNでは「専門家だけがコードを見られるから安全」というかつてのMicrosoftの論法と同じだという批判が出ている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・検証",
+      "items": [
+        {
+          "title_ja": "Anthropic の Rattle 言語",
+          "url": "https://news.ycombinator.com/item?id=50953345",
+          "summary_ja": "Anthropicが研究プレビューとして公開した、Rust風の依存型言語。実行バイナリのバイト列までのエンドツーエンド検証、Rust比10倍速いデバッグビルド、LLVM O3に匹敵する検証済み自己ホストバックエンドを目標に掲げ、モデルの知能向上に合わせて大規模コードベースの正しさを保証する狙いがある。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "約2200台のMacの認証先を「内製IdP」へ　DeNAが挑んだ認証基盤刷新の舞台裏",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html",
+          "summary_ja": "DeNAは10年以上使ったOktaから内製IdPへ移行し、Jamf Connect連携を検証しながら約2200台のMacの認証先を切り替えた。ベンダー依存の回避や長期コストの管理、認証ノウハウの社内蓄積が理由で、ゼロタッチキッティングの流れを崩さずに移行した過程と苦労を紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "TypeScript でもデータ指向プログラミングをしたい",
+          "url": "https://zenn.dev/yamakh/articles/399a56a87e256f",
+          "summary_ja": "データを不変かつ透過的にモデル化し、不正な状態を表現できなくするデータ指向プログラミングを、TypeScriptで、しかもAIに実践させるために必要だった工夫をまとめている。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/学び",
+      "items": [
+        {
+          "title_ja": "AI時代でも学び続ける",
+          "url": "https://note.com/suthio/n/n0d5f1fd7ea09",
+          "summary_ja": "「AIがあるから知識や暗記はいらない」という主張に対し、知識という土台があってこそ思考を巡らせられるとして、AIを使う時代だからこそ自分の頭に知識を入れておくべきだと論じている。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織/人材",
+      "items": [
+        {
+          "title_ja": "事務職437万人余剰、AI人材339万人不足　人手不足より深刻な人材ミスマッチ",
+          "url": "https://business.nikkei.com/atcl/gen/19/00800/120700057/",
+          "summary_ja": "経済産業省の推計では2040年に事務職が437万人余る一方、AIやロボットの利活用を担う人材は339万人不足する見通しで、人手不足以上に人材のミスマッチが課題になる。働く大人のリスキリングで人材の流れを円滑にすることがAI時代の国家競争力を左右すると説いている。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "NoModem：5ドルの ESP32-S3 で LTE 通信、モデムチップも SIM も不要",
+          "url": "https://news.ycombinator.com/item?id=50947421",
+          "summary_ja": "Wi-Fi/Bluetooth用のESP32-S3の無線部をソフトウェアで4G LTE端末に変え、モデムチップもSIMカードもなしで実際のモバイルネットワークに接続してデータ通信するプロジェクト。HNで600ポイント超を集めた。"
+        }
+      ]
+    }
+  ]
+}

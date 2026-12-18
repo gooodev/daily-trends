@@ -34,10 +34,13 @@ https://atmarkit.itmedia.co.jp/ait/articles/2611/08/news001.html
 https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news013.html
 https://atmarkit.itmedia.co.jp/ait/articles/2611/24/news015.html
 https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html
+https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html
+https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html
 https://automaton-media.com/articles/newsjp/20261026-475703/
 https://automaton-media.com/articles/newsjp/20261116-479523/
 https://automaton-media.com/articles/newsjp/20261118-479880/
 https://automaton-media.com/articles/newsjp/20261216-485361/
+https://automaton-media.com/articles/newsjp/20261218-485974/
 https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/
 https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/
 https://aws.amazon.com/blogs/security/building-your-ai-vulnerability-harness-part-1/
@@ -99,6 +102,7 @@ https://blog.willnet.in/entry/2026/10/28/180758
 https://blogs.jpcert.or.jp/ja/2026/10/web_api_attacks.html
 https://bootjp.me/2026/12/09/broken-and-safe-2pc
 https://bufferings.hatenablog.com/entry/2026/12/12/120534
+https://business.nikkei.com/atcl/gen/19/00800/120700057/
 https://certs.nii.ac.jp/news/20261212
 https://claude.com/blog/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic
 https://claude.com/ja/resources/articles/the-ai-native-sdlc-playbook
@@ -406,6 +410,7 @@ https://internet.watch.impress.co.jp/docs/news/2154931.html
 https://internet.watch.impress.co.jp/docs/news/2160549.html
 https://internet.watch.impress.co.jp/docs/news/2162927.html
 https://internet.watch.impress.co.jp/docs/news/2163761.html
+https://internet.watch.impress.co.jp/docs/news/2166125.html
 https://internet.watch.impress.co.jp/docs/yajiuma/2159409.html
 https://itsallaboutthebit.com/i-am-sorry-but-you-still-have-to-think/
 https://iwashi.co/2026/10/01/how-to-study-in-ai-era
@@ -1044,6 +1049,16 @@ https://news.ycombinator.com/item?id=50938897
 https://news.ycombinator.com/item?id=50939439
 https://news.ycombinator.com/item?id=50940325
 https://news.ycombinator.com/item?id=50942394
+https://news.ycombinator.com/item?id=50947421
+https://news.ycombinator.com/item?id=50948647
+https://news.ycombinator.com/item?id=50951711
+https://news.ycombinator.com/item?id=50952346
+https://news.ycombinator.com/item?id=50953345
+https://news.ycombinator.com/item?id=50954030
+https://news.ycombinator.com/item?id=50955160
+https://news.ycombinator.com/item?id=50955223
+https://news.ycombinator.com/item?id=50956530
+https://news.ycombinator.com/item?id=50957123
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsdig.tbs.co.jp/articles/-/3150776
@@ -1080,6 +1095,7 @@ https://note.com/shinshiro/n/n45c9931a88e5
 https://note.com/srt_taka/n/nff6c2d40c11b
 https://note.com/stumblepall/n/n265a4e30f88a
 https://note.com/suh_sunaneko/n/n23ed6981ff6a
+https://note.com/suthio/n/n0d5f1fd7ea09
 https://note.com/suthio/n/n91e27ebb133d
 https://note.com/takahiroanno/n/n4accbde18d56
 https://note.com/uchita_success/n/nfc53d1ef5f81
@@ -1092,6 +1108,7 @@ https://note.com/yuiseki/n/nabf4625e58bc
 https://note.com/yukiedu/n/n4d25f5e1d590
 https://note.com/yukukotani/n/n5607be0f8f4f
 https://nowokay.hatenablog.com/entry/2026/11/13/101644
+https://nowokay.hatenablog.com/entry/2026/12/18/030822
 https://nyosegawa.com/posts/data-leak-era/
 https://nyosegawa.com/posts/qiita-writing-before-after-ai/
 https://nyosegawa.com/posts/recent-writing-and-development/
@@ -1157,6 +1174,7 @@ https://qiita.com/01rabbit/items/7f4f6e41d6f72eb910c8
 https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b
 https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299
 https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a
+https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d
 https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406
 https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3
 https://qiita.com/TaigoKuriyama/items/850a26760fc3c8d111ad
@@ -1281,6 +1299,7 @@ https://speakerdeck.com/nakanao/ai-ni-makaseta-hinshitsu-ha-dare-ga-mitateru-no-
 https://speakerdeck.com/nrslib/from-observer-to-practitioner-going-deep-into-domains-in-the-age-of-ai
 https://speakerdeck.com/nrslib/llms-evolve-harnesses-break
 https://speakerdeck.com/ogidow/layerx-go-6-graceful-shutdown
+https://speakerdeck.com/oikon48/claude-code-2026-2027
 https://speakerdeck.com/pei0804/data-engineering-for-ai-ready-business
 https://speakerdeck.com/pospome/ai-jidai-ni-motomerareru-yuushuuna-techlead-no-furumai-2
 https://speakerdeck.com/riyaamemiya/slides-export-013b776f-8661-4e92-bac0-1ac4285999f9
@@ -1607,6 +1626,8 @@ https://www.itmedia.co.jp/news/article/2612/11/2000003942/
 https://www.itmedia.co.jp/news/article/2612/11/2000003977/
 https://www.itmedia.co.jp/news/article/2612/16/2000003915/
 https://www.itmedia.co.jp/news/article/2612/16/2000004051/
+https://www.itmedia.co.jp/news/article/2612/18/2000004180/
+https://www.itmedia.co.jp/news/article/2612/18/2000004193/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1789,6 +1810,7 @@ https://www.yomiuri.co.jp/national/20260912-GYT1T00002/
 https://www.yomiuri.co.jp/national/20260918-GYT1T00258/
 https://www.yomiuri.co.jp/science/20260912-GYT1T00169/
 https://www.zaikei.co.jp/article/20261111/877067.html
+https://xerial.org/slides/2026-12-17-ddia2-in-30min/
 https://xlii.space/eng/malicious-software-on-google-ads/
 https://xtech.nikkei.com/atcl/nxt/column/18/00001/11984/
 https://xtech.nikkei.com/atcl/nxt/column/18/00001/12193/
@@ -1809,11 +1831,13 @@ https://zenn.dev/afante/articles/164a494962df54
 https://zenn.dev/aishift/articles/4cca1dab7c3ee6
 https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars
 https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce
+https://zenn.dev/atamaplus/articles/04f7cca0ef37b0
 https://zenn.dev/aws_japan/articles/context-ontology-accelerator-multilingual
 https://zenn.dev/azunyan/articles/7a105969d7d16c
 https://zenn.dev/babarot/articles/claude-code-session-recall
 https://zenn.dev/caphtech/articles/qwen38-zh-ban
 https://zenn.dev/charge0315/articles/9008a27f7902b4
+https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips
 https://zenn.dev/churadata/articles/f1d7b6de0ee52e
 https://zenn.dev/citras/articles/agents-md-what-to-write
 https://zenn.dev/coji/articles/artifactshare-preview-claude-codex-cursor
@@ -1992,6 +2016,7 @@ https://zenn.dev/web_benriya/articles/bigquery-knowledge-catalog-business-contex
 https://zenn.dev/xin9le/articles/9a1cf8e10494d6
 https://zenn.dev/y0shidahr/articles/489b098eef159b
 https://zenn.dev/y0shidahr/articles/95146f60d47622
+https://zenn.dev/yamakh/articles/399a56a87e256f
 https://zenn.dev/yamato_snow/articles/jev-enterprise-security-guide
 https://zenn.dev/ymotongpoo/articles/20261001-agent-eval-loop
 https://zenn.dev/yucco/articles/client-server-logic-drift
