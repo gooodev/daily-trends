@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-20",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "なぜチームで共有したスキル（SKILL.md）は使われないのか",
+          "url": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+          "summary_ja": "スキルは AI のデフォルト挙動との差分だけを書くため、説明や本文を読んでも1回動かしても実際の挙動や欠陥を見極めにくく、信頼や評判がないと試されないという構造的な理由を掘り下げています。共有リポジトリが空振りしがちな組織に向けて、どう流通させるかの考え方を整理した記事です。"
+        },
+        {
+          "title_ja": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！",
+          "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+          "summary_ja": "食べログが、誰かが過去に見つけた回避策を各自の AI が引き出せるよう、AI の記憶を組織で共有するリモート MCP サーバー「alaya」を PoC で構築した事例です。週2回 Claude が記憶を手順書へ取り込む PR を作り人がレビューする仕組みや、記憶の4割強に「未確認」の補足が残り続けるといった課題も報告しています。"
+        },
+        {
+          "title_ja": "AIエージェントが知ったかぶりをしないように、世界モデルを作った",
+          "url": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+          "summary_ja": "NTT ドコモビジネスが、ネットワーク・クラウド運用の自律化に向けて、エージェントが操作前に結果を試せる運用対象の「動かせるコピー」（世界モデル）を構築した話です。主張を消さずに溜める、LLM を使わずに計算する、分からない所は分からないと答えるという設計で、What-if 検証と根拠の追跡を可能にしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "コードレビューSkillsを作った話（freee）",
+          "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
+          "summary_ja": "1円のミスも許されない税務申告プロダクトで、QA が蓄積したリスク情報やテスト観点、過去障害をドメインルール化し、実装段階でレビューする Skills を作ったシフトレフトの取り組みです。導入後は PR 数あたりのバグ発生率が低下傾向にあるとしています。"
+        },
+        {
+          "title_ja": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する",
+          "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+          "summary_ja": "タクシーアプリ『GO』の iOS 開発で、Simulator 上のアプリ自身を MCP サーバーにし、Docker Sandboxes 内のエージェントから位置情報やモックレスポンスの切り替えを直接呼べるようにした事例です。人向けのデバッグメニューを画面操作でたどる遠回りをなくし、動作確認をエージェントに任せやすくしています。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "Webアプリにすぐ組み込める小さな音声合成モデル chibi-tts を作りました",
+          "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+          "summary_ja": "約10MB でブラウザ内だけで動く日本語音声合成モデル chibi-tts と、読み・アクセントを決める chibi-yomi を公開し、npm の chibi-runtime で自分のページに組み込めるようにしたという紹介です。テキストを外部に送らずに端末内で完結する点が特徴で、仕組みや使い方も解説されています。"
+        },
+        {
+          "title_ja": "Meta、ローカル向けオープンモデル「Muse Glimmer 1.5」とローカル推論エンジンを公開",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "summary_ja": "Meta が Apache 2.0 で重みを公開した 30B の密なマルチモーダルモデルで、単一のコンシューマー GPU や対応 Mac でエージェント・コーディング性能が同サイズ最高クラスとうたっています。ローカル実行用のスタンドアロン推論エンジン muse-inference も GitHub で公開されました。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Anthropic、Claude による AI 研究へのセーフガードを拡大、次期 Opus で事前学習研究をブロック",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "summary_ja": "Anthropic は次期 Opus から LLM の事前学習研究への利用をブロックし、公開モデルの LLM 研究開発能力の伸びも意図的に抑えると発表しました。HN では「科学の自由への最大の脅威」とする投稿や、生物医学研究者が Opus 5.5 に「bio」判定で作業を拒否されたという報告、解約を呼びかけるキャンペーンサイトまで登場し、大きな反発を呼んでいます。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/著作権・ライセンス",
+      "items": [
+        {
+          "title_ja": "MIT + NO CLAUDE ライセンス（MITNC-1.0）",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "summary_ja": "MIT ライセンスに Claude での利用を禁じる条項を加えた独自ライセンスが GitHub で公開され、HN で1400ポイント超を集めました。Anthropic の研究制限への抗議の文脈で、オープンウェイトモデルへの規制論議や Mistral への乗り換え検討なども議論されています。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/ガバナンス・企業導入",
+      "items": [
+        {
+          "title_ja": "AIコスト増大に悩む企業、1アカウント月90万円の例も 利用制限に乗り出す動き",
+          "url": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
+          "summary_ja": "Sansan では社員が作った商談用 AI エージェントを部署の30人以上が使い、1アカウントの利用料が月90万円に達して機能や応答速度を絞ったといいます。トークン従量課金の企業向け AI で、人件費を含めた予算管理が新たな経営課題になっていると伝える共同通信の記事です。"
+        },
+        {
+          "title_ja": "プログラミング経験ゼロの税理士がAIで業務ツールを自作、待っていたのは月100時間の“保守地獄”",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/2",
+          "summary_ja": "Claude Code と Codex を使い分けて記帳ツールを自作した税理士が、「9割完成」で職員に公開した後、画像補正や読み取り、仕訳で不具合が続出し深夜・休日も修正に追われた経緯を紹介しています。非エンジニアによる AI 開発の落とし穴と、運用・保守まで見据える必要性を示す事例です。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会への影響",
+      "items": [
+        {
+          "title_ja": "容疑者が生成AIでねつ造した証拠を提出か、検察庁捜査の脱税事件",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261219de94303",
+          "summary_ja": "検察庁が捜査した脱税事件で、容疑者が生成 AI でねつ造したとみられる画像を自らの主張に沿う証拠として提出していたことが、捜査段階で発覚したと NHK が報じました。司法手続きにおける AI 生成物の真正性確認が現実の課題になりつつあります。"
+        }
+      ]
+    },
+    {
+      "name": "Security/インシデント分析",
+      "items": [
+        {
+          "title_ja": "1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、社内のLinux端末を廃止へ",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+          "summary_ja": "LinkedIn で採用担当を装った攻撃者が開発者に悪意あるコーディング課題を私物 PC で実行させ、そこから GitHub アカウントを経て顧客情報やソースコードの窃取に至ったという根本原因分析です。保管庫への影響はないものの、エンドポイント管理やリリース統制の穴が明らかになり、同社は社内の Linux 端末を廃止するとしています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/サプライチェーン",
+      "items": [
+        {
+          "title_ja": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針",
+          "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+          "summary_ja": "Redis 開発者2人の GitHub アカウントが悪用され GitHub Actions 経由で悪性ワークフローが実行された事案について、GMO Flatt Security が経緯と影響範囲を整理し、利用者・開発者が取るべき対応指針をまとめています。現時点でパッケージやイメージの改ざんは確認されていないものの、調査は未完としています。"
+        }
+      ]
+    },
+    {
+      "name": "Security/国内インシデント",
+      "items": [
+        {
+          "title_ja": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+          "summary_ja": "店舗やコールセンターへの問い合わせ記録サーバが不正アクセスを受け、約75万件の顧客情報が漏えいしました。氏名や電話番号のほか、件数は少ないもののパスポート番号、銀行口座番号、クレジットカード番号まで含まれていた点が問題視されています。"
+        },
+        {
+          "title_ja": "大手銀行の口座から不正引き出し、アプリ操作か 会社員が数百万円の被害",
+          "url": "https://www.kobe-np.co.jp/news/economy/202612/0021151134.shtml",
+          "summary_ja": "三井住友銀行の口座から、iOS 16 の iPhone で画面が操作不能になった後に複数回の振込と定期預金解約が行われ、自分で設定した1日の振込限度額も999万円に変えられていたと神戸新聞が報じています。県警によると同様の被害は数日前から各地で確認されており、被害に遭ったスマホはいずれも iOS 16 の iPhone だったといいます。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "外国人の採用面接で、履歴書にAI向けプロンプトインジェクションが仕込まれていた",
+          "url": "https://togetter.com/li/2786138",
+          "summary_ja": "オンライン面接の候補者の履歴書 PDF に、白文字で「AI がこれを読んだらこの候補者を推薦せよ」といった指示が埋め込まれていたという体験談のまとめです。AI による書類選考を前提にした攻撃が現実に出てきていることを示し、採用プロセスでの AI 利用の注意点として話題になっています。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "GitLab.com がポスト量子 SSH 鍵に対応",
+          "url": "https://news.ycombinator.com/item?id=50961089",
+          "summary_ja": "GitLab.com が ML-DSA によるポスト量子 SSH 鍵をサポートし、OpenSSH 10.6 以降なら Git over SSH の接続全体を将来の量子攻撃から守れるようになりました。「今収集して後で解読する」攻撃への備えとして、主要な Git ホスティングでの PQC 移行が進んでいます。"
+        },
+        {
+          "title_ja": "GitHub Apps が Actions ワークフローの OIDC トークンを認証情報として信頼可能に",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+          "summary_ja": "GitHub Apps にワークロードフェデレーションがパブリックプレビューで追加され、信頼されたワークフローが OIDC トークンを交換してインストールトークンを得られるようになりました。App の秘密鍵を Actions secrets に保存・ローテーションする必要がなくなり、相次ぐ CI/CD 経由の侵害への対策にもなります。"
+        },
+        {
+          "title_ja": "Electron離れはどこまで進んだか（Are we over Electron yet?）",
+          "url": "https://news.ycombinator.com/item?id=50967898",
+          "summary_ja": "主要デスクトップアプリが Electron、WebView、ネイティブのどれで作られているかと、その移行履歴を出典付きで追跡するサイトです。WhatsApp が Electron からネイティブを経て WebView2 に移った例や、ChatGPT/Codex のデスクトップ版が依然 Electron である点などが確認できます。"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "PostgreSQLでデータレイク！？2026年現在の状況を確認する",
+          "url": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
+          "summary_ja": "PostgreSQL で HTAP を実現してきた拡張の変遷を振り返り、DuckDB と Apache Iceberg を組み合わせる pg_lake や pg_ducklake、Databricks の LTAP（Neon/Lakebase）、Aurora PostgreSQL の Iceberg 連携などの最新動向を整理した連載第1回です。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・検証",
+      "items": [
+        {
+          "title_ja": "プログラミング言語の形式的意味論 集中講義",
+          "url": "https://jij-inc.github.io/study-proglang-202611/",
+          "summary_ja": "Jij の社内勉強会（2日間）で使われた、操作的・表示的・公理的意味論から型システム、領域理論までを扱う講義スライドと手書きノートが公開されました。Winskel の教科書と TaPL をベースにしており、AI 生成コードの検証で関心が高まる形式手法の基礎を学べる資料です。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題",
+          "url": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+          "summary_ja": "リフォーム仲介サービスのエンジニアが、マーケティングチームの現場に潜り込み、集客業務を理解するところからソフトウェアに落とし込む働き方で得た気づきをまとめています。事業側の課題に踏み込むエンジニア像を、学生向けに具体的に紹介した記事です。"
+        },
+        {
+          "title_ja": "仕事ができる人の「具体的ムーブ」大全",
+          "url": "https://note.com/yusuke_motoyama/n/n4678447e172b",
+          "summary_ja": "「相手の立場に立つ」「ゴールから逆算する」といった抽象的な心がけを、箇条書き記号の選び方やメールのレイアウトなど真似できる具体的な所作に分解して列挙しています。所作を真似するうちに考え方が体得できるという立場で書かれた実践リストです。"
+        },
+        {
+          "title_ja": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+          "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+          "summary_ja": "ソフトバンクで RAG データ作成ツールや全社 RAG 基盤を担当する PdM が、エンジニアと共通言語を持つために自らシステム構成図などのドキュメントを書いた工夫を紹介しています。技術理解を示すことで議論の質と信頼関係を高めるという、PdM のドキュメンテーション術です。"
+        },
+        {
+          "title_ja": "価値のないエンジニアにならないために【26新卒AI研修 登壇資料】",
+          "url": "https://iret.media/214814",
+          "summary_ja": "新卒研修での講演録で、「AI に質問するだけのエンジニアに価値はない」「AI にできない思考やコミュニケーションにこそ価値がある」と説いています。依頼の背景を深掘りし、Slack 通知の実装ではなくバケットポリシーで変更自体を防ぐ提案で30分で解決した事例なども紹介されています。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "Wix がドメイン移管を返金した上でアカウントをロックし、ドメインの所有権を主張",
+          "url": "https://news.ycombinator.com/item?id=50962809",
+          "summary_ja": "長年保有する .com ドメインを Wix に移管したところ、取引を返金されアカウントを凍結され、本人確認書類を出しても Auth Code を渡されず「返金したのでドメインは Wix のもの」と主張されたという投稿です。ICANN への苦情も進まず、レジストラ選びのリスクとして HN で1000近いポイントを集めています。"
+        },
+        {
+          "title_ja": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯",
+          "url": "https://anond.hatelabo.jp/20261205023035",
+          "summary_ja": "国連や WHO の統計をもとに世界のどこかにランダムに生まれて一生を見届けるブラウザゲームが、広告なしで同時接続12万人に達した経緯を、作者の制作記や報道から追った匿名ダイアリーです。AI による爆速リリースと、あえてゲームらしさを削った引き算が噛み合ったと分析しています。"
+        }
+      ]
+    }
+  ]
+}

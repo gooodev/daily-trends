@@ -10,6 +10,7 @@ https://anond.hatelabo.jp/20261028103922
 https://anond.hatelabo.jp/20261103160506
 https://anond.hatelabo.jp/20261126144022
 https://anond.hatelabo.jp/20261130214506
+https://anond.hatelabo.jp/20261205023035
 https://anond.hatelabo.jp/20261212230235
 https://anond.hatelabo.jp/20261215161418
 https://arclamp.hatenablog.com/entry/2026/11/14/224526
@@ -71,6 +72,8 @@ https://blog.flatt.tech/entry/github_actions_widespread_supply_chain_attack
 https://blog.flatt.tech/entry/hashicorp_repo_compromise
 https://blog.flatt.tech/entry/package_registry_history
 https://blog.flatt.tech/entry/php2shell
+https://blog.flatt.tech/entry/redis_cicd_attacked
+https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
 https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/
 https://blog.google/security/keeping-https-connections-safe-in-chrome/
 https://blog.hamachiya.jp/entry/muse
@@ -151,9 +154,11 @@ https://dev.classmethod.jp/articles/claude-code-skill-inventory-issue-to-pr/
 https://dev.classmethod.jp/articles/cognito-self-signup-agentic-attack/
 https://dev.classmethod.jp/articles/local-llm-guide-2026-summer/
 https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/
+https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/
 https://dev.henry.jp/entry/2026/12/04/232918
 https://dev.henry.jp/entry/2026/12/10/094420
 https://dev.henry.jp/entry/e2e-repository
+https://dev.meta.ai/models/muse-glimmer
 https://dev.ponkotsu.dev/entry/claude-code-settings-local-secrets
 https://dev.sin5d.com/meta-muse-usage
 https://devblogs.microsoft.com/typescript/announcing-typescript-7-0-rc/
@@ -167,6 +172,7 @@ https://developers.cyberagent.co.jp/blog/archives/64920/
 https://developers.cyberagent.co.jp/blog/archives/67804/
 https://developers.freee.co.jp/entry/design-system-claude-code-skills
 https://developers.freee.co.jp/entry/enjoying-work-beyond-ai
+https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17
 https://developers.freee.co.jp/entry/from-protecting-to-stretching-team
 https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails
 https://developers.freee.co.jp/entry/remote-2026
@@ -186,6 +192,7 @@ https://engineers.ntt.com/entry/202610-steganoC2/entry
 https://engineers.ntt.com/entry/202611-ai-era-human-desire/entry
 https://engineers.ntt.com/entry/202612-adventcalender-day3/entry
 https://engineers.ntt.com/entry/202612-adventcalender-day8/entry
+https://engineers.ntt.com/entry/202612-cognium-world-model/entry
 https://engineers.ntt.com/entry/advent20261209-software-factory/entry
 https://enterprisezine.jp/article/detail/25178
 https://euglena1215.hatenablog.jp/entry/2026/09/27/113320
@@ -412,6 +419,7 @@ https://internet.watch.impress.co.jp/docs/news/2162927.html
 https://internet.watch.impress.co.jp/docs/news/2163761.html
 https://internet.watch.impress.co.jp/docs/news/2166125.html
 https://internet.watch.impress.co.jp/docs/yajiuma/2159409.html
+https://iret.media/214814
 https://itsallaboutthebit.com/i-am-sorry-but-you-still-have-to-think/
 https://iwashi.co/2026/10/01/how-to-study-in-ai-era
 https://j11g.com/the-mythical-man-month-in-the-age-of-ai
@@ -440,6 +448,7 @@ https://jbpress.ismedia.jp/articles/-/96703
 https://jepsen.io/analyses/orkes-conductor-5.3.2
 https://jepsen.io/analyses/particledb-1.1.4
 https://jev-guide.take-otani.workers.dev/
+https://jij-inc.github.io/study-proglang-202611/
 https://jobs.forkwell.com/medias/engineer-job-trends-2026
 https://joisino.hatenablog.com/entry/filler
 https://joisino.hatenablog.com/entry/kasu
@@ -500,9 +509,11 @@ https://news.web.nhk/newsweb/na/nd-20261114de75764
 https://news.web.nhk/newsweb/na/nd-20261118de77737
 https://news.web.nhk/newsweb/na/nd-20261122de79936
 https://news.web.nhk/newsweb/na/nd-20261126de81901
+https://news.web.nhk/newsweb/na/nd-20261219de94303
 https://news.yahoo.co.jp/articles/743e16ce8d8b3f48908d0248d48f4d15c913b90e
 https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f
 https://news.yahoo.co.jp/articles/f0008179ada16d57148d0998c5c2a62872b7bb1a
+https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98
 https://news.yahoo.co.jp/expert/articles/5e8495cadb5412ac2ca85a7253509eadf5360471
 https://news.yahoo.co.jp/expert/articles/b3e710c60d79d276a00321906fa87ac9243f5530
 https://news.yahoo.co.jp/expert/articles/cce6d03439ffb1d2d6de2500240634b394731753
@@ -1059,6 +1070,10 @@ https://news.ycombinator.com/item?id=50955160
 https://news.ycombinator.com/item?id=50955223
 https://news.ycombinator.com/item?id=50956530
 https://news.ycombinator.com/item?id=50957123
+https://news.ycombinator.com/item?id=50961089
+https://news.ycombinator.com/item?id=50962809
+https://news.ycombinator.com/item?id=50966598
+https://news.ycombinator.com/item?id=50967898
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsdig.tbs.co.jp/articles/-/3150776
@@ -1107,8 +1122,10 @@ https://note.com/yubais/n/nd4505991a6d6
 https://note.com/yuiseki/n/nabf4625e58bc
 https://note.com/yukiedu/n/n4d25f5e1d590
 https://note.com/yukukotani/n/n5607be0f8f4f
+https://note.com/yusuke_motoyama/n/n4678447e172b
 https://nowokay.hatenablog.com/entry/2026/11/13/101644
 https://nowokay.hatenablog.com/entry/2026/12/18/030822
+https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/
 https://nyosegawa.com/posts/data-leak-era/
 https://nyosegawa.com/posts/qiita-writing-before-after-ai/
 https://nyosegawa.com/posts/recent-writing-and-development/
@@ -1344,6 +1361,7 @@ https://tech-blog.rakus.co.jp/entry/20261112/characterization-test-review
 https://tech-blog.rakus.co.jp/entry/20261116/mobile-to-fullstack
 https://tech-blog.tabelog.com/entry/advent-calendar-20261204
 https://tech-blog.tabelog.com/entry/advent-calendar-20261208
+https://tech-blog.tabelog.com/entry/advent-calendar-20261216
 https://tech-blog.tabelog.com/entry/autonomous-ai-agent-pipeline-cost-verification_55
 https://tech-blog.voicy.jp/entry/2026/09/10/183722
 https://tech-lab.sios.jp/archives/57104
@@ -1381,6 +1399,7 @@ https://tech.smarthr.jp/entry/2026/12/02/170145
 https://tech.speee.jp/entry/ai-speed-failures-engineer-value
 https://tech.speee.jp/entry/change-business-premise-before-building
 https://tech.speee.jp/entry/collaborative-requirements-definition
+https://tech.speee.jp/entry/engineer-in-marketing-field
 https://tech.speee.jp/entry/rethink-the-question
 https://tech.speee.jp/entry/solve-once-never-again
 https://tech.speee.jp/entry/think-before-you-automate%3A
@@ -1391,6 +1410,7 @@ https://tech.timee.co.jp/entry/2026/11/09/120755
 https://tech.timee.co.jp/entry/2026/12/12/100000
 https://tech.uzabase.com/entry/2026/12/10/134619
 https://techblog.ap-com.co.jp/entry/2026/09/17/103525
+https://techblog.goinc.jp/entry/2026/12/20/090000
 https://techblog.kayac.com/intro-zaproom
 https://techblog.kazaneya.com/20261030-agent-skills/
 https://techblog.tver.co.jp/entry/shiroma/history-of-test-automation
@@ -1426,6 +1446,7 @@ https://togetter.com/li/2779472
 https://togetter.com/li/2782731
 https://togetter.com/li/2782845
 https://togetter.com/li/2783587
+https://togetter.com/li/2786138
 https://trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/
 https://type.jp/et/feature/31685/
 https://type.jp/et/feature/31834/
@@ -1468,6 +1489,7 @@ https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-3
 https://www.aikido.dev/blog/wordpress-stored-xss-deep-review
 https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html
 https://www.anthropic.com/engineering/redesigning-source-control
+https://www.anthropic.com/news/expanding-safeguards-ai-research
 https://www.anthropic.com/news/risk-report-updates
 https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
 https://www.anthropic.com/research/ecdsa-curve-origins
@@ -1626,13 +1648,17 @@ https://www.itmedia.co.jp/news/article/2612/11/2000003942/
 https://www.itmedia.co.jp/news/article/2612/11/2000003977/
 https://www.itmedia.co.jp/news/article/2612/16/2000003915/
 https://www.itmedia.co.jp/news/article/2612/16/2000004051/
+https://www.itmedia.co.jp/news/article/2612/16/2000004051/2
 https://www.itmedia.co.jp/news/article/2612/18/2000004180/
 https://www.itmedia.co.jp/news/article/2612/18/2000004193/
+https://www.itmedia.co.jp/news/article/2612/19/2000004204/
+https://www.itmedia.co.jp/news/article/2612/19/2000004207/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
 https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve
 https://www.kimi.ai/blog/kimi-k3-1-pro
+https://www.kobe-np.co.jp/news/economy/202612/0021151134.shtml
 https://www.kobonemi.com/entry/2026/10/03/macOS-27-Full-Disk-Access-Additional-Controls
 https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/
 https://www.m3tech.blog/entry/2026/08/25/080000
@@ -1950,6 +1976,7 @@ https://zenn.dev/nonejp/articles/c7dd2859872f9d
 https://zenn.dev/nrs/articles/6ce38891833998
 https://zenn.dev/nrs/articles/c777388530aa84
 https://zenn.dev/nttdata_tech/articles/9562962cc181a1
+https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap
 https://zenn.dev/numekudi/articles/solid2-create-effect
 https://zenn.dev/nwn/articles/e49154653ecea9
 https://zenn.dev/oikon/articles/claude-code-recipe
@@ -1983,6 +2010,7 @@ https://zenn.dev/shunsuke_suzuki/articles/ghtkn-advantage-over-gh-cli-expiring-t
 https://zenn.dev/snowflakejp/articles/dynamic-tables-2026-use-cases
 https://zenn.dev/snowflakejp/articles/parquet-direct-pruning-benchmark
 https://zenn.dev/socialplus/articles/f5d9e28470eb99
+https://zenn.dev/softbank/articles/1ad6f9bea41ecc
 https://zenn.dev/sompojapan_dx/articles/846c6038fee45d
 https://zenn.dev/sugawara_ai/articles/ai-news-20261126
 https://zenn.dev/sunsun_eng/articles/api-key-leak-routes-env-scan
