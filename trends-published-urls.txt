@@ -143,6 +143,7 @@ https://daiksy.hatenablog.jp/entry/2026/12/03/151916
 https://dbushell.com/2026/10/03/deno-to-node/
 https://debiru.hatenablog.com/entry/20260831/jcom-plume-dns-blocking
 https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+https://delete-all.hatenablog.com/entry/2026/12/18/214500
 https://deno.com/blog/clawpatrol
 https://deno.com/blog/v2.9
 https://desertant.com/blog/introducing-desert-ant-labs/
@@ -177,6 +178,8 @@ https://developers.freee.co.jp/entry/from-protecting-to-stretching-team
 https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails
 https://developers.freee.co.jp/entry/remote-2026
 https://developers.gmo.jp/technology/88354/
+https://developers.gmo.jp/technology/88859/
+https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026
 https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/
 https://disconnect3d.pl//2026/10/02/dont-put-tilde-in-your-path/
 https://docs.getdbt.com/blog/dbt-mcp-server-claude
@@ -229,6 +232,7 @@ https://frontier.replit.com/sandbox-engine-microvms-part-1/
 https://future-architect.github.io/articles/20261008a/
 https://future-architect.github.io/articles/20261016a/
 https://future-architect.github.io/articles/20261111a/
+https://gadget.phileweb.com/post-140022/
 https://ghuntley.com/replaced/
 https://gibberishlab.com/blog/oss-ai-agent-harness-philosophy
 https://gigazine.net/news/20260827-meta-zuckerberg-replace-staff-ai-imploded/
@@ -336,6 +340,7 @@ https://gihyo.jp/article/2026/10/anatomy
 https://gihyo.jp/article/2026/10/emudhra-ca-key-compromise-dev-tools-fixes
 https://gihyo.jp/article/2026/10/life-with-ai-agents-01
 https://gihyo.jp/article/2026/12/meta-code-proof
+https://gihyo.jp/article/2026/12/pdd-kit-mit-license
 https://gihyo.jp/book/2026/978-4-297-15875-0
 https://gihyo.jp/book/2026/978-4-297-16001-2
 https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/
@@ -462,6 +467,7 @@ https://kawarimidoll.com/posts/202610051/
 https://kawarimidoll.com/posts/202610182/
 https://kawasin73.hatenablog.com/entry/2026/09/05/092056
 https://konifar-zatsu.hatenadiary.jp/entry/2026/09/22/112134
+https://konifar-zatsu.hatenadiary.jp/entry/2026/12/19/140206
 https://kosui.me/posts/2026/11/15/code-design-after-agents
 https://koyasi777.com/mozkey/
 https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/
@@ -512,6 +518,7 @@ https://news.web.nhk/newsweb/na/nd-20261126de81901
 https://news.web.nhk/newsweb/na/nd-20261219de94303
 https://news.yahoo.co.jp/articles/743e16ce8d8b3f48908d0248d48f4d15c913b90e
 https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f
+https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3
 https://news.yahoo.co.jp/articles/f0008179ada16d57148d0998c5c2a62872b7bb1a
 https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98
 https://news.yahoo.co.jp/expert/articles/5e8495cadb5412ac2ca85a7253509eadf5360471
@@ -1063,6 +1070,7 @@ https://news.ycombinator.com/item?id=50942394
 https://news.ycombinator.com/item?id=50947421
 https://news.ycombinator.com/item?id=50948647
 https://news.ycombinator.com/item?id=50951711
+https://news.ycombinator.com/item?id=50952276
 https://news.ycombinator.com/item?id=50952346
 https://news.ycombinator.com/item?id=50953345
 https://news.ycombinator.com/item?id=50954030
@@ -1072,8 +1080,15 @@ https://news.ycombinator.com/item?id=50956530
 https://news.ycombinator.com/item?id=50957123
 https://news.ycombinator.com/item?id=50961089
 https://news.ycombinator.com/item?id=50962809
+https://news.ycombinator.com/item?id=50965110
 https://news.ycombinator.com/item?id=50966598
 https://news.ycombinator.com/item?id=50967898
+https://news.ycombinator.com/item?id=50968353
+https://news.ycombinator.com/item?id=50972208
+https://news.ycombinator.com/item?id=50974454
+https://news.ycombinator.com/item?id=50976255
+https://news.ycombinator.com/item?id=50979897
+https://news.ycombinator.com/item?id=50980867
 https://newsdig.tbs.co.jp/articles/-/2990268
 https://newsdig.tbs.co.jp/articles/-/3020110
 https://newsdig.tbs.co.jp/articles/-/3150776
@@ -1104,6 +1119,7 @@ https://note.com/postdoc_career/n/nc9dcfe5ea3d3
 https://note.com/profkoichirito/n/n9a424deffb7e
 https://note.com/shi3zblog/n/na7a590b9908e
 https://note.com/shi3zblog/n/nadf4c6873d6d
+https://note.com/shi3zblog/n/nc89b903e0829
 https://note.com/shi3zblog/n/ncb38d2978074
 https://note.com/shikimi_crypto/n/n35d0bb54e6fb
 https://note.com/shinshiro/n/n45c9931a88e5
@@ -1125,6 +1141,7 @@ https://note.com/yukukotani/n/n5607be0f8f4f
 https://note.com/yusuke_motoyama/n/n4678447e172b
 https://nowokay.hatenablog.com/entry/2026/11/13/101644
 https://nowokay.hatenablog.com/entry/2026/12/18/030822
+https://nowokay.hatenablog.com/entry/2026/12/20/003534
 https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/
 https://nyosegawa.com/posts/data-leak-era/
 https://nyosegawa.com/posts/qiita-writing-before-after-ai/
@@ -1132,6 +1149,7 @@ https://nyosegawa.com/posts/recent-writing-and-development/
 https://onk.hatenablog.jp/entry/2026/11/25/022804
 https://openai.com/index/ai-agent-link-safety/
 https://openai.com/index/combatting-adversarial-distillation
+https://openai.com/index/how-we-built-intelligent-ui/
 https://openai.com/index/hugging-face-incident-and-the-road-ahead/
 https://openai.com/index/people-must-remain-in-control-of-the-future
 https://openrouter.ai/state-of-ai/2026
@@ -1177,6 +1195,7 @@ https://piyolog.hatenadiary.jp/entry/2026/12/05/032943
 https://piyolog.hatenadiary.jp/entry/2026/12/06/182337
 https://piyolog.hatenadiary.jp/entry/2026/12/09/022737
 https://piyolog.hatenadiary.jp/entry/2026/12/15/074637
+https://piyolog.hatenadiary.jp/entry/2026/12/18/073854
 https://plaid.co.jp/news/20261113/
 https://plaid.co.jp/news/20261120/
 https://pola.rs/posts/release-polars-2/
@@ -1228,6 +1247,7 @@ https://qiita.com/ryosuke_ohori/items/5c560c086d8c92173ac7
 https://qiita.com/satokan3/items/015dacd6e133c9f1327e
 https://qiita.com/shahin0809/items/05a6c7431ee7e5b6e520
 https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae
+https://qiita.com/shahin0809/items/77113e4d4123c4375dba
 https://qiita.com/shahin0809/items/81e6a6737b2254bdc6ed
 https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7
 https://qiita.com/shahin0809/items/ca12683828ddf30ae4db
@@ -1273,6 +1293,7 @@ https://securitydrive.jp/column/0023/
 https://sergeykuhne.com/blog/fighting-ai-brain-fry
 https://share.timescar.jp/news/2026/0929/1816.html
 https://shkspr.mobi/blog/2026/10/i-paid-people-to-try-and-follow-my-readme/
+https://shuymn.me/posts/2026-12-17-rethinking-software-factory
 https://simedw.com/2026/10/21/world-model-terminal/
 https://simonkoeck.com/writeups/google-devsite-flask-session-pickle-rce
 https://sizu.me/laiso/posts/k59is4cnd77f
@@ -1293,6 +1314,7 @@ https://speakerdeck.com/colorful12/gyoumu-jikangai-mo-ai-ni-hatarai-te-morau-han
 https://speakerdeck.com/falken/boku-no-claude-code-no-tsukaikata
 https://speakerdeck.com/flatt_security/security-risks-and-countermeasures-in-the-development-and-provision-of-ai-agents
 https://speakerdeck.com/freee/freee-niokeru-software-factory
+https://speakerdeck.com/gappy50/kurashiru-data-ontology
 https://speakerdeck.com/goyoki/building-up-of-quality
 https://speakerdeck.com/goyoki/shift-left-approach-for-team-improvement
 https://speakerdeck.com/hi120ki/mercari-ai-security-conference-2026
@@ -1333,6 +1355,7 @@ https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a58
 https://speakerdeck.com/tonkotsuboy_com/index-1f2ed0d2-597d-459d-abf2-db8db109c5d6
 https://speakerdeck.com/twada/debt-metaphor-in-agentic-engineering-age-202609-edition
 https://speakerdeck.com/upsider_tech/enjinia-ha-doko-made-ekkyou-surubeki-ka-take
+https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono
 https://speakerdeck.com/yda/50-dai-de-hatsutenshoku-shita-hanashi
 https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu
 https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika
@@ -1380,6 +1403,7 @@ https://tech.every.tv/entry/2026/10/30/124255
 https://tech.every.tv/entry/2026/11/28/090000
 https://tech.every.tv/entry/2026/12/05/120000
 https://tech.findy.co.jp/entry/2026/12/07/070000
+https://tech.findy.co.jp/entry/2026/12/18/070000
 https://tech.iimon.co.jp/entry/2026/12/01
 https://tech.iimon.co.jp/entry/2026/12/14/
 https://tech.kickflow.co.jp/entry/2026/11/27/154920
@@ -1400,6 +1424,7 @@ https://tech.speee.jp/entry/ai-speed-failures-engineer-value
 https://tech.speee.jp/entry/change-business-premise-before-building
 https://tech.speee.jp/entry/collaborative-requirements-definition
 https://tech.speee.jp/entry/engineer-in-marketing-field
+https://tech.speee.jp/entry/from-member-to-owner
 https://tech.speee.jp/entry/rethink-the-question
 https://tech.speee.jp/entry/solve-once-never-again
 https://tech.speee.jp/entry/think-before-you-automate%3A
@@ -1652,7 +1677,9 @@ https://www.itmedia.co.jp/news/article/2612/16/2000004051/2
 https://www.itmedia.co.jp/news/article/2612/18/2000004180/
 https://www.itmedia.co.jp/news/article/2612/18/2000004193/
 https://www.itmedia.co.jp/news/article/2612/19/2000004204/
+https://www.itmedia.co.jp/news/article/2612/19/2000004205/
 https://www.itmedia.co.jp/news/article/2612/19/2000004207/
+https://www.itmedia.co.jp/news/article/2612/20/2000004210/
 https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html
 https://www.jiji.com/jc/article?k=2026091100447&g=flash
 https://www.jpcert.or.jp/at/2026/at260030.html
@@ -1779,6 +1806,7 @@ https://www.sankei.com/article/20260827-HJO7DKCWRNMB7MSDJCOSEMK4PY/
 https://www.sankei.com/article/20260909-YXTSWA7BWZA6VI3SCMGOQ3YMSM/
 https://www.sankei.com/article/20261126-SZTQ2RJW5ZKU3GJ4GQKJAORUPE/
 https://www.sankei.com/article/20261214-IW2VAUWIVFMPRJ2O44FVE47N4E/
+https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/
 https://www.sbbit.jp/article/cont1/186092
 https://www.sbbit.jp/article/cont1/186613
 https://www.sbbit.jp/article/cont1/186696
@@ -1846,6 +1874,7 @@ https://xtech.nikkei.com/atcl/nxt/column/18/00166/091600208/
 https://xtech.nikkei.com/atcl/nxt/column/18/00682/091900217/
 https://xtech.nikkei.com/atcl/nxt/column/18/00989/091700221/
 https://xtech.nikkei.com/atcl/nxt/column/18/03723/082000002/
+https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/
 https://xtech.nikkei.com/atcl/nxt/news/24/03483/
 https://yedhu.me/posts/commit-description-as-a-thinking-tool/
 https://yurinchi2525.com/20261025emdash/
@@ -1857,10 +1886,12 @@ https://zenn.dev/afante/articles/164a494962df54
 https://zenn.dev/aishift/articles/4cca1dab7c3ee6
 https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars
 https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce
+https://zenn.dev/aoken/articles/6246d9b09403ab
 https://zenn.dev/atamaplus/articles/04f7cca0ef37b0
 https://zenn.dev/aws_japan/articles/context-ontology-accelerator-multilingual
 https://zenn.dev/azunyan/articles/7a105969d7d16c
 https://zenn.dev/babarot/articles/claude-code-session-recall
+https://zenn.dev/bpf/articles/c226ce9dea6851
 https://zenn.dev/caphtech/articles/qwen38-zh-ban
 https://zenn.dev/charge0315/articles/9008a27f7902b4
 https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips
@@ -1908,6 +1939,7 @@ https://zenn.dev/honabochi/articles/claude-codex-development-letters
 https://zenn.dev/hubble/articles/e5fd9135118e6a
 https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9
 https://zenn.dev/iddaoffice/articles/d57421c5a7aaac
+https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer
 https://zenn.dev/ivry/articles/auto-loader-incremental-listing-out-of-order
 https://zenn.dev/jnch/articles/18cf3f1893ee5b
 https://zenn.dev/jtcc/articles/7e74fef42580a1
@@ -1969,6 +2001,7 @@ https://zenn.dev/muit_techblog/articles/6ea28887c79457
 https://zenn.dev/myshmeh/articles/dbt-evals-overview
 https://zenn.dev/ncdc/articles/7199d618ad4c87
 https://zenn.dev/ncdc/articles/dcec80b0c067b0
+https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison
 https://zenn.dev/nexta_/articles/42a828ca2b8a02
 https://zenn.dev/nextbeat/articles/b0ccca979da06b
 https://zenn.dev/niningashi/books/claude-code-harness

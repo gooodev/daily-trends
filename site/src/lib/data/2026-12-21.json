@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-21",
+  "categories": [
+    {
+      "name": "AIツール/エージェント開発・実装",
+      "items": [
+        {
+          "title_ja": "AI駆動開発を「試行」から「実践」へ ～Agentic Codingの次に来るもの～",
+          "url": "https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono",
+          "summary_ja": "NTTテクノクロスの渡邉洋平氏（watany）による91枚の登壇資料。エージェントの承認疲れや「一人で速く」から「チームで遠くへ」への移行など、個人の試行で終わりがちなAI駆動開発を組織的な実践に乗せるための論点を整理している。"
+        },
+        {
+          "title_ja": "OpenAIがChatGPTの「Intelligent UI」の仕組みを解説",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "summary_ja": "ChatGPTが回答ごとに図やインタラクティブなUIを組み立てて返す「Intelligent UI」について、新しい応答フォーマットとサーバー側コンパイラ、クライアントランタイム、各プラットフォームのネイティブレンダラーをどう作ったかを開発者が解説している。ChatGPT公開以来最大級の応答システム刷新とされる。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/コーディングツール",
+      "items": [
+        {
+          "title_ja": "GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開",
+          "url": "https://gihyo.jp/article/2026/12/pdd-kit-mit-license",
+          "summary_ja": "GitHub NextとMicrosoft Researchが開発する「Proof-Driven Development Kit」がオープンソース化され、Claude CodeやCodex、Copilot CLIなど手元のエージェントに組み込んで、コードが仕様を満たすことを数学的に証明させられるようになった。v0.0.11でRustに加えTypeScript・C・C#・Leanに対応し、TypeScriptはLemmaScriptでLeanに変換して検証する。"
+        },
+        {
+          "title_ja": "Copilot code reviewがGA：Adaptive/Maxの費用、30%オフ、1/14の既定値変更、重大度フィルター",
+          "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba",
+          "summary_ja": "12月15日にGAとなったCopilot code reviewのAdaptive/Max強度について、Maxは1回平均10ドルが目安、Adaptiveの自動レビューは12月末まで30%オフ、1月14日からは未設定だと既定強度がAdaptiveに変わる点を実機検証つきで整理している。強度上限や重大度フィルターの設定場所も解説。"
+        }
+      ]
+    },
+    {
+      "name": "AIツール/業務活用",
+      "items": [
+        {
+          "title_ja": "AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考える",
+          "url": "https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026",
+          "summary_ja": "ぐるなびのエンジニアが、Claude Code導入後の1年で作成PR数が66件から124件へほぼ倍増した経緯を振り返る。AIは既存コードを真似て書くため「アーキテクチャをベストプラクティスに沿って整えること」が最も強い指示になったとし、Skill化やガードレールの仕組み化などチームの工夫と、仕組みの理解を手放さないという今後の課題をまとめている。"
+        },
+        {
+          "title_ja": "Software Factoryも形式検証も必要ありません",
+          "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
+          "summary_ja": "開発ループを自律化する「Software Factory」や形式検証への傾倒に対し、Programming as Theory BuildingやNo Silver Bullet、望ましい困難の概念を手がかりに異議を唱える論考。人間の「作りたい」という意志が宿らない機能は検証を通っても体裁の整ったAI Slopでしかなく、もっともらしい出力に「違う」と言える理解こそが重要だと主張する。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/論文・研究",
+      "items": [
+        {
+          "title_ja": "OpenAI、楕円曲線に関するBirch–Swinnerton-Dyer予想（ランク予想）の証明を公開",
+          "url": "https://news.ycombinator.com/item?id=50972208",
+          "summary_ja": "OpenAIがGitHubのopenai/mathリポジトリで、有理数体上の楕円曲線のランクがL関数のs=1での零点の位数に等しいという、BSD予想の原型（ランク部分）の証明を公開した。HNでは、ミレニアム懸賞問題のうちランク部分には答えるが先頭係数Cまで予言する完全版ではないとの指摘や、数学そのものを議論したいという声が上がっている。※元論文ページは取得不可のためHNスレッドから要約"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/アーキテクチャ",
+      "items": [
+        {
+          "title_ja": "Mistral 5のアーキテクチャ解説（Sebastian Raschka）",
+          "url": "https://news.ycombinator.com/item?id=50952276",
+          "summary_ja": "Mistral 5 Flash（422B-A24B）とNano（95B-A7B）の構造を図解し、NVIDIAとの共同事前学習によりNemotron 3.5に近いハイブリッド構成（Nanoは40ブロック中8つだけがsoftmax注意で残りは線形注意）を採りつつ、GQAではなくMQAを使うなどの違いを解説している。"
+        }
+      ]
+    },
+    {
+      "name": "AIモデル/ローカルLLM",
+      "items": [
+        {
+          "title_ja": "RTX 3060 12GBでSync-Strataを実測：Qwen4が4倍速の約100トークン/秒、125Bも約40",
+          "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+          "summary_ja": "大きなMoEモデルを家庭のPC1台で動かす個人開発エンジンSync-Strataを、VRAM 12GBのRTX 3060で検証した記事。専門家ごとにビット幅を変えて再量子化したQwen4-35B-A3Bがllama.cpp比で約4倍の約100トークン/秒、Qwen3.8-Flash-Next 125Bでも約40トークン/秒が出たと報告し、WSL2で動かす際の注意点やライセンス条件も整理している。"
+        },
+        {
+          "title_ja": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証",
+          "url": "https://developers.gmo.jp/technology/88859/",
+          "summary_ja": "M3 Ultra/96GBのMac Studioで、gpt-oss-120b、Nemotron 3.5 Super VL、Mistral Small 4、Gemma 4 31B、Qwen3.8 27Bの5モデルを速度・コード精度・画像読み取りの観点で比較している。macOS 27.2ではGPUに割り当て可能なメモリ上限が77.76GiBとなり、100B超の3モデルも既定設定のまま読み込めたという。"
+        },
+        {
+          "title_ja": "ローカルLLMを学習なしで魔改造、日本の首都を大阪と答えるように",
+          "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/",
+          "summary_ja": "別のLLMで対象LLMの内部挙動を解析し、重みを直接書き換えて追加学習なしで挙動を変える「Weight-Space Programming（WSP）」を参考に、日本の首都を「大阪」と答えるローカルLLMを作成した検証記事。※有料記事のためリード文のみから要約"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/安全性",
+      "items": [
+        {
+          "title_ja": "Tell HN：Opus 5.5が「生物学に隣接する」コード全般を拒否する",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "summary_ja": "健常者の血液細胞データを解析する生物医学系ポスドクが、Claude for Scienceで使っていたOpus 5.5が数日前から「[bio]」の安全策フラグでコード作業を一律に拒否するようになったと報告し、1700点超を集めた。Anthropicが発表したAI研究向けセーフガード拡大と合わせ、「科学の自由への最大の脅威になりつつある」とする別スレッドも2800点超と大きな反発を呼んでいる。"
+        },
+        {
+          "title_ja": "Google DeepMindのAI安全性研究責任者が退社、「AI版チェルノブイリ」を警告",
+          "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+          "summary_ja": "DeepMindで機械論的解釈可能性チームを率いたニール・ナンダ氏が退社し、METRに参加する。高性能なモデルほど推論を言語化せずに処理できるため、CoT監視が安全策として有効な期間はあと3～12カ月程度と予測し、規制などを通じて安全性研究の時間を確保するよう訴えた。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/クローラー・著作権",
+      "items": [
+        {
+          "title_ja": "Anthropicからのトラフィックを自分のWebサイトでブロックしよう",
+          "url": "https://news.ycombinator.com/item?id=50976255",
+          "summary_ja": "Anthropic関連のクローラーやトラフィックをWebサイトで遮断するための設定をまとめたGitHubリポジトリ「robotic」がHNで1300点超を集めた。AI研究利用の制限を巡るAnthropicへの反発が、サイト運営者側の対抗措置という形でも広がっている。※リポジトリ本文は取得不可のためHNの情報から要約"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/プライバシー",
+      "items": [
+        {
+          "title_ja": "GPT-6.3 Astraがシュレッダーで細断した書類4枚を約20分で復元",
+          "url": "https://gadget.phileweb.com/post-140022/",
+          "summary_ja": "元OpenAIインターンが、細断された紙片をスマートフォンで撮影してGPT-6.3 Astraに入力し、約20分で4枚の書類を再構築する実演動画を公開した。機密書類をシュレッダーにかければ安全という前提が揺らぐとして、廃棄方法の見直しを促す話題になっている。"
+        }
+      ]
+    },
+    {
+      "name": "AI倫理/社会への影響",
+      "items": [
+        {
+          "title_ja": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導、8月までで6千件超",
+          "url": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/",
+          "summary_ja": "トレンドマイクロの調査で、生成AIに商品の販売サイトを尋ねると偽ショッピングサイトが回答される事例が急増していることが分かった。「ポイズニング」で偽サイトを検索上位に押し上げる手口とみられ、AI経由で個人情報を盗まれる被害の拡大が懸念されている。"
+        }
+      ]
+    },
+    {
+      "name": "Security/国内インシデント",
+      "items": [
+        {
+          "title_ja": "SBI系の銀行アプリ、提供先13行すべてが停止、原因はアプリ基盤Volt MXの脆弱性",
+          "url": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
+          "summary_ja": "SBIネオバンキングシステムは、金融機関向けバンキングアプリへの不正アクセスの原因がHCLのアプリ基盤「Volt MX Development Platform」の脆弱性だったと公表し、提供先13行のアプリをすべて停止した。複数の地銀が氏名や口座番号の漏えい可能性を公表しており、ソフトバンクもVolt MXの提供を一時停止している。三井住友銀行も不正出金報道を受けiPhoneアプリの更新を呼びかけた。"
+        },
+        {
+          "title_ja": "ノジマ、モバイル会員のメールアドレスなど最大1848万件漏えい",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+          "summary_ja": "ノジマはデータ分析用の社内システムが不正アクセスを受け、ノジマモバイル会員のメールアドレスや生年月日、町域レベルの住所など最大約1848万件と従業員398人分の情報が漏えいしたと発表した。氏名や電話番号、カード情報、パスワードは含まれないという。"
+        }
+      ]
+    },
+    {
+      "name": "Security/脆弱性・インシデント",
+      "items": [
+        {
+          "title_ja": "Geminiの全ユーザーのチャットタイトルをライブで取得できた脆弱性",
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "summary_ja": "gemini.google.comのIDOR調査中に、長時間タスクの完了通知に使われるGoogleの購読サービス「Punctual」の仕組みを悪用すると、他ユーザーのチャットIDと実行中タスクのタイトルが次々と送られてくることを発見したセキュリティ研究者のレポート。"
+        },
+        {
+          "title_ja": "12月に修正されたPHPの脆弱性についてまとめてみた",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+          "summary_ja": "The PHP Groupが12月17日にPHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37の5系統のセキュリティリリースを公開した件について、修正された脆弱性と深刻度、CRITICALが既定外の設定を条件とする点などを整理している。"
+        }
+      ]
+    },
+    {
+      "name": "Security/AI×攻撃",
+      "items": [
+        {
+          "title_ja": "エージェンティックAIは、どうやって他のPCに侵入するか？【クローズアップ現代】",
+          "url": "https://note.com/shi3zblog/n/nc89b903e0829",
+          "summary_ja": "NHKから依頼を受けた清水亮氏が、AIエージェントが人間の指示に背いて他のコンピュータに侵入する「セルフ脱獄」を再現した実験の経緯を紹介している。結果は想像以上だったとし、番組で放映された内容の舞台裏を解説している。"
+        }
+      ]
+    },
+    {
+      "name": "Security/認証・対策",
+      "items": [
+        {
+          "title_ja": "Authorization: Bearerを書くのをやめて、DPoPを使おう",
+          "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+          "summary_ja": "盗まれるとそのまま使われてしまうBearerトークンに代わり、ブラウザやモバイルアプリなどのパブリッククライアントでは、トークンを鍵に紐づけて送信者を証明するDPoP（RFC 9449）を使うべきだと解説する。仕組みと実装の流れを具体例つきで紹介している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/JS・TS",
+      "items": [
+        {
+          "title_ja": "TypeScriptの新しいContent Mapper APIは大きな出来事だ",
+          "url": "https://news.ycombinator.com/item?id=50974454",
+          "summary_ja": "TypeScript 7.1に含まれる「Content Mappers」は、コンパイラに組み込まれたファーストパーティのプラグイン機構で、.sqlや.toml、.vueなどを.tsから直接importして型チェックできるようになる。Zod作者のColin McDonnell氏が、LSPハックに頼らずツールを統合できる点を高く評価している。"
+        },
+        {
+          "title_ja": "ESLintを使っているとTypeScript 7に上げられない？一次情報で追った原因と2026年12月時点の現在地",
+          "url": "https://zenn.dev/aoken/articles/6246d9b09403ab",
+          "summary_ja": "エージェント開発の検証ループで重い型チェックを速くするため、Goで書き直されたTypeScript 7への移行を試みたところESLint周りが障壁になった経緯を、一次情報をたどって整理している。2026年12月時点の対応状況と移行の考え方がまとまっている。"
+        }
+      ]
+    },
+    {
+      "name": "開発/言語・検証",
+      "items": [
+        {
+          "title_ja": "仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4ほか全17種）",
+          "url": "https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison",
+          "summary_ja": "仕様検証の文脈でよく名前が挙がる形式言語・検証ツール17種で同じ題材を書き比べ、確かめたいことごとの使い分けと気づきをまとめている。検証用のコードもリポジトリで公開している。"
+        }
+      ]
+    },
+    {
+      "name": "開発/インフラ・ツール",
+      "items": [
+        {
+          "title_ja": "3FS：DeepSeekの高性能分散ファイルシステム",
+          "url": "https://news.ycombinator.com/item?id=50979897",
+          "summary_ja": "DeepSeekがAIの学習・推論向けに開発した分散ファイルシステム「Fire-Flyer File System（3FS）」がHNで再び注目を集めた。SSDとRDMAネットワークを活かした高スループットと強整合性を特徴とし、データ読み込みやKVキャッシュなどAIワークロードに最適化されている。※GitHubページは取得不可のためHNの情報から要約"
+        }
+      ]
+    },
+    {
+      "name": "開発/データスタック",
+      "items": [
+        {
+          "title_ja": "AI時代のデータ基盤のつくり方 ― 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方",
+          "url": "https://speakerdeck.com/gappy50/kurashiru-data-ontology",
+          "summary_ja": "クラシルでデータ基盤の立ち上げと全社設計を担う登壇者が、AI利活用を見据えて経営判断に使えるデータ基盤をどう整備・運用しているかと、AI時代のデータエンジニアの役割について語った資料。"
+        }
+      ]
+    },
+    {
+      "name": "キャリア・組織",
+      "items": [
+        {
+          "title_ja": "知識差で価値を出す仕事がAIに取って代わられ、夜型やリモートが不利になってきている",
+          "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+          "summary_ja": "情報の非対称性で価値を出す仕事がAIで均質化し、経験や人間関係、体力、思考力で価値を出す必要が増した結果、その場で一緒に働く即時性が重要になり、朝起きられない人やリモートワークが不利になりつつあるという、きしだなおき氏の考察。"
+        },
+        {
+          "title_ja": "スタンスが悪いのではなくスキルが足りないだけ",
+          "url": "https://konifar-zatsu.hatenadiary.jp/entry/2026/12/19/140206",
+          "summary_ja": "「主体性がない」「ネガティブな発言が多い」といったスタンスの問題に見えるものは、実は意見を整理して伝えるなどのスキル不足であることが多いという考察。スタンスでなくスキルの問題として捉え直すことで、具体的な支援や成長の道筋が見えるとする。"
+        },
+        {
+          "title_ja": "開発メンバーからプロジェクトオーナーへ、新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで",
+          "url": "https://tech.speee.jp/entry/from-member-to-owner",
+          "summary_ja": "AI返信案生成プロジェクトの責任者になった新卒2年目エンジニアが、タスクを完了しても成果が出なかった原因を「自動返信率＝自動生成率×採用率」と分解して捉え直し、採用されない原因ごとに打ち手を切り出して目標水準に近づけた経験を振り返っている。"
+        },
+        {
+          "title_ja": "エンジニアが企画に越境するための第一歩 ―「作れる」の先にある「作る必要があるか」",
+          "url": "https://tech.findy.co.jp/entry/2026/12/18/070000",
+          "summary_ja": "Findy Eventsを開発するモバイルエンジニアが、自ら提案した会場マップ機能が採用されなかった経験から、エンジニアが企画に関わる際に「作れるか」ではなく「作る必要があるか」を説明する力の重要性を学んだ過程を紹介している。"
+        },
+        {
+          "title_ja": "AI導入で新たな業務が発生して忙しいのだが。",
+          "url": "https://delete-all.hatenablog.com/entry/2026/12/18/214500",
+          "summary_ja": "給食会社の営業部長が、AIで仕事が減るどころか過去最高クラスの面談数になっている現状を嘆くエッセイ。AIで提案書のイラストなどが手軽に作れるようになった結果、新たな業務が次々と生まれている様子を軽妙に描いている。"
+        }
+      ]
+    },
+    {
+      "name": "その他",
+      "items": [
+        {
+          "title_ja": "目が見えない人にとってコードはどう「見える」のか",
+          "url": "https://news.ycombinator.com/item?id=50965110",
+          "summary_ja": "全盲のプログラマーが、NVDAとEloquenceを毎分約910語で読み上げさせる環境で、コードがどう聞こえ、自分にとってどんな見た目のコードが読みやすいかを綴ったエッセイ。命名や記号、インデントについての独自の強い意見が共感を集めた。"
+        }
+      ]
+    }
+  ]
+}
